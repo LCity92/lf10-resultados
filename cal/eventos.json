@@ -1,66 +1,8 @@
 {
- "actualizado": "2026-11-28T17:33:21.856Z",
+ "actualizado": "2026-11-28T23:40:42.844Z",
  "errores": [],
- "total": 500,
+ "total": 496,
  "eventos": [
-  {
-   "id": "espn-eng.league_cup-401921834",
-   "fecha": "2026-10-28",
-   "hora": "14:30",
-   "tipo": "partido",
-   "competencia": "Carabao Cup",
-   "titulo": "Manchester City vs Brighton & Hove Albion",
-   "detalle": "Manchester City win 4-3 on penalties · Etihad Stadium",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-eng.league_cup-401921841",
-   "fecha": "2026-10-28",
-   "hora": "14:45",
-   "tipo": "partido",
-   "competencia": "Carabao Cup",
-   "titulo": "Fulham vs Crystal Palace",
-   "detalle": "Craven Cottage",
-   "prioridad": 2,
-   "motivos": [
-    "Jefferson Lerma"
-   ],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ita.1-401874988",
-   "fecha": "2026-10-28",
-   "hora": "14:45",
-   "tipo": "partido",
-   "competencia": "Serie A",
-   "titulo": "Genoa vs Juventus",
-   "detalle": "Stadio Luigi Ferraris",
-   "prioridad": 2,
-   "motivos": [
-    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
-   ],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877998",
-   "fecha": "2026-10-28",
-   "hora": "18:00",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Once Caldas vs Alianza FC",
-   "detalle": "Palogrande",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-usa.1-761913",
    "fecha": "2026-10-28",
@@ -2458,10 +2400,10 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "Charlotte FC vs Chicago Fire FC",
-   "detalle": "CLT leads series 1-0 · Bank of America Stadium",
+   "detalle": "CLT win series 2-0 · Bank of America Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2471,10 +2413,10 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "Houston Dynamo FC vs San Jose Earthquakes",
-   "detalle": "SJ leads series 1-0 · Shell Energy Stadium",
+   "detalle": "Series tied 1-1 · Shell Energy Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 3-2",
    "fuente": "ESPN"
   },
   {
@@ -2487,7 +2429,7 @@
    "detalle": "Estadio Centenario",
    "prioridad": 3,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 1-0",
    "fuente": "ESPN"
   },
   {
@@ -2502,7 +2444,7 @@
    "motivos": [
     "Camiseta James 14/15"
    ],
-   "estado": "",
+   "estado": "Final: 1-2",
    "fuente": "ESPN"
   },
   {
@@ -2512,10 +2454,10 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "Philadelphia Union vs New England Revolution",
-   "detalle": "NE leads series 1-0 · Subaru Park",
+   "detalle": "Series tied 1-1 · Subaru Park",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 1-0",
    "fuente": "ESPN"
   },
   {
@@ -2528,7 +2470,7 @@
    "detalle": "José Amalfitani",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2975,7 +2917,7 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "New England Revolution vs Philadelphia Union",
-   "detalle": "NE leads series 1-0 · Gillette Stadium",
+   "detalle": "Series tied 1-1 · Gillette Stadium",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -3001,10 +2943,10 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "Chicago Fire FC vs Charlotte FC",
-   "detalle": "CLT leads series 1-0 · SeatGeek Stadium",
+   "detalle": "CLT win series 2-0 · SeatGeek Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-0",
    "fuente": "ESPN"
   },
   {
@@ -3082,7 +3024,7 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "San Jose Earthquakes vs Houston Dynamo FC",
-   "detalle": "SJ leads series 1-0 · PayPal Park",
+   "detalle": "Series tied 1-1 · PayPal Park",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
