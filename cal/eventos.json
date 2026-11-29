@@ -1,39 +1,8 @@
 {
- "actualizado": "2026-11-28T23:40:42.844Z",
+ "actualizado": "2026-11-29T07:27:40.977Z",
  "errores": [],
- "total": 496,
+ "total": 494,
  "eventos": [
-  {
-   "id": "espn-usa.1-761913",
-   "fecha": "2026-10-28",
-   "hora": "19:30",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Minnesota United FC vs Sporting Kansas City",
-   "detalle": "Allianz Field",
-   "prioridad": 2,
-   "motivos": [
-    "Luis Javier Suárez"
-   ],
-   "estado": "Final: 3-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877878",
-   "fecha": "2026-10-28",
-   "hora": "20:05",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Internacional de Bogotá vs Independiente Medellín",
-   "detalle": "Metropolitano de Techo",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay (colaboración Umbro)",
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 3-1",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-col.1-401878035",
    "fecha": "2026-10-29",
@@ -2467,10 +2436,10 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Vélez Sarsfield vs Independiente",
-   "detalle": "José Amalfitani",
+   "detalle": "Independiente win 3-1 on penalties · José Amalfitani",
    "prioridad": 1,
    "motivos": [],
-   "estado": "En juego",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2480,10 +2449,10 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "FC Cincinnati vs Nashville SC",
-   "detalle": "CIN leads series 1-0 · TQL Stadium",
+   "detalle": "CIN win series 2-0 · TQL Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 1-0",
    "fuente": "ESPN"
   },
   {
@@ -2500,7 +2469,7 @@
     "James Rodríguez · Liga BetPlay",
     "James en Bogotá"
    ],
-   "estado": "",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2510,10 +2479,10 @@
    "tipo": "partido",
    "competencia": "Liga MX",
    "titulo": "Atlas vs Toluca",
-   "detalle": "2nd Leg - Toluca lead 2-0 on aggregate · Estadio Jalisco",
+   "detalle": "2nd Leg - Toluca win 4-2 on aggregate · Estadio Jalisco",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -2526,7 +2495,7 @@
    "detalle": "Monumental Presidente Perón",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-1",
    "fuente": "ESPN"
   },
   {
@@ -2536,10 +2505,10 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "LAFC vs St. Louis CITY SC",
-   "detalle": "STL leads series 1-0 · BMO Stadium",
+   "detalle": "Series tied 1-1 · BMO Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 4-1",
    "fuente": "ESPN"
   },
   {
@@ -2549,23 +2518,23 @@
    "tipo": "partido",
    "competencia": "Liga MX",
    "titulo": "América vs Monterrey",
-   "detalle": "2nd Leg - Tied on aggregate · Estadio Banorte",
+   "detalle": "2nd Leg - Monterrey win 2-0 on aggregate · Estadio Banorte",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-2",
    "fuente": "ESPN"
   },
   {
    "id": "espn-usa.1-401933721",
    "fecha": "2026-11-28",
-   "hora": "22:30",
+   "hora": "23:00",
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "Portland Timbers vs FC Dallas",
-   "detalle": "DAL leads series 1-0 · Providence Park",
+   "detalle": "DAL win series 2-0 · Providence Park",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -2956,7 +2925,7 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "FC Dallas vs Portland Timbers",
-   "detalle": "DAL leads series 1-0 · Toyota Stadium",
+   "detalle": "DAL win series 2-0 · Toyota Stadium",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -2969,10 +2938,10 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "Nashville SC vs FC Cincinnati",
-   "detalle": "CIN leads series 1-0 · GEODIS Park",
+   "detalle": "CIN win series 2-0 · GEODIS Park",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-0",
    "fuente": "ESPN"
   },
   {
@@ -2982,7 +2951,7 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "St. Louis CITY SC vs LAFC",
-   "detalle": "STL leads series 1-0 · Energizer Park",
+   "detalle": "Series tied 1-1 · Energizer Park",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
