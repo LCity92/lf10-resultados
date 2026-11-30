@@ -1,51 +1,8 @@
 {
- "actualizado": "2026-11-30T08:36:58.966Z",
+ "actualizado": "2026-11-30T22:36:02.481Z",
  "errores": [],
- "total": 492,
+ "total": 495,
  "eventos": [
-  {
-   "id": "espn-tur.1-401888259",
-   "fecha": "2026-10-30",
-   "hora": "12:00",
-   "tipo": "partido",
-   "competencia": "Superliga de Turquía",
-   "titulo": "Konyaspor vs Galatasaray",
-   "detalle": "Medas Konya Büyüksehir Stadyumu",
-   "prioridad": 2,
-   "motivos": [
-    "Davinson Sánchez"
-   ],
-   "estado": "Final: 0-4",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-por.1-401885408",
-   "fecha": "2026-10-30",
-   "hora": "15:15",
-   "tipo": "partido",
-   "competencia": "Liga de Portugal",
-   "titulo": "Casa Pia vs Sporting CP",
-   "detalle": "Estádio Municipal de Rio Maior",
-   "prioridad": 2,
-   "motivos": [
-    "Luis Javier Suárez"
-   ],
-   "estado": "Final: 0-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877995",
-   "fecha": "2026-10-30",
-   "hora": "16:00",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Deportivo Pereira vs Jaguares de Córdoba",
-   "detalle": "Hernán Ramirez Villegas",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-col.1-401878044",
    "fecha": "2026-10-30",
@@ -2663,7 +2620,7 @@
    "motivos": [
     "Davinson Sánchez"
    ],
-   "estado": "",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2678,7 +2635,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 0-1",
    "fuente": "ESPN"
   },
   {
@@ -2693,7 +2650,7 @@
    "motivos": [
     "Richard Ríos"
    ],
-   "estado": "",
+   "estado": "Final: 4-0",
    "fuente": "ESPN"
   },
   {
@@ -2914,19 +2871,6 @@
    "fuente": "ESPN"
   },
   {
-   "id": "espn-usa.1-401933735",
-   "fecha": "2026-12-02",
-   "hora": "20:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "St. Louis CITY SC vs LAFC",
-   "detalle": "Series tied 1-1 · Energizer Park",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
    "id": "espn-col.1-401936042",
    "fecha": "2026-12-02",
    "hora": "20:30",
@@ -2939,6 +2883,19 @@
     "James Rodríguez · Liga BetPlay",
     "Liga BetPlay"
    ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-usa.1-401933735",
+   "fecha": "2026-12-02",
+   "hora": "20:30",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "St. Louis CITY SC vs LAFC",
+   "detalle": "Series tied 1-1 · Energizer Park",
+   "prioridad": 1,
+   "motivos": [],
    "estado": "",
    "fuente": "ESPN"
   },
@@ -2956,6 +2913,19 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-mex.1-401931984",
+   "fecha": "2026-12-02",
+   "hora": "21:00",
+   "tipo": "partido",
+   "competencia": "Liga MX",
+   "titulo": "Toluca vs Cruz Azul",
+   "detalle": "1st Leg · Estadio Nemesio Díez Riega",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-usa.1-401933715",
    "fecha": "2026-12-02",
    "hora": "22:00",
@@ -2963,6 +2933,19 @@
    "competencia": "MLS",
    "titulo": "San Jose Earthquakes vs Houston Dynamo FC",
    "detalle": "Series tied 1-1 · PayPal Park",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-mex.1-401931999",
+   "fecha": "2026-12-03",
+   "hora": "22:00",
+   "tipo": "partido",
+   "competencia": "Liga MX",
+   "titulo": "Monterrey vs Guadalajara",
+   "detalle": "1st Leg · Estadio BBVA",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -3098,6 +3081,19 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-mex.1-401931985",
+   "fecha": "2026-12-05",
+   "hora": "22:00",
+   "tipo": "partido",
+   "competencia": "Liga MX",
+   "titulo": "Cruz Azul vs Toluca",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Banorte",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-ger.1-401884711",
    "fecha": "2026-12-06",
    "hora": "09:30",
@@ -3154,6 +3150,47 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401937453",
+   "fecha": "2026-12-06",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "River Plate vs Independiente",
+   "detalle": "Estadio Más Monumental",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401937487",
+   "fecha": "2026-12-06",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Rosario Central vs Boca Juniors",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-mex.1-401931987",
+   "fecha": "2026-12-06",
+   "hora": "21:07",
+   "tipo": "partido",
+   "competencia": "Liga MX",
+   "titulo": "Guadalajara vs Monterrey",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Akron",
+   "prioridad": 1,
+   "motivos": [],
    "estado": "",
    "fuente": "ESPN"
   },
