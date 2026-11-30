@@ -1,23 +1,8 @@
 {
- "actualizado": "2026-11-29T17:52:23.668Z",
+ "actualizado": "2026-11-30T00:15:51.248Z",
  "errores": [],
- "total": 494,
+ "total": 493,
  "eventos": [
-  {
-   "id": "espn-col.1-401878035",
-   "fecha": "2026-10-29",
-   "hora": "18:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "América de Cali vs Fortaleza CEIF",
-   "detalle": "Pascual Guerrero",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-col.1-401877845",
    "fecha": "2026-10-29",
@@ -2564,7 +2549,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "En juego",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -2579,7 +2564,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 1-2",
    "fuente": "ESPN"
   },
   {
@@ -2594,7 +2579,7 @@
    "motivos": [
     "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 3-0",
    "fuente": "ESPN"
   },
   {
@@ -2604,10 +2589,10 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Rosario Central vs Barracas Central",
-   "detalle": "Gigante de Arroyito",
+   "detalle": "Rosario Central win 3-2 on penalties · Gigante de Arroyito",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -2623,7 +2608,7 @@
     "Camisetas New Balance en inventario",
     "Luis Javier Suárez"
    ],
-   "estado": "",
+   "estado": "Final: 2-0",
    "fuente": "ESPN"
   },
   {
@@ -2638,7 +2623,7 @@
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2653,7 +2638,7 @@
    "motivos": [
     "Camisetas Adidas en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
