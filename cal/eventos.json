@@ -1,51 +1,8 @@
 {
- "actualizado": "2026-11-30T22:36:02.481Z",
+ "actualizado": "2026-12-01T16:05:37.921Z",
  "errores": [],
- "total": 495,
+ "total": 496,
  "eventos": [
-  {
-   "id": "espn-col.1-401878044",
-   "fecha": "2026-10-30",
-   "hora": "20:05",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Atlético Bucaramanga vs Deportivo Pasto",
-   "detalle": "Estadio Alfonso López",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-eng.1-401879249",
-   "fecha": "2026-10-31",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Brentford vs Nottingham Forest",
-   "detalle": "Gtech Community Stadium",
-   "prioridad": 3,
-   "motivos": [
-    "Daniel Muñoz (muy cercano a la casa)"
-   ],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-eng.1-401879245",
-   "fecha": "2026-10-31",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Manchester City vs Brighton & Hove Albion",
-   "detalle": "Etihad Stadium",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-eng.1-401878761",
    "fecha": "2026-10-31",
@@ -2682,7 +2639,7 @@
    "motivos": [
     "Selección Colombia (todas las categorías, masculina y femenina)"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2854,7 +2811,7 @@
    "detalle": "DAL win series 2-0 · Toyota Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-0",
    "fuente": "ESPN"
   },
   {
@@ -3081,6 +3038,19 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-usa.1-401937601",
+   "fecha": "2026-12-05",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "TBD Home vs Columbus Crew",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-mex.1-401931985",
    "fecha": "2026-12-05",
    "hora": "22:00",
@@ -3139,6 +3109,19 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-usa.1-401937455",
+   "fecha": "2026-12-06",
+   "hora": "12:00",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "Charlotte FC vs FC Cincinnati",
+   "detalle": "Bank of America Stadium",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-ita.1-401874995",
    "fecha": "2026-12-06",
    "hora": "14:45",
@@ -3173,11 +3156,37 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Rosario Central vs Boca Juniors",
-   "detalle": "",
+   "detalle": "Gigante de Arroyito",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
    ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-usa.1-401937600",
+   "fecha": "2026-12-06",
+   "hora": "15:30",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "FC Dallas vs TBD Away",
+   "detalle": "Toyota Stadium",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-usa.1-401937447",
+   "fecha": "2026-12-06",
+   "hora": "18:30",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "Vancouver Whitecaps vs TBD Away",
+   "detalle": "BC Place",
+   "prioridad": 1,
+   "motivos": [],
    "estado": "",
    "fuente": "ESPN"
   },
