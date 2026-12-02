@@ -1,125 +1,8 @@
 {
- "actualizado": "2026-12-01T16:05:37.921Z",
+ "actualizado": "2026-12-02T15:08:21.618Z",
  "errores": [],
- "total": 496,
+ "total": 489,
  "eventos": [
-  {
-   "id": "espn-eng.1-401878761",
-   "fecha": "2026-10-31",
-   "hora": "12:30",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Tottenham Hotspur vs Crystal Palace",
-   "detalle": "Tottenham Hotspur Stadium",
-   "prioridad": 2,
-   "motivos": [
-    "Jefferson Lerma"
-   ],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ger.1-401884754",
-   "fecha": "2026-10-31",
-   "hora": "12:30",
-   "tipo": "partido",
-   "competencia": "Bundesliga",
-   "titulo": "Bayern Munich vs Borussia Dortmund",
-   "detalle": "Allianz Arena",
-   "prioridad": 3,
-   "motivos": [
-    "Luis Díaz (Lucho) / camisetas Adidas",
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-761928",
-   "fecha": "2026-10-31",
-   "hora": "14:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Sporting Kansas City vs FC Dallas",
-   "detalle": "Sporting Park",
-   "prioridad": 2,
-   "motivos": [
-    "Luis Javier Suárez"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ita.1-401874795",
-   "fecha": "2026-10-31",
-   "hora": "14:45",
-   "tipo": "partido",
-   "competencia": "Serie A",
-   "titulo": "AC Milan vs Internazionale",
-   "detalle": "San Siro",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 3-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-por.1-401885404",
-   "fecha": "2026-10-31",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga de Portugal",
-   "titulo": "FC Porto vs Estoril",
-   "detalle": "Estádio do Dragão",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas New Balance en inventario"
-   ],
-   "estado": "Final: 4-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401878071",
-   "fecha": "2026-10-31",
-   "hora": "18:00",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Llaneros FC vs Atlético Junior",
-   "detalle": "Estadio Bello Horizonte - Rey Pele",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 3-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-fifa.wworld.u17-401916267",
-   "fecha": "2026-11-01",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "Mundial Femenino Sub-17",
-   "titulo": "Ghana U17 vs Japan U17",
-   "detalle": "Mohammed VI Football Academy",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-fifa.wworld.u17-401916258",
-   "fecha": "2026-11-01",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "Mundial Femenino Sub-17",
-   "titulo": "North Korea U17 vs United States U17",
-   "detalle": "Mohammed VI Football Academy",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 3-0",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-esp.1-401882819",
    "fecha": "2026-11-01",
@@ -2639,7 +2522,7 @@
    "motivos": [
     "Selección Colombia (todas las categorías, masculina y femenina)"
    ],
-   "estado": "En juego",
+   "estado": "Final: 1-2",
    "fuente": "ESPN"
   },
   {
@@ -2654,7 +2537,7 @@
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 4-1",
    "fuente": "ESPN"
   },
   {
@@ -2669,7 +2552,7 @@
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 0-1",
    "fuente": "ESPN"
   },
   {
@@ -2684,7 +2567,7 @@
    "motivos": [
     "Selección Colombia (todas las categorías, masculina y femenina)"
    ],
-   "estado": "",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2918,6 +2801,21 @@
    "fuente": "LF10"
   },
   {
+   "id": "espn-fifa.world.u17-401937005",
+   "fecha": "2026-12-04",
+   "hora": "11:00",
+   "tipo": "seleccion",
+   "competencia": "Mundial Sub-17",
+   "titulo": "Japan U17 vs Colombia U17",
+   "detalle": "Aspire Zone Pitch 7",
+   "prioridad": 3,
+   "motivos": [
+    "Selección Colombia (todas las categorías, masculina y femenina)"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-tur.1-401888231",
    "fecha": "2026-12-04",
    "hora": "12:00",
@@ -3137,34 +3035,6 @@
    "fuente": "ESPN"
   },
   {
-   "id": "espn-arg.1-401937453",
-   "fecha": "2026-12-06",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Liga de Argentina",
-   "titulo": "River Plate vs Independiente",
-   "detalle": "Estadio Más Monumental",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-arg.1-401937487",
-   "fecha": "2026-12-06",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Liga de Argentina",
-   "titulo": "Rosario Central vs Boca Juniors",
-   "detalle": "Gigante de Arroyito",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Adidas en inventario"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
    "id": "espn-usa.1-401937600",
    "fecha": "2026-12-06",
    "hora": "15:30",
@@ -3172,6 +3042,19 @@
    "competencia": "MLS",
    "titulo": "FC Dallas vs TBD Away",
    "detalle": "Toyota Stadium",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401937453",
+   "fecha": "2026-12-06",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "River Plate vs Independiente",
+   "detalle": "Estadio Más Monumental",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -3187,6 +3070,21 @@
    "detalle": "BC Place",
    "prioridad": 1,
    "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401937487",
+   "fecha": "2026-12-06",
+   "hora": "20:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Rosario Central vs Boca Juniors",
+   "detalle": "Gigante de Arroyito",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
    "estado": "",
    "fuente": "ESPN"
   },
