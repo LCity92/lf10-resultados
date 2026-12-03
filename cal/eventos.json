@@ -1,139 +1,8 @@
 {
- "actualizado": "2026-12-02T15:08:21.618Z",
+ "actualizado": "2026-12-03T17:19:07.690Z",
  "errores": [],
- "total": 489,
+ "total": 479,
  "eventos": [
-  {
-   "id": "espn-esp.1-401882819",
-   "fecha": "2026-11-01",
-   "hora": "10:15",
-   "tipo": "partido",
-   "competencia": "LaLiga",
-   "titulo": "Racing Santander vs Real Madrid",
-   "detalle": "El Sardineros",
-   "prioridad": 2,
-   "motivos": [
-    "Camiseta James 14/15"
-   ],
-   "estado": "Final: 0-3",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-fifa.wworld.u17-401916256",
-   "fecha": "2026-11-01",
-   "hora": "13:00",
-   "tipo": "partido",
-   "competencia": "Mundial Femenino Sub-17",
-   "titulo": "China PR U17 vs Brazil U17",
-   "detalle": "Mohammed VI Football Academy",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-fifa.wworld.u17-401916253",
-   "fecha": "2026-11-01",
-   "hora": "13:00",
-   "tipo": "partido",
-   "competencia": "Mundial Femenino Sub-17",
-   "titulo": "Nigeria U17 vs Venezuela U17",
-   "detalle": "Mohammed VI Football Academy Pitch 4",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-arg.1-401841658",
-   "fecha": "2026-11-01",
-   "hora": "13:00",
-   "tipo": "partido",
-   "competencia": "Liga de Argentina",
-   "titulo": "Boca Juniors vs River Plate",
-   "detalle": "Alberto José Armando (La Bombonera)",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Adidas en inventario"
-   ],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ita.1-401874949",
-   "fecha": "2026-11-01",
-   "hora": "14:45",
-   "tipo": "partido",
-   "competencia": "Serie A",
-   "titulo": "Juventus vs Napoli",
-   "detalle": "Allianz Stadium",
-   "prioridad": 2,
-   "motivos": [
-    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
-   ],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877913",
-   "fecha": "2026-11-01",
-   "hora": "16:05",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Deportivo Cali vs Boyacá Chicó FC",
-   "detalle": "Deportivo Cali",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-arg.1-401841650",
-   "fecha": "2026-11-01",
-   "hora": "16:30",
-   "tipo": "partido",
-   "competencia": "Liga de Argentina",
-   "titulo": "Newell's Old Boys vs Unión (Santa Fe)",
-   "detalle": "Marcelo Bielsa",
-   "prioridad": 2,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401878061",
-   "fecha": "2026-11-01",
-   "hora": "18:10",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Independiente Medellín vs Alianza FC",
-   "detalle": "Atanasio Girardot",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.copa-401930556",
-   "fecha": "2026-11-01",
-   "hora": "20:15",
-   "tipo": "partido",
-   "competencia": "Copa Colombia",
-   "titulo": "Independiente Santa Fe vs Once Caldas",
-   "detalle": "Metropolitano de Techo",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 0-2",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-por.1-401885403",
    "fecha": "2026-11-02",
@@ -2582,7 +2451,7 @@
    "motivos": [
     "Camiseta James 14/15"
    ],
-   "estado": "",
+   "estado": "Final: 0-4",
    "fuente": "ESPN"
   },
   {
@@ -2597,7 +2466,7 @@
    "motivos": [
     "Jefferson Lerma"
    ],
-   "estado": "",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2612,7 +2481,7 @@
    "motivos": [
     "Daniel Muñoz (muy cercano a la casa)"
    ],
-   "estado": "",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2627,7 +2496,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 2-0",
    "fuente": "ESPN"
   },
   {
@@ -2642,7 +2511,7 @@
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2652,62 +2521,10 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "New England Revolution vs Philadelphia Union",
-   "detalle": "Series tied 1-1 · Gillette Stadium",
+   "detalle": "NE win series 2-1 · Gillette Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933720",
-   "fecha": "2026-12-02",
-   "hora": "19:30",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Inter Miami CF vs Columbus Crew",
-   "detalle": "CLB win series 2-0 · Nu Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933718",
-   "fecha": "2026-12-02",
-   "hora": "20:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Chicago Fire FC vs Charlotte FC",
-   "detalle": "CLT win series 2-0 · SeatGeek Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933716",
-   "fecha": "2026-12-02",
-   "hora": "20:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "FC Dallas vs Portland Timbers",
-   "detalle": "DAL win series 2-0 · Toyota Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933736",
-   "fecha": "2026-12-02",
-   "hora": "20:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Nashville SC vs FC Cincinnati",
-   "detalle": "CIN win series 2-0 · GEODIS Park",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-0",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2723,7 +2540,7 @@
     "James Rodríguez · Liga BetPlay",
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2733,23 +2550,10 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "St. Louis CITY SC vs LAFC",
-   "detalle": "Series tied 1-1 · Energizer Park",
+   "detalle": "STL win series 2-1 · Energizer Park",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933717",
-   "fecha": "2026-12-02",
-   "hora": "21:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Vancouver Whitecaps vs Real Salt Lake",
-   "detalle": "VAN win series 2-0 · BC Place",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-0",
+   "estado": "Final: 1-0",
    "fuente": "ESPN"
   },
   {
@@ -2762,7 +2566,7 @@
    "detalle": "1st Leg · Estadio Nemesio Díez Riega",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2772,10 +2576,10 @@
    "tipo": "partido",
    "competencia": "MLS",
    "titulo": "San Jose Earthquakes vs Houston Dynamo FC",
-   "detalle": "Series tied 1-1 · PayPal Park",
+   "detalle": "SJ win series 2-1 · PayPal Park",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 3-1",
    "fuente": "ESPN"
   },
   {
@@ -2936,13 +2740,43 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-col.1-401937615",
+   "fecha": "2026-12-05",
+   "hora": "16:45",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Deportivo Cali vs América de Cali",
+   "detalle": "Deportivo Cali",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401937616",
+   "fecha": "2026-12-05",
+   "hora": "19:15",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Atlético Bucaramanga vs Millonarios",
+   "detalle": "Estadio Alfonso López",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-usa.1-401937601",
    "fecha": "2026-12-05",
    "hora": "19:30",
    "tipo": "partido",
    "competencia": "MLS",
-   "titulo": "TBD Home vs Columbus Crew",
-   "detalle": "",
+   "titulo": "New England Revolution vs Columbus Crew",
+   "detalle": "Gillette Stadium",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -2955,7 +2789,7 @@
    "tipo": "partido",
    "competencia": "Liga MX",
    "titulo": "Cruz Azul vs Toluca",
-   "detalle": "2nd Leg - Tied on aggregate · Estadio Banorte",
+   "detalle": "2nd Leg - Toluca lead 2-1 on aggregate · Estadio Banorte",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -3035,12 +2869,27 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-col.1-401937614",
+   "fecha": "2026-12-06",
+   "hora": "15:30",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Once Caldas vs Independiente Santa Fe",
+   "detalle": "Palogrande",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-usa.1-401937600",
    "fecha": "2026-12-06",
    "hora": "15:30",
    "tipo": "partido",
    "competencia": "MLS",
-   "titulo": "FC Dallas vs TBD Away",
+   "titulo": "FC Dallas vs St. Louis CITY SC",
    "detalle": "Toyota Stadium",
    "prioridad": 1,
    "motivos": [],
@@ -3061,12 +2910,28 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-col.1-401937613",
+   "fecha": "2026-12-06",
+   "hora": "18:30",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Independiente Medellín vs Atlético Nacional",
+   "detalle": "Atanasio Girardot",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay",
+    "James Rodríguez · Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-usa.1-401937447",
    "fecha": "2026-12-06",
    "hora": "18:30",
    "tipo": "partido",
    "competencia": "MLS",
-   "titulo": "Vancouver Whitecaps vs TBD Away",
+   "titulo": "Vancouver Whitecaps vs San Jose Earthquakes",
    "detalle": "BC Place",
    "prioridad": 1,
    "motivos": [],
