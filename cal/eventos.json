@@ -1,51 +1,8 @@
 {
- "actualizado": "2026-12-03T17:19:07.690Z",
+ "actualizado": "2026-12-04T09:40:58.230Z",
  "errores": [],
- "total": 479,
+ "total": 476,
  "eventos": [
-  {
-   "id": "espn-por.1-401885403",
-   "fecha": "2026-11-02",
-   "hora": "15:15",
-   "tipo": "partido",
-   "competencia": "Liga de Portugal",
-   "titulo": "Benfica vs Alverca",
-   "detalle": "Estádio da Luz",
-   "prioridad": 2,
-   "motivos": [
-    "Richard Ríos"
-   ],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877772",
-   "fecha": "2026-11-02",
-   "hora": "16:05",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Águilas Doradas vs Fortaleza CEIF",
-   "detalle": "Atanasio Girardot",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877914",
-   "fecha": "2026-11-02",
-   "hora": "20:15",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Atlético Bucaramanga vs Atlético Nacional",
-   "detalle": "Estadio Alfonso López",
-   "prioridad": 3,
-   "motivos": [
-    "James Rodríguez · Liga BetPlay"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-uefa.champions-401915311",
    "fecha": "2026-11-03",
@@ -2592,7 +2549,7 @@
    "detalle": "1st Leg · Estadio BBVA",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-0",
    "fuente": "ESPN"
   },
   {
@@ -2740,13 +2697,13 @@
    "fuente": "ESPN"
   },
   {
-   "id": "espn-col.1-401937615",
+   "id": "espn-col.1-401937616",
    "fecha": "2026-12-05",
-   "hora": "16:45",
+   "hora": "19:00",
    "tipo": "partido",
    "competencia": "Liga BetPlay",
-   "titulo": "Deportivo Cali vs América de Cali",
-   "detalle": "Deportivo Cali",
+   "titulo": "Atlético Bucaramanga vs Millonarios",
+   "detalle": "Estadio Alfonso López",
    "prioridad": 3,
    "motivos": [
     "Liga BetPlay"
@@ -2755,13 +2712,13 @@
    "fuente": "ESPN"
   },
   {
-   "id": "espn-col.1-401937616",
+   "id": "espn-col.1-401937615",
    "fecha": "2026-12-05",
-   "hora": "19:15",
+   "hora": "19:00",
    "tipo": "partido",
    "competencia": "Liga BetPlay",
-   "titulo": "Atlético Bucaramanga vs Millonarios",
-   "detalle": "Estadio Alfonso López",
+   "titulo": "Deportivo Cali vs América de Cali",
+   "detalle": "Deportivo Cali",
    "prioridad": 3,
    "motivos": [
     "Liga BetPlay"
@@ -2869,21 +2826,6 @@
    "fuente": "ESPN"
   },
   {
-   "id": "espn-col.1-401937614",
-   "fecha": "2026-12-06",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Once Caldas vs Independiente Santa Fe",
-   "detalle": "Palogrande",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
    "id": "espn-usa.1-401937600",
    "fecha": "2026-12-06",
    "hora": "15:30",
@@ -2921,6 +2863,21 @@
    "motivos": [
     "Liga BetPlay",
     "James Rodríguez · Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401937614",
+   "fecha": "2026-12-06",
+   "hora": "18:30",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Once Caldas vs Independiente Santa Fe",
+   "detalle": "Palogrande",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
    ],
    "estado": "",
    "fuente": "ESPN"
