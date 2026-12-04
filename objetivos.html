@@ -116,6 +116,7 @@ Promise.all(["objetivos.json","shop.json","data.json","funnel.json"].map(u=>fetc
   // plan por día desde las fases
   const planV=[],planP=[];
   O.fases.forEach(f=>{const n=f.fin-f.ini+1;for(let d=f.ini;d<=f.fin;d++){planV[d]=f.ventas/n;planP[d]=f.pauta?f.pauta[d-f.ini]:f.pauta_dia}});
+  if(O.meta_diaria&&O.meta_diaria.ventas){O.meta_diaria.ventas.forEach((v,i)=>{planV[i+1]=v})}
   let espV=0,espP=0;for(let d=1;d<=dia;d++){espV+=planV[d]||0;espP+=planP[d]||0}
   const fracEsp=espV/M.ventas;
 
@@ -171,7 +172,7 @@ Promise.all(["objetivos.json","shop.json","data.json","funnel.json"].map(u=>fetc
 
   const FR=[
    ["Ventas lf10.com","Suma de ventas de la tienda en línea en el mes","Shopify (tienda en línea), cargado a diario en shop.json"],
-   ["Deberíamos ir en","Suma de la meta diaria de cada fase hasta el último día con datos (meta de la fase ÷ días de la fase)","objetivos.json, fases de la estrategia"],
+   ["Deberíamos ir en","Suma de la meta diaria de ventas hasta el último día con datos","Meta diaria de Nicolás (META_DIARIA_LF10.xlsx) en objetivos.json"],
    ["Faltan al día","(Meta del mes − ventas) ÷ días que quedan","Cálculo"],
    ["Pedidos","Número de pedidos de la tienda en línea","Shopify"],
    ["Visitas","Suma de sesiones del mes","Embudo de Shopify (funnel.json)"],

@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "nota": "Metas de diciembre 2026 (estrategia Navidad de 10). Los valores 'manual' se actualizan a mano cuando se tengan.",
+  "nota": "Metas de diciembre 2026, campaña 'La Navidad se juega en LF10'. Meta diaria de ventas de lf10.com: archivo META_DIARIA_LF10.xlsx de Nicolás (4 dic). Los valores 'manual' se actualizan a mano.",
   "metas": {
     "ventas": 500000000,
     "pedidos": 1512,
@@ -12,7 +12,7 @@
     "compras_pauta": 800,
     "costo_venta": 28750,
     "ventas_pauta": 21.7,
-    "recompra": 0.10,
+    "recompra": 0.1,
     "base": 40000000
   },
   "referencia_noviembre": {
@@ -24,14 +24,101 @@
     "recompra": 0.088
   },
   "fases": [
-    {"nombre": "Arranque", "ini": 1, "fin": 6, "ventas": 70000000, "pauta": [1250000, 1250000, 600000, 600000, 600000, 600000]},
-    {"nombre": "Guía de regalos", "ini": 7, "fin": 13, "ventas": 110000000, "pauta_dia": 714286},
-    {"nombre": "Pico de regalos", "ini": 14, "fin": 22, "ventas": 200000000, "pauta_dia": 1044444},
-    {"nombre": "Última hora", "ini": 23, "fin": 24, "ventas": 40000000, "pauta_dia": 700000},
-    {"nombre": "Estrena y cambia", "ini": 25, "fin": 31, "ventas": 80000000, "pauta_dia": 328571}
+    {
+      "nombre": "Arranque",
+      "ini": 1,
+      "fin": 6,
+      "ventas": 80000000,
+      "pauta": [
+        1250000,
+        1250000,
+        600000,
+        600000,
+        600000,
+        600000
+      ]
+    },
+    {
+      "nombre": "Compra con tiempo",
+      "ini": 7,
+      "fin": 19,
+      "ventas": 235000000,
+      "pauta_dia": 1115385
+    },
+    {
+      "nombre": "Último minuto",
+      "ini": 20,
+      "fin": 24,
+      "ventas": 100000000,
+      "pauta_dia": 320000
+    },
+    {
+      "nombre": "Estrena y cambia",
+      "ini": 25,
+      "fin": 31,
+      "ventas": 85000000,
+      "pauta_dia": 285714
+    }
   ],
   "manual": {
-    "recompra": {"valor": 0.088, "fecha": "2026-11-24", "fuente": "Shopify: 439 de 4.979 compradores"},
-    "base": {"valor": null, "fecha": null, "fuente": "Correo (Shopify Messaging) + carritos recuperados + ventas por WhatsApp (Excel de servicio al cliente)"}
+    "recompra": {
+      "valor": 0.088,
+      "fecha": "2026-11-24",
+      "fuente": "Shopify: 439 de 4.979 compradores"
+    },
+    "base": {
+      "valor": null,
+      "fecha": null,
+      "fuente": "Correo (Shopify Messaging) + carritos recuperados + ventas por WhatsApp (Excel de servicio al cliente)"
+    }
+  },
+  "meta_diaria": {
+    "fuente": "META_DIARIA_LF10.xlsx, hoja LF10 (Nicolás, 4 dic 2026)",
+    "ventas": [
+      10000000,
+      10000000,
+      10000000,
+      10000000,
+      20000000,
+      20000000,
+      10000000,
+      10000000,
+      15000000,
+      10000000,
+      20000000,
+      20000000,
+      20000000,
+      25000000,
+      10000000,
+      15000000,
+      30000000,
+      25000000,
+      25000000,
+      25000000,
+      25000000,
+      10000000,
+      15000000,
+      25000000,
+      5000000,
+      20000000,
+      20000000,
+      10000000,
+      10000000,
+      10000000,
+      10000000
+    ]
+  },
+  "metas_marketplaces": {
+    "fuente": "META_DIARIA_LF10.xlsx, hoja METAS SELLERS",
+    "total": 300000000,
+    "dafiti": 127500000,
+    "falabella": 157500000,
+    "mercado_libre": 15000000,
+    "noviembre_real": {
+      "lf10com": 286595800,
+      "dafiti": 60333380,
+      "falabella": 72428500,
+      "mercado_libre": 9126900
+    }
   }
 }
