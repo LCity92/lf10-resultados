@@ -1,144 +1,8 @@
 {
- "actualizado": "2026-12-04T09:40:58.230Z",
+ "actualizado": "2026-12-04T20:50:56.532Z",
  "errores": [],
- "total": 476,
+ "total": 468,
  "eventos": [
-  {
-   "id": "espn-uefa.champions-401915311",
-   "fecha": "2026-11-03",
-   "hora": "12:45",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Galatasaray vs VfB Stuttgart",
-   "detalle": "RAMS Park",
-   "prioridad": 2,
-   "motivos": [
-    "Davinson Sánchez"
-   ],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915310",
-   "fecha": "2026-11-03",
-   "hora": "12:45",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Shakhtar Donetsk vs Sporting CP",
-   "detalle": "Stamford Bridge",
-   "prioridad": 2,
-   "motivos": [
-    "Luis Javier Suárez"
-   ],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915386",
-   "fecha": "2026-11-03",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Atlético Madrid vs Bayern Munich",
-   "detalle": "Riyadh Air Metropolitano",
-   "prioridad": 3,
-   "motivos": [
-    "Luis Díaz (Lucho) / camisetas Adidas"
-   ],
-   "estado": "Final: 0-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915387",
-   "fecha": "2026-11-03",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Barcelona vs Aston Villa",
-   "detalle": "Spotify Camp Nou",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 3-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915384",
-   "fecha": "2026-11-03",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Bodo/Glimt vs Lille",
-   "detalle": "Aspmyra Stadion",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915307",
-   "fecha": "2026-11-03",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Feyenoord Rotterdam vs Internazionale",
-   "detalle": "De Kuip",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-3",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915385",
-   "fecha": "2026-11-03",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "LASK Linz vs Slovan Bratislava",
-   "detalle": "Raiffeisen Arena (Linz)",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 4-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915308",
-   "fecha": "2026-11-03",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Manchester United vs AS Roma",
-   "detalle": "Old Trafford",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 3-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915309",
-   "fecha": "2026-11-03",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Villarreal vs Paris Saint-Germain",
-   "detalle": "Estadio de la Cerámica",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-6",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877912",
-   "fecha": "2026-11-03",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Deportivo Pereira vs Deportes Tolima",
-   "detalle": "Hernán Ramirez Villegas",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-3",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-col.1-401877896",
    "fecha": "2026-11-03",
@@ -2573,7 +2437,7 @@
    "motivos": [
     "Selección Colombia (todas las categorías, masculina y femenina)"
    ],
-   "estado": "",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2588,7 +2452,7 @@
    "motivos": [
     "Davinson Sánchez"
    ],
-   "estado": "",
+   "estado": "Final: 3-2",
    "fuente": "ESPN"
   },
   {
@@ -2603,7 +2467,7 @@
    "motivos": [
     "Luis Díaz (Lucho) / camisetas Adidas"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2618,7 +2482,7 @@
    "motivos": [
     "Luis Javier Suárez"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -6698,6 +6562,36 @@
    "prioridad": 2,
    "motivos": [
     "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ger.1-401884572",
+   "fecha": "2027-04-03",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Bundesliga",
+   "titulo": "Bayer Leverkusen vs Borussia Dortmund",
+   "detalle": "BayArena",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ger.1-401884574",
+   "fecha": "2027-04-03",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Bundesliga",
+   "titulo": "Bayern Munich vs Hamburg SV",
+   "detalle": "Allianz Arena",
+   "prioridad": 3,
+   "motivos": [
+    "Luis Díaz (Lucho) / camisetas Adidas"
    ],
    "estado": "",
    "fuente": "ESPN"
