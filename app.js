@@ -35,10 +35,13 @@ function extraK(){const X=(window.EXTRA&&EXTRA.d)||{};const t={i:0,c:0,f:0},per=
    ...(st.plats.has("META")?[["Seguidores Instagram por pauta",fmtN((per.META||[0,0,0])[2]),"Ganados con los anuncios de Meta"]]:[]),
    ...(st.plats.has("TIKTOK")?[["Seguidores TikTok por pauta",fmtN((per.TIKTOK||[0,0,0])[2]),"Ganados con los anuncios de TikTok"]]:[])]}
 function kpis(a,rows){const nd=Math.round((new Date(st.to+"T12:00:00")-new Date(st.from+"T12:00:00"))/864e5)+1;
-  let shopK=null;try{if(window.SHOP){const XD=exclDay();let t=0,v=0,n=0,l=null;for(const r of SHOP.daily){if(r[0]<st.from||r[0]>st.to)continue;const x=XD[r[0]]||[0,0];t+=Math.max(r[1]-x[0],0);v+=Math.max(r[2]-x[1],0);n++;l=r[0]}
-    if(n)shopK=["Ventas totales Shopify",fmtN(t),`${fmt$(v)}${l<st.to?" · hasta el "+fdate(l):""}`,0,t]}}catch(e){console.error(e)}
+  let shopK=null,ticketK=null;try{if(window.SHOP){const XD=exclDay();let t=0,v=0,n=0,l=null;for(const r of SHOP.daily){if(r[0]<st.from||r[0]>st.to)continue;const x=XD[r[0]]||[0,0];t+=Math.max(r[1]-x[0],0);v+=Math.max(r[2]-x[1],0);n++;l=r[0]}
+    if(n){shopK=["Ventas totales Shopify",fmtN(t),`${fmt$(v)}${l<st.to?" · hasta el "+fdate(l):""}`,0,t];
+      if(t){const tk=v/t;const pf=new Date(new Date(st.from+"T12:00:00")-nd*864e5).toISOString().slice(0,10),pt=new Date(new Date(st.from+"T12:00:00")-864e5).toISOString().slice(0,10);let pt2=0,pv=0;for(const r of SHOP.daily){if(r[0]<pf||r[0]>pt)continue;const x=XD[r[0]]||[0,0];pt2+=Math.max(r[1]-x[0],0);pv+=Math.max(r[2]-x[1],0)}
+        let sub="Venta total ÷ pedidos";if(pt2){const ch=Math.round((tk/(pv/pt2)-1)*100);sub=`${ch>=0?"+":""}${ch}% vs. ${nd} días anteriores (${fmt$(pv/pt2)})`}
+        ticketK=["Ticket promedio",fmt$(tk),sub]}}}}catch(e){console.error(e)}
   const pct=shopK&&shopK[4]?` · ${Math.round(a.ven/shopK[4]*100)}% de la tienda`:"";
-  const K=[...(shopK?[shopK]:[]),["Ventas por pauta",fmtN(a.ven),`${(a.ven/nd).toLocaleString("es-CO",{maximumFractionDigits:1})} por día · ${nd} días${pct}`,1],
+  const K=[...(shopK?[shopK]:[]),...(ticketK?[ticketK]:[]),["Ventas por pauta",fmtN(a.ven),`${(a.ven/nd).toLocaleString("es-CO",{maximumFractionDigits:1})} por día · ${nd} días${pct}`,1],
    ["Costo por venta promedio",a.cpv!=null?fmt$(a.cpv):"—","Inversión en ventas ÷ ventas"],
    ["Inversión",fmt$(a.sp),`${fmt$(a.sp/nd)} por día`],
    ...(a.msg?[["Conversaciones por WhatsApp",fmtN(a.msg),`${fmt$(a.spMsg/a.msg)} por conversación · ${fmt$(a.spMsg)} invertidos`]]:[]),
@@ -138,6 +141,7 @@ function shopRender(){
   document.getElementById('shopk').innerHTML=rows.length?`<div><span>Pedidos en la tienda (Shopify)</span><b>${fmtN(T)}</b><span>${fdate(from)} – ${fdate(to)}</span></div>
    <div><span>Ventas por pauta (reportadas por las plataformas)</span><b style="color:var(--paid)">${fmtN(P)}</b><span>Meta + TikTok + Google</span></div>
    <div><span>Ventas orgánicas</span><b>${fmtN(O)}</b><span>Pedidos de la tienda menos ventas por pauta</span></div>
+   <div><span>Ticket promedio</span><b>${T?fmt$(S$/T):'—'}</b><span>Venta total ÷ pedidos</span></div>
    <div><span>Venta total de la tienda</span><b>${fmt$(S$)}</b><span>Shopify${XD&&Object.keys(XD).length?' · sin los productos de campañas desmarcadas':', todos los canales'}</span></div>`:'<div><span>Sin datos de la tienda para estas fechas (hay desde el 1 de agosto).</span></div>';
   drawChart('cShop',rows.map(r=>r.d),[
     {label:'Orgánicas',data:rows.map(r=>r.o),backgroundColor:css('--organic'),borderColor:css('--surface'),borderWidth:{top:2},borderSkipped:'bottom',maxBarThickness:28},
@@ -145,10 +149,10 @@ function shopRender(){
   const per=[{label:'Sin pauta',from:'2026-08-07',to:'2026-08-27',note:'7–27 ago'},{label:'Con pauta LF10',from:'2026-08-28',to:'2026-10-06',note:'28 ago – 6 oct'},{label:'Pauta apagada',from:'2026-10-07',to:'2026-10-14',note:'7–14 oct'},{label:'Pauta reactivada',from:'2026-10-15',to:last,note:'desde 15 oct'}];
   const f1=x=>x.toLocaleString('es-CO',{maximumFractionDigits:1});
   const pr=p=>{const Rr=SD.filter(r=>r[0]>=p.from&&r[0]<=p.to),n=Rr.length||1;const t=Rr.reduce((a,r)=>a+r[1],0),pp=Rr.reduce((a,r)=>a+(PD[r[0]]||0),0),oo=Rr.reduce((a,r)=>a+Math.max(r[1]-(PD[r[0]]||0),0),0),s=Rr.reduce((a,r)=>a+r[2],0);
-    return `<tr${p.hi?' class="hi"':''}><td><b>${p.label}</b><small>${p.note} · ${Rr.length} días</small></td><td class="big">${f1(t/n)}</td><td>${f1(pp/n)}</td><td>${f1(oo/n)}</td><td>${fmt$(s/n)}</td></tr>`};
+    return `<tr${p.hi?' class="hi"':''}><td><b>${p.label}</b><small>${p.note} · ${Rr.length} días</small></td><td class="big">${f1(t/n)}</td><td>${f1(pp/n)}</td><td>${f1(oo/n)}</td><td>${fmt$(s/n)}</td><td>${t?fmt$(s/t):'—'}</td></tr>`};
   per[1].hi=true;per[3].hi=true;
   const perV=(st.from===MIN&&st.to===MAX)?per:per.map(p=>{const f=p.from<from?from:p.from,t=p.to>to?to:p.to;return f>t?null:{...p,from:f,to:t,note:f===t?fdate(f):fdate(f)+' – '+fdate(t)}}).filter(Boolean);
-  document.getElementById('periods').innerHTML=`<div class="ptwrap"><table class="pt"><thead><tr><th>Promedio por día</th><th>Pedidos en la tienda</th><th>Ventas por pauta</th><th>Ventas orgánicas</th><th>Venta en pesos</th></tr></thead><tbody>${perV.map(pr).join('')}</tbody></table></div>`;
+  document.getElementById('periods').innerHTML=`<div class="ptwrap"><table class="pt"><thead><tr><th>Promedio por día</th><th>Pedidos en la tienda</th><th>Ventas por pauta</th><th>Ventas orgánicas</th><th>Venta en pesos</th><th>Ticket promedio</th></tr></thead><tbody>${perV.map(pr).join('')}</tbody></table></div>`;
   // historia semanal: pedidos tienda; pauta = ventas reportadas por plataformas (desde 27 ago)
   const wl0=SHOP.weekly.map(r=>r[0]);let W=SHOP.weekly.map((r,i)=>{const end=wl0[i+1]||'2099-12-31';let o=0;for(const d in XD){if(d>=r[0]&&d<end)o+=XD[d][0]}return [r[0],Math.max(r[1]-o,0)]}), wl=wl0;
   let wkPaid=wl.map((w,i)=>{const end=wl[i+1]||'2099-12-31';let s=0;for(const d in PD){if(d>=w&&d<end)s+=PD[d]}return s});
