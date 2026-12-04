@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Objetivos LF10</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#141312">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f5f4f2; --surface:#fcfcfb; --line:#e3e1dd; --grid:#ecebe8;
+  --fg:#141312; --fg2:#57534e; --muted:#8a857f;
+  --accent:#9b2c1f; --accent-soft:#f3e3df; --chip:#efedea;
+  --ok:#1f8a5b; --warn:#c98a12; --bad:#c0392b; --track:#e7e4df;
+  --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#121211; --surface:#1a1a19; --line:#2e2d2b; --grid:#262524;
+  --fg:#f6f5f2; --fg2:#c3c2b7; --muted:#8f8c85;
+  --accent:#e0765f; --accent-soft:#3a211c; --chip:#262523;
+  --ok:#2fae76; --warn:#e0a83a; --bad:#e0624f; --track:#2c2b29; color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:14px;line-height:1.45}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 20px 48px;display:grid;gap:20px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;border-bottom:2px solid var(--fg);padding-bottom:12px}
+h1{font-family:var(--display);font-weight:600;font-size:26px;margin:0;text-transform:uppercase;letter-spacing:.06em}
+h2{font-family:var(--display);font-weight:600;font-size:19px;margin:0 0 10px;text-transform:uppercase;letter-spacing:.05em;color:var(--fg2)}
+.nav a{font-size:13px;color:var(--fg2);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;margin-left:6px;white-space:nowrap}
+.sub{font-size:13px;color:var(--fg2)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.hero{display:grid;gap:10px}
+.hero .big{font-family:var(--display);font-size:44px;font-weight:700;line-height:1}
+.hero .row{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13px;color:var(--fg2)}
+.hero .row b{color:var(--fg)}
+.thermo{position:relative;height:34px;border-radius:999px;background:var(--track);overflow:visible;margin-top:22px}
+.thermo .fill{position:absolute;left:0;top:0;bottom:0;border-radius:999px}
+.thermo .phase{position:absolute;top:-20px;font-size:11px;color:var(--muted);border-left:1px dashed var(--line);padding-left:4px;height:54px;white-space:nowrap}
+.thermo .exp{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--fg);border-radius:2px}
+.thermo .exptag{position:absolute;top:40px;font-size:11px;color:var(--fg);transform:translateX(-50%);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.g{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 14px 12px;display:grid;gap:4px;justify-items:center;text-align:center}
+.g .t{font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--fg2);font-weight:600}
+.g .v{font-family:var(--display);font-size:28px;font-weight:700;line-height:1}
+.g .m{font-size:12px;color:var(--muted)}
+.g .s{font-size:12px;font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--fg2)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--fg2);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td code{font-size:12px;background:var(--chip);padding:1px 5px;border-radius:4px}
+.tw{overflow-x:auto}
+.att{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.att .k{font-family:var(--display);font-size:30px;font-weight:700}
+.note{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><h1>Objetivos del mes · <span id="mesNom"></span></h1><div class="sub" id="corte"></div></div>
+  <div class="nav"><a href="index.html">← Tablero de pauta</a><a href="calendario.html">Calendario y noticias</a></div>
+</header>
+
+<section class="card hero" id="hero"></section>
+
+<section>
+  <h2>Termómetros</h2>
+  <div class="legend" style="margin-bottom:10px"><span><i style="background:var(--ok)"></i>En meta o adelantados</span><span><i style="background:var(--warn)"></i>Hasta 10% atrás</span><span><i style="background:var(--bad)"></i>Más de 10% atrás</span><span><i style="background:var(--fg)"></i>Raya negra: dónde deberíamos ir hoy o la meta</span></div>
+  <div class="grid" id="gauges"></div>
+</section>
+
+<section class="card">
+  <h2>La pauta, contada de tres maneras</h2>
+  <p class="sub" style="margin-top:0">Ninguna medición sola es la verdad. Las plataformas cuentan de más, la última visita en Shopify cuenta de menos, y la comparación con días sin pauta es la mejor señal de cuánto vende la pauta.</p>
+  <div class="att" id="att"></div>
+</section>
+
+<section class="card">
+  <h2>Cómo se calcula cada dato</h2>
+  <div class="tw"><table id="form"><thead><tr><th>Indicador</th><th>Fórmula</th><th>De dónde sale</th></tr></thead><tbody></tbody></table></div>
+  <p class="note" id="nota"></p>
+</section>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const fmt$=v=>v==null?"—":"$"+Math.round(v).toLocaleString("es-CO");
+const fmtM=v=>v==null?"—":"$"+(v/1e6).toLocaleString("es-CO",{maximumFractionDigits:1})+" M";
+const fmtN=v=>v==null?"—":Math.round(v).toLocaleString("es-CO");
+const fmtP=(v,d=2)=>v==null?"—":(v*100).toLocaleString("es-CO",{minimumFractionDigits:d,maximumFractionDigits:d})+"%";
+const MESES=["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
+const BASE_SIN_PAUTA=10; // pedidos al día sin pauta (referencia del equipo, nov 2026)
+
+Promise.all(["objetivos.json","shop.json","data.json","funnel.json"].map(u=>fetch(u+"?v="+Date.now()).then(r=>r.json()))).then(([O,S,D,F])=>{
+  const mes=O.mes, [Y,Mo]=mes.split("-").map(Number), diasMes=new Date(Y,Mo,0).getDate();
+  const M=O.metas;
+  const tienda=S.daily.filter(r=>r[0].startsWith(mes));
+  const ult=tienda.length?tienda[tienda.length-1][0]:null;
+  const dia=ult?Number(ult.slice(8,10)):0;
+  const ventas=tienda.reduce((s,r)=>s+r[2],0), pedidos=tienda.reduce((s,r)=>s+r[1],0);
+  const fun=F.daily.filter(r=>r[0].startsWith(mes)&&r[0]<=ult);
+  const visitas=fun.reduce((s,r)=>s+r[1],0), compFun=fun.reduce((s,r)=>s+r[4],0);
+  const pauta=D.filter(r=>r[0].startsWith(mes)&&r[0]<=ult);
+  const inversion=pauta.reduce((s,r)=>s+(r[8]||0),0);
+  const compPauta=pauta.filter(r=>r[6]==="VENTAS").reduce((s,r)=>s+(r[7]||0),0);
+  const invVentas=pauta.filter(r=>r[6]==="VENTAS").reduce((s,r)=>s+(r[8]||0),0);
+
+  // plan por día desde las fases
+  const planV=[],planP=[];
+  O.fases.forEach(f=>{const n=f.fin-f.ini+1;for(let d=f.ini;d<=f.fin;d++){planV[d]=f.ventas/n;planP[d]=f.pauta?f.pauta[d-f.ini]:f.pauta_dia}});
+  let espV=0,espP=0;for(let d=1;d<=dia;d++){espV+=planV[d]||0;espP+=planP[d]||0}
+  const fracEsp=espV/M.ventas;
+
+  $("#mesNom").textContent=MESES[Mo-1]+" "+Y;
+  $("#corte").textContent=ult?`Datos al ${dia} de ${MESES[Mo-1]} (día ${dia} de ${diasMes}). Se actualiza con el tablero diario.`:"Todavía no hay datos de este mes.";
+
+  // héroe: termómetro de ventas
+  const falta=Math.max(0,M.ventas-ventas), quedan=diasMes-dia, porDia=quedan?falta/quedan:0;
+  const ratioV=espV?ventas/espV:1;
+  const col=r=>r>=1?"var(--ok)":r>=.9?"var(--warn)":"var(--bad)";
+  let acc=0;const fases=O.fases.map(f=>{const x=acc/M.ventas;acc+=f.ventas;return `<div class="phase" style="left:${x*100}%">${f.nombre}</div>`}).join("");
+  $("#hero").innerHTML=`
+    <div class="sub">Ventas de lf10.com en el mes</div>
+    <div class="big">${fmtM(ventas)} <span style="font-size:22px;color:var(--fg2)">de ${fmtM(M.ventas)}</span></div>
+    <div class="row"><span>Avance: <b>${fmtP(ventas/M.ventas,1)}</b></span><span>Deberíamos ir en: <b>${fmtM(espV)}</b> (${fmtP(fracEsp,1)})</span><span>${ventas>=espV?"Adelantados":"Atrasados"}: <b>${fmtM(Math.abs(ventas-espV))}</b></span><span>Faltan: <b>${fmtM(falta)}</b> en ${quedan} días → <b>${fmtM(porDia)} al día</b></span></div>
+    <div class="thermo">${fases}<div class="fill" style="width:${Math.min(100,ventas/M.ventas*100)}%;background:${col(ratioV)}"></div><div class="exp" style="left:${fracEsp*100}%"></div><div class="exptag" style="left:${fracEsp*100}%">Hoy deberíamos ir aquí</div></div>
+    <div style="height:18px"></div>`;
+
+  // tacómetros
+  const G=[];
+  const avance=(t,val,meta,esp,fmtv,inv)=>{const r=inv?(esp?esp/Math.max(val,1):1):(esp?val/esp:1);G.push({t,val:fmtv(val),frac:val/meta,mark:esp/meta,col:col(inv?(val<=esp?1:esp/val):r),m:`Meta ${fmtv(meta)} · hoy ${fmtv(esp)}`,s:inv?(val<=esp*1.0?"Dentro del plan":"Por encima del plan"):(val>=esp?"Adelantados":`Atrás ${fmtP(1-val/esp,0)}`)})};
+  const tasa=(t,val,meta,min,max,fmtv,menorMejor,extra)=>{if(val==null){G.push({t,val:"—",frac:0,mark:(meta-min)/(max-min),col:"var(--muted)",m:"Sin dato todavía",s:extra||""});return}
+    const r=menorMejor?meta/val:val/meta;G.push({t,val:fmtv(val),frac:(val-min)/(max-min),mark:(meta-min)/(max-min),col:col(r),m:`Meta ${menorMejor?"máx. ":""}${fmtv(meta)}`,s:extra||(r>=1?"En meta":`A ${fmtP(Math.abs(1-r),0)} de la meta`)})};
+  avance("Pedidos",pedidos,M.pedidos,M.pedidos*fracEsp,fmtN);
+  avance("Visitas",visitas,M.visitas,M.visitas*fracEsp,fmtN);
+  tasa("Ticket promedio",pedidos?ventas/pedidos:null,M.ticket,250000,400000,fmt$,false,pedidos&&ventas/pedidos<M.ticket_alarma?"Alarma: bajo $300.000":null);
+  tasa("Conversión",visitas?pedidos/visitas:null,M.conversion,0,.012,v=>fmtP(v,2),false);
+  avance("Inversión en pauta",inversion,M.pauta_tope,espP,fmtM,true);
+  avance("Compras por pauta",compPauta,M.compras_pauta,M.compras_pauta*(espP/M.pauta_tope),fmtN);
+  tasa("Costo por venta",compPauta?invVentas/compPauta:null,M.costo_venta,0,60000,fmt$,true);
+  tasa("Ventas ÷ pauta",inversion?ventas/inversion:null,M.ventas_pauta,0,30,v=>v.toLocaleString("es-CO",{maximumFractionDigits:1})+" veces",false);
+  const rec=O.manual.recompra;tasa("Recompra",rec.valor,M.recompra,0,.3,v=>fmtP(v,1),false,rec.fecha?`Dato manual del ${rec.fecha}`:null);
+  const bs=O.manual.base;tasa("Correo, carritos y WhatsApp",bs.valor,M.base,0,M.base*1.2,fmtM,false,bs.valor==null?"Dato manual: falta cargarlo":null);
+
+  const arc=(f)=>{f=Math.max(0,Math.min(1,f));const a=Math.PI*(1-f);return [100+80*Math.cos(a),100-80*Math.sin(a)]};
+  $("#gauges").innerHTML=G.map(g=>{const [x,y]=arc(g.frac),[mx,my]=arc(g.mark),[ix,iy]=[100+66*Math.cos(Math.PI*(1-Math.max(0,Math.min(1,g.mark)))),100-66*Math.sin(Math.PI*(1-Math.max(0,Math.min(1,g.mark))))];
+    const big=0;return `<div class="g"><div class="t">${g.t}</div>
+    <svg viewBox="0 0 200 112" width="210" height="118" role="img" aria-label="${g.t}: ${g.val}">
+      <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="var(--track)" stroke-width="16" stroke-linecap="round"/>
+      ${g.frac>0?`<path d="M20 100 A80 80 0 0 1 ${x.toFixed(1)} ${y.toFixed(1)}" fill="none" stroke="${g.col}" stroke-width="16" stroke-linecap="round"/>`:""}
+      <line x1="${ix.toFixed(1)}" y1="${iy.toFixed(1)}" x2="${(100+94*Math.cos(Math.PI*(1-Math.max(0,Math.min(1,g.mark))))).toFixed(1)}" y2="${(100-94*Math.sin(Math.PI*(1-Math.max(0,Math.min(1,g.mark))))).toFixed(1)}" stroke="var(--fg)" stroke-width="3"/>
+      <line x1="100" y1="100" x2="${(100+58*Math.cos(Math.PI*(1-Math.max(0,Math.min(1,g.frac))))).toFixed(1)}" y2="${(100-58*Math.sin(Math.PI*(1-Math.max(0,Math.min(1,g.frac))))).toFixed(1)}" stroke="var(--fg2)" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="100" cy="100" r="5" fill="var(--fg2)"/>
+    </svg>
+    <div class="v">${g.val}</div><div class="m">${g.m}</div><div class="s" style="color:${g.col}">${g.s}</div></div>`}).join("");
+
+  // atribución
+  const pDia=dia?pedidos/dia:0, incr=pDia?Math.max(0,(pDia-BASE_SIN_PAUTA)/pDia):0;
+  $("#att").innerHTML=`
+   <div><div class="k">${pedidos?fmtP(Math.min(1,compPauta/pedidos),0):"—"}</div><b>Lo que dicen las plataformas</b><div class="note">${fmtN(compPauta)} compras atribuidas por Meta, TikTok y Google ÷ ${fmtN(pedidos)} pedidos. Cuenta de más: suma a quien vio o tocó un anuncio, aunque haya comprado días después y por otro camino.</div></div>
+   <div><div class="k">${fmtP(incr,0)}</div><b>Lo que agrega la pauta</b><div class="note">(${pDia.toLocaleString("es-CO",{maximumFractionDigits:1})} pedidos al día − ${BASE_SIN_PAUTA} que se venden sin pauta) ÷ pedidos al día. Es la medida más justa: cuánto cae la venta cuando la pauta se apaga.</div></div>
+   <div><div class="k">${inversion?((ventas*incr)/inversion).toLocaleString("es-CO",{maximumFractionDigits:1}):"—"} veces</div><b>Retorno real estimado de la pauta</b><div class="note">Ventas del mes × lo que agrega la pauta ÷ inversión. Sirve para planear; el ROAS de las plataformas siempre sale más alto.</div></div>`;
+
+  const FR=[
+   ["Ventas lf10.com","Suma de ventas de la tienda en línea en el mes","Shopify (tienda en línea), cargado a diario en shop.json"],
+   ["Deberíamos ir en","Suma de la meta diaria de cada fase hasta el último día con datos (meta de la fase ÷ días de la fase)","objetivos.json, fases de la estrategia"],
+   ["Faltan al día","(Meta del mes − ventas) ÷ días que quedan","Cálculo"],
+   ["Pedidos","Número de pedidos de la tienda en línea","Shopify"],
+   ["Visitas","Suma de sesiones del mes","Embudo de Shopify (funnel.json)"],
+   ["Ticket promedio","Ventas ÷ pedidos","Shopify"],
+   ["Conversión","Pedidos ÷ visitas","Shopify"],
+   ["Inversión en pauta","Suma del gasto de Meta, TikTok y Google; se compara con el gasto planeado hasta hoy","Tablero de pauta (data.json)"],
+   ["Compras por pauta","Compras que reportan las plataformas en campañas de ventas","Meta, TikTok y Google"],
+   ["Costo por venta","Inversión en campañas de ventas ÷ compras por pauta","Meta, TikTok y Google"],
+   ["Ventas ÷ pauta","Ventas totales de lf10.com ÷ inversión total en pauta","Shopify + plataformas"],
+   ["ROAS","Valor de las compras que reporta la plataforma ÷ inversión de esa plataforma","Cada plataforma (se revisa en su administrador)"],
+   ["Lo que agrega la pauta","(Pedidos al día − 10 pedidos al día sin pauta) ÷ pedidos al día","Shopify + referencia de días sin pauta"],
+   ["Recompra","Clientes con 2 compras o más ÷ clientes que han comprado","Shopify, Clientes (dato manual)"],
+   ["Correo, carritos y WhatsApp","Ventas atribuidas a correos + carritos recuperados + ventas que cierra servicio al cliente por WhatsApp","Shopify Messaging y Excel de servicio al cliente (dato manual)"]];
+  $("#form tbody").innerHTML=FR.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
+  $("#nota").textContent=`Metas en objetivos.json. Referencia de noviembre: ${fmtM(O.referencia_noviembre.ventas)}, ${fmtN(O.referencia_noviembre.pedidos)} pedidos, ${fmtN(O.referencia_noviembre.visitas)} visitas, ${fmtM(O.referencia_noviembre.pauta)} de pauta.`;
+}).catch(e=>{$("#hero").textContent="No se pudieron cargar los datos: "+e.message});
+</script>
+</body>
+</html>

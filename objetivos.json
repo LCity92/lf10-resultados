@@ -1,0 +1,37 @@
+{
+  "mes": "2026-12",
+  "nota": "Metas de diciembre 2026 (estrategia Navidad de 10). Los valores 'manual' se actualizan a mano cuando se tengan.",
+  "metas": {
+    "ventas": 500000000,
+    "pedidos": 1512,
+    "ticket": 331000,
+    "ticket_alarma": 300000,
+    "visitas": 216000,
+    "conversion": 0.007,
+    "pauta_tope": 23000000,
+    "compras_pauta": 800,
+    "costo_venta": 28750,
+    "ventas_pauta": 21.7,
+    "recompra": 0.10,
+    "base": 40000000
+  },
+  "referencia_noviembre": {
+    "ventas": 286952390,
+    "pedidos": 901,
+    "visitas": 180362,
+    "pauta": 22948549,
+    "compras_pauta": 792,
+    "recompra": 0.088
+  },
+  "fases": [
+    {"nombre": "Arranque", "ini": 1, "fin": 6, "ventas": 70000000, "pauta": [1250000, 1250000, 600000, 600000, 600000, 600000]},
+    {"nombre": "Guía de regalos", "ini": 7, "fin": 13, "ventas": 110000000, "pauta_dia": 714286},
+    {"nombre": "Pico de regalos", "ini": 14, "fin": 22, "ventas": 200000000, "pauta_dia": 1044444},
+    {"nombre": "Última hora", "ini": 23, "fin": 24, "ventas": 40000000, "pauta_dia": 700000},
+    {"nombre": "Estrena y cambia", "ini": 25, "fin": 31, "ventas": 80000000, "pauta_dia": 328571}
+  ],
+  "manual": {
+    "recompra": {"valor": 0.088, "fecha": "2026-11-24", "fuente": "Shopify: 439 de 4.979 compradores"},
+    "base": {"valor": null, "fecha": null, "fuente": "Correo (Shopify Messaging) + carritos recuperados + ventas por WhatsApp (Excel de servicio al cliente)"}
+  }
+}
