@@ -1,159 +1,8 @@
 {
- "actualizado": "2026-12-05T11:57:38.202Z",
+ "actualizado": "2026-12-05T20:29:39.052Z",
  "errores": [],
  "total": 468,
  "eventos": [
-  {
-   "id": "espn-fifa.wworld.u17-401916247",
-   "fecha": "2026-11-04",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "Mundial Femenino Sub-17",
-   "titulo": "Japan U17 vs North Korea U17",
-   "detalle": "Japan U17 win 4-1 on penalties · Mohammed VI Football Academy",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915383",
-   "fecha": "2026-11-04",
-   "hora": "12:45",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "AEK Athens vs Real Madrid",
-   "detalle": "OPAP Arena",
-   "prioridad": 2,
-   "motivos": [
-    "Camiseta James 14/15"
-   ],
-   "estado": "Final: 2-3",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915382",
-   "fecha": "2026-11-04",
-   "hora": "12:45",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Fenerbahce vs Liverpool",
-   "detalle": "Şükrü Saracoğlu Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 3-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-fifa.wworld.u17-401916229",
-   "fecha": "2026-11-04",
-   "hora": "13:00",
-   "tipo": "partido",
-   "competencia": "Mundial Femenino Sub-17",
-   "titulo": "Brazil U17 vs Nigeria U17",
-   "detalle": "Mohammed VI Football Academy",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-3",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915304",
-   "fecha": "2026-11-04",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Borussia Dortmund vs Real Betis",
-   "detalle": "Signal Iduna Park",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915301",
-   "fecha": "2026-11-04",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "FC Porto vs Napoli",
-   "detalle": "Estádio do Dragão",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas New Balance en inventario"
-   ],
-   "estado": "Final: 4-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915305",
-   "fecha": "2026-11-04",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Lens vs Como",
-   "detalle": "Stade Bollaert-Delelis",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 1-9",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915303",
-   "fecha": "2026-11-04",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "PSV Eindhoven vs Club Brugge",
-   "detalle": "Philips Stadion",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915306",
-   "fecha": "2026-11-04",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "RB Leipzig vs Manchester City",
-   "detalle": "Red Bull Arena",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 2-3",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915381",
-   "fecha": "2026-11-04",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Slavia Prague vs Arsenal",
-   "detalle": "Fortuna Arena",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915302",
-   "fecha": "2026-11-04",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Viking FK vs Sabah FK",
-   "detalle": "Viking Stadion",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 4-1",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-col.1-401877959",
    "fecha": "2026-11-04",
@@ -2484,7 +2333,7 @@
    "motivos": [
     "Jefferson Lerma"
    ],
-   "estado": "",
+   "estado": "Final: 3-3",
    "fuente": "ESPN"
   },
   {
@@ -2499,7 +2348,7 @@
    "motivos": [
     "Richard Ríos"
    ],
-   "estado": "",
+   "estado": "Final: 0-4",
    "fuente": "ESPN"
   },
   {
@@ -2514,7 +2363,7 @@
    "motivos": [
     "Daniel Muñoz (muy cercano a la casa)"
    ],
-   "estado": "",
+   "estado": "Final: 0-0",
    "fuente": "ESPN"
   },
   {
@@ -2529,7 +2378,7 @@
    "motivos": [
     "Camisetas New Balance en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -2544,7 +2393,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2781,6 +2630,58 @@
    "titulo": "Día de las Velitas",
    "prioridad": 1,
    "fuente": "LF10"
+  },
+  {
+   "id": "espn-fifa.world.u17-401937036",
+   "fecha": "2026-12-07",
+   "hora": "08:00",
+   "tipo": "partido",
+   "competencia": "Mundial Sub-17",
+   "titulo": "Japan U17 vs France U17",
+   "detalle": "Aspire Zone Pitch 5",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-fifa.world.u17-401937010",
+   "fecha": "2026-12-07",
+   "hora": "09:00",
+   "tipo": "partido",
+   "competencia": "Mundial Sub-17",
+   "titulo": "Italy U17 vs Brazil U17",
+   "detalle": "Aspire Zone Pitch 7",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-fifa.world.u17-401937035",
+   "fecha": "2026-12-07",
+   "hora": "10:00",
+   "tipo": "partido",
+   "competencia": "Mundial Sub-17",
+   "titulo": "Mali U17 vs Senegal U17",
+   "detalle": "Aspire Zone Pitch 3",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-fifa.world.u17-401937011",
+   "fecha": "2026-12-07",
+   "hora": "11:00",
+   "tipo": "partido",
+   "competencia": "Mundial Sub-17",
+   "titulo": "Spain U17 vs Argentina U17",
+   "detalle": "Aspire Zone Pitch 2",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
   },
   {
    "id": "m-cuad-f6",
@@ -6594,6 +6495,111 @@
    "prioridad": 2,
    "motivos": [
     "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-esp.1-401882628",
+   "fecha": "2027-04-04",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "LaLiga",
+   "titulo": "Real Madrid vs Atlético Madrid",
+   "detalle": "Santiago Bernabéu",
+   "prioridad": 2,
+   "motivos": [
+    "Camiseta James 14/15"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ita.1-401875101",
+   "fecha": "2027-04-04",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Serie A",
+   "titulo": "AC Milan vs Monza",
+   "detalle": "San Siro",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ita.1-401874814",
+   "fecha": "2027-04-04",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Serie A",
+   "titulo": "Torino vs Juventus",
+   "detalle": "Stadio Olimpico Grande Torino",
+   "prioridad": 2,
+   "motivos": [
+    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-por.1-401885248",
+   "fecha": "2027-04-04",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "Benfica vs Estrela",
+   "detalle": "Estádio da Luz",
+   "prioridad": 2,
+   "motivos": [
+    "Richard Ríos"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-por.1-401885241",
+   "fecha": "2027-04-04",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "FC Porto vs Vitória de Guimaraes",
+   "detalle": "Estádio do Dragão",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas New Balance en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-por.1-401885242",
+   "fecha": "2027-04-04",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "Moreirense vs Sporting CP",
+   "detalle": "Estádio Comendador Joaquim de Almeida Freitas",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-tur.1-401888158",
+   "fecha": "2027-04-04",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Superliga de Turquía",
+   "titulo": "Galatasaray vs Konyaspor",
+   "detalle": "RAMS Park",
+   "prioridad": 2,
+   "motivos": [
+    "Davinson Sánchez"
    ],
    "estado": "",
    "fuente": "ESPN"
