@@ -216,6 +216,58 @@ table.pt td.big{font-family:var(--display);font-size:22px;font-weight:600}
   <div class="crwrap"><table class="crt"><thead><tr><th>Pieza</th><th>Tipo</th><th>Plataformas</th><th>Días al aire</th><th class="n">Visualizaciones</th><th class="n">Seguidores</th><th class="n">Ventas</th></tr></thead><tbody id="crBody"></tbody></table></div>
 </section>
 
+<section class="panel" id="origPanel" aria-label="De dónde salen los pedidos" hidden>
+  <style>
+  #origPanel .ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px}
+  #origPanel .obar{display:flex;height:34px;border-radius:6px;overflow:hidden;margin:12px 0 10px}
+  #origPanel .obar div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:600;min-width:0;white-space:nowrap;overflow:hidden}
+  #origPanel .ok{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  @media (max-width:720px){#origPanel .ok{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  #origPanel .ok>div{border-left:4px solid var(--c);padding:4px 0 4px 10px;font-size:12px;color:var(--muted)}
+  #origPanel .ok b{display:block;font-family:var(--display);font-size:22px;color:var(--fg)}
+  #origPanel .ok span{display:block}
+  #origPanel svg{width:100%;height:auto;display:block;margin-top:14px}
+  #origPanel .lg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:6px}
+  #origPanel .lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+  </style>
+  <div class="ph">
+    <div><h2>De dónde salen los pedidos</h2><div class="sub" id="origSub"></div></div>
+    <div class="fgroup" id="origViews" style="flex-wrap:wrap"></div>
+  </div>
+  <div class="obar" id="origBar"></div>
+  <div class="ok" id="origK"></div>
+  <div id="origChart"></div>
+  <div class="lg"><span><i style="background:#25a35a"></i>WhatsApp (asesores)</span><span><i style="background:var(--accent)"></i>Pauta directa (entró por un anuncio y compró en la web)</span><span><i style="background:#9a9a9a"></i>Orgánico y otros (directo, Google, redes sin anuncio, correos)</span></div>
+  <div class="sub" id="origNote" style="margin-top:8px">Los tres suman los pedidos de Shopify sin contar dos veces. Las ventas que reportan Meta, TikTok y Google son más altas porque también cuentan a quien vio un anuncio y compró después por WhatsApp o entrando directo.</div>
+  <script>
+  (function(){
+    const $=id=>document.getElementById(id), n=v=>Math.round(v).toLocaleString('es-CO'), m=v=>'$'+Math.round(v).toLocaleString('es-CO'), pc=(a,b)=>b?Math.round(100*a/b)+'%':'—';
+    const MES=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'], MESL=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+    const fd=s=>{const p=s.split('-');return +p[2]+' '+MES[+p[1]-1]};
+    Promise.all([fetch('wa.json?v='+Date.now()).then(r=>r.json()),fetch('shop.json?v='+Date.now()).then(r=>r.json())]).then(([W,S])=>{
+      const SH={};S.daily.forEach(r=>SH[r[0]]=r);
+      const R=W.daily.filter(r=>SH[r[0]]).map(r=>{const t=SH[r[0]][1],ts=SH[r[0]][2];const w=Math.min(r[1],t),p=Math.min(r[3],t-w);return {d:r[0],t,ts,w,ws:r[2],p,o:t-w-p}});
+      if(!R.length)return;
+      const last=R[R.length-1].d, months=[...new Set(R.map(r=>r.d.slice(0,7)))].reverse();
+      const V=[{k:'7d',lab:'7 días',rows:R.slice(-7)}].concat(months.map(mm=>({k:mm,lab:MES[+mm.slice(5)-1],rows:R.filter(r=>r.d.startsWith(mm))})));
+      function draw(k){const v=V.find(x=>x.k===k),rows=v.rows;const s=rows.reduce((a,r)=>{a.t+=r.t;a.ts+=r.ts;a.w+=r.w;a.ws+=r.ws;a.p+=r.p;a.o+=r.o;return a},{t:0,ts:0,w:0,ws:0,p:0,o:0});
+        $('origSub').textContent=fd(rows[0].d)+' – '+fd(rows[rows.length-1].d)+' · '+n(s.t)+' pedidos en la tienda';
+        const seg=[['#25a35a',s.w,'WhatsApp'],['var(--accent)',s.p,'Pauta'],['#9a9a9a',s.o,'Orgánico']];
+        $('origBar').innerHTML=seg.map(x=>`<div style="background:${x[0]};width:${s.t?100*x[1]/s.t:0}%">${s.t&&x[1]/s.t>.08?x[2]+' '+pc(x[1],s.t):''}</div>`).join('');
+        $('origK').innerHTML=`<div style="--c:#25a35a"><span>WhatsApp (asesores)</span><b>${n(s.w)}</b><span>${pc(s.w,s.t)} de los pedidos · ${m(s.ws)}</span></div><div style="--c:var(--accent)"><span>Pauta directa</span><b>${n(s.p)}</b><span>${pc(s.p,s.t)} de los pedidos</span></div><div style="--c:#9a9a9a"><span>Orgánico y otros</span><b>${n(s.o)}</b><span>${pc(s.o,s.t)} de los pedidos</span></div><div style="--c:var(--fg)"><span>Total tienda</span><b>${n(s.t)}</b><span>${m(s.ts)}</span></div>`;
+        const W2=760,H=150,bw=W2/rows.length,mx=Math.max(...rows.map(r=>r.t),1);
+        let g='';rows.forEach((r,i)=>{let y=H;[['#25a35a',r.w],['var(--accent)',r.p],['#9a9a9a',r.o]].forEach(c=>{const h=H*c[1]/mx;y-=h;g+=`<rect x="${i*bw+bw*.12}" y="${y}" width="${bw*.76}" height="${h}" fill="${c[0]}"><title>${fd(r.d)}: WhatsApp ${r.w}, pauta ${r.p}, orgánico ${r.o}</title></rect>`});
+          if(rows.length<=10||i%Math.ceil(rows.length/12)===0)g+=`<text x="${i*bw+bw/2}" y="${H+14}" text-anchor="middle" font-size="10" fill="currentColor" opacity=".6">${fd(r.d)}</text>`});
+        $('origChart').innerHTML=`<svg viewBox="0 0 ${W2} ${H+20}" role="img" aria-label="Pedidos por día según origen">${g}</svg>`;
+        document.querySelectorAll('#origPanel [data-ov]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ov===k)));}
+      $('origViews').innerHTML=V.map(v=>`<button class="chip" data-ov="${v.k}" aria-pressed="false">${v.lab}</button>`).join('');
+      document.querySelectorAll('#origPanel [data-ov]').forEach(b=>b.onclick=()=>draw(b.dataset.ov));
+      $('origPanel').hidden=false; draw(months[0]);
+    }).catch(e=>console.error(e));
+  })();
+  </script>
+</section>
+
 <section class="panel" id="funPanel" aria-label="Embudo de compra de la tienda" hidden>
   <style>
   #funPanel .ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px}
