@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T02:54:42.123Z",
+ "actualizado": "2026-12-05T11:57:38.202Z",
  "errores": [],
  "total": 468,
  "eventos": [
@@ -3780,6 +3780,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-esp.1-401882749",
+   "fecha": "2027-01-03",
+   "hora": "10:15",
+   "tipo": "partido",
+   "competencia": "LaLiga",
+   "titulo": "Real Madrid vs Getafe",
+   "detalle": "Santiago Bernabéu",
+   "prioridad": 2,
+   "motivos": [
+    "Camiseta James 14/15"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.1-401879180",
    "fecha": "2027-01-03",
    "hora": "11:30",
@@ -3805,21 +3820,6 @@
    "prioridad": 2,
    "motivos": [
     "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-esp.1-401882749",
-   "fecha": "2027-01-03",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "LaLiga",
-   "titulo": "Real Madrid vs Getafe",
-   "detalle": "Santiago Bernabéu",
-   "prioridad": 2,
-   "motivos": [
-    "Camiseta James 14/15"
    ],
    "estado": "",
    "fuente": "ESPN"
