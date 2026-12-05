@@ -1,21 +1,8 @@
 {
- "actualizado": "2026-12-04T20:50:56.532Z",
+ "actualizado": "2026-12-05T02:54:42.123Z",
  "errores": [],
  "total": 468,
  "eventos": [
-  {
-   "id": "espn-col.1-401877896",
-   "fecha": "2026-11-03",
-   "hora": "18:20",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Deportivo Pasto vs Jaguares de Córdoba",
-   "detalle": "Departamental Libertad",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-fifa.wworld.u17-401916247",
    "fecha": "2026-11-04",
@@ -2467,7 +2454,7 @@
    "motivos": [
     "Luis Díaz (Lucho) / camisetas Adidas"
    ],
-   "estado": "En juego",
+   "estado": "Final: 1-0",
    "fuente": "ESPN"
   },
   {
@@ -2482,7 +2469,7 @@
    "motivos": [
     "Luis Javier Suárez"
    ],
-   "estado": "En juego",
+   "estado": "Final: 3-2",
    "fuente": "ESPN"
   },
   {
@@ -6592,6 +6579,21 @@
    "prioridad": 3,
    "motivos": [
     "Luis Díaz (Lucho) / camisetas Adidas"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-usa.1-401932445",
+   "fecha": "2027-04-03",
+   "hora": "19:00",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "Sporting Kansas City vs St. Louis CITY SC",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
    ],
    "estado": "",
    "fuente": "ESPN"
