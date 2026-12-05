@@ -217,6 +217,46 @@ table.pt td.big{font-family:var(--display);font-size:22px;font-weight:600}
   <div class="crwrap"><table class="crt"><thead><tr><th>Pieza</th><th>Tipo</th><th>Plataformas</th><th>Días al aire</th><th class="n">Visualizaciones</th><th class="n">Seguidores</th><th class="n">Ventas</th></tr></thead><tbody id="crBody"></tbody></table></div>
 </section>
 
+<section class="panel" id="pautaPanel" aria-label="Visitas con y sin pauta" hidden>
+  <style>
+  #pautaPanel .pr{display:grid;grid-template-columns:190px minmax(60px,1fr) 210px;gap:12px;align-items:center;font-size:14px;padding:7px 0;border-top:1px solid var(--line,#e3e3e3)}
+  #pautaPanel .pr:first-of-type{border-top:0}
+  @media (max-width:640px){#pautaPanel .pr{grid-template-columns:minmax(0,1fr);gap:4px}}
+  #pautaPanel .pl b{display:block}#pautaPanel .pl span,#pautaPanel .pv span{color:var(--muted);font-size:12px}
+  #pautaPanel .pt{display:flex;height:24px;border-radius:4px;overflow:hidden;background:var(--chip)}
+  #pautaPanel .pt div{height:100%}
+  #pautaPanel .pv{text-align:right;font-variant-numeric:tabular-nums}
+  @media (max-width:640px){#pautaPanel .pv{text-align:left}}
+  #pautaPanel .pn{font-size:12px;color:var(--muted);margin-left:6px;white-space:nowrap}
+  #pautaPanel .tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:9px;margin-left:6px;vertical-align:1px}
+  #pautaPanel .tag.si{background:var(--accent);color:#fff}#pautaPanel .tag.no{background:var(--chip);color:var(--fg2)}#pautaPanel .tag.otra{background:#d9a441;color:#fff}
+  #pautaPanel .pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:10px 0 14px}
+  @media (max-width:720px){#pautaPanel .pk{grid-template-columns:minmax(0,1fr)}}
+  #pautaPanel .pk>div{border-left:4px solid var(--c);padding:4px 0 4px 10px;font-size:12px;color:var(--muted)}
+  #pautaPanel .pk b{display:block;font-family:var(--display);font-size:22px;color:var(--fg)}
+  #pautaPanel .lg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:8px}
+  #pautaPanel .lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+  </style>
+  <h2>Cuánto trae la pauta: visitas con y sin anuncios</h2>
+  <div class="sub">Promedio por día de cada período, desde abril. Se compara cuando la pauta estuvo prendida y cuando estuvo apagada.</div>
+  <div class="pk" id="pautaK"></div>
+  <div id="pautaRows"></div>
+  <div class="lg"><span><i style="background:var(--accent)"></i>Visitas que llegaron por un anuncio</span><span><i style="background:#9a9a9a"></i>Visitas por otra vía (directo, Google, redes, correo)</span></div>
+  <div class="sub" style="margin-top:8px">Sin pauta la página recibe sola entre 650 y 1.400 visitas al día. Con pauta recibe de 4 a 8 veces más, y también suben las visitas "por otra vía": la gente ve el anuncio y vuelve después por su cuenta. De abril a julio hubo pauta de otra cuenta (59% de las visitas). Pedidos y ventas: tienda en línea de Shopify.</div>
+  <script>
+  (function(){
+    const $=id=>document.getElementById(id),n=v=>Math.round(v).toLocaleString('es-CO'),mm=v=>'$'+(v/1e6).toLocaleString('es-CO',{maximumFractionDigits:1})+' M';
+    const T={si:'Con pauta',no:'Sin pauta',otra:'Pauta anterior'};
+    fetch('pauta.json?v='+Date.now()).then(r=>r.json()).then(P=>{
+      const mx=Math.max(...P.periods.map(r=>r[4]));
+      $('pautaRows').innerHTML=P.periods.map(r=>{const a=r[5],o=r[4]-r[5];return `<div class="pr"><div class="pl"><b>${r[0]}<span class="tag ${r[3]}">${T[r[3]]}</span></b><span>${r[8]}</span></div><div><div class="pt" style="width:${100*r[4]/mx}%;min-width:6px" title="${n(a)} por anuncio, ${n(o)} por otra vía"><div style="width:${100*a/r[4]}%;background:var(--accent)"></div><div style="width:${100*o/r[4]}%;background:#9a9a9a"></div></div></div><div class="pv"><b>${n(r[4])}</b><span class="pn">visitas/día</span><br><span>${String(r[6]).replace('.',',')} pedidos · ${mm(r[7])} al día</span></div></div>`}).join('');
+      const A=P.aporte;
+      $('pautaK').innerHTML=`<div style="--c:#9a9a9a"><span>Sin pauta (página sola)</span><b>650–1.400</b><span>visitas al día</span></div><div style="--c:var(--accent)"><span>Con pauta</span><b>×4 a ×8</b><span>visitas al día frente a sin pauta</span></div><div style="--c:var(--fg)"><span>Aporte de la pauta (15 oct–4 dic vs pausa)</span><b>+${mm(A.ventas)} al día</b><span>+${n(A.visitas)} visitas y +${A.pedidos} pedidos al día · inversión ~$${n(A.inversion)}/día</span></div>`;
+      $('pautaPanel').hidden=false;
+    }).catch(e=>console.error(e));
+  })();
+  </script>
+</section>
 <section class="panel" id="origPanel" aria-label="De dónde salen los pedidos" hidden>
   <style>
   #origPanel .ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -239,7 +279,7 @@ table.pt td.big{font-family:var(--display);font-size:22px;font-weight:600}
   <div class="ok" id="origK"></div>
   <div id="origChart"></div>
   <div class="lg"><span><i style="background:#25a35a"></i>WhatsApp (asesores)</span><span><i style="background:var(--accent)"></i>Compraron al momento desde un anuncio</span><span><i style="background:#9a9a9a"></i>Volvieron por otra vía (directo, Google, redes, correo); muchos vieron antes un anuncio</span></div>
-  <div class="sub" id="origNote" style="margin-top:8px">Esto muestra por dónde entró la persona el día que compró, no qué la convenció. La mayoría ve un anuncio, se va y vuelve después escribiendo lf10.com, buscando en Google o por WhatsApp, y esa compra cae en "otra vía". Por eso las plataformas reportan muchas más ventas. La medida real del aporte de la pauta es la prueba de apagarla: del 7 al 14 de octubre, sin pauta, la tienda bajó a 9,6 pedidos y $2,5 millones por día; con pauta, en noviembre, fueron 30 pedidos y $9,6 millones por día (ver "Promedios por período").</div>
+  <div class="sub" id="origNote" style="margin-top:8px">Esto muestra por dónde entró la persona el día que compró, no qué la convenció. La mayoría ve un anuncio, se va y vuelve después escribiendo lf10.com, buscando en Google o por WhatsApp, y esa compra cae en "otra vía". Por eso las plataformas reportan muchas más ventas. La medida real del aporte de la pauta es la prueba de apagarla: del 7 al 14 de octubre, sin pauta, la tienda bajó a 9,6 pedidos y $2,5 millones por día; con pauta, en noviembre, fueron 30 pedidos y $9,6 millones por día (ver "Cuánto trae la pauta").</div>
   <script>
   (function(){
     const $=id=>document.getElementById(id), n=v=>Math.round(v).toLocaleString('es-CO'), m=v=>'$'+Math.round(v).toLocaleString('es-CO'), pc=(a,b)=>b?Math.round(100*a/b)+'%':'—';

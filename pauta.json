@@ -1,0 +1,9 @@
+{"updated":"2026-12-05","note":"Shopify: sesiones por utm_medium (pauta = paid, cpc, armo_paid, google_paid, paid_social). Pedidos y ventas de la tienda en línea.",
+"periods":[
+["Abril a julio","2026-04-01","2026-07-31","otra",3270,1944,9.6,3665000,"Pauta anterior (otra cuenta)"],
+["1 al 26 de agosto","2026-08-01","2026-08-26","no",742,93,4.2,1460000,"Casi sin pauta (sin contar el pico del 5 y 6 de agosto)"],
+["27 ago al 6 oct","2026-08-27","2026-10-06","si",7994,3894,54.9,14840000,"Con pauta (incluye lanzamiento de Nacional)"],
+["7 al 14 de octubre","2026-10-07","2026-10-14","no",1442,18,9.6,2490000,"Pauta apagada"],
+["15 oct al 4 dic","2026-10-15","2026-12-04","si",5668,2807,26.8,8200000,"Con pauta (incluye Black Friday)"]
+],
+"aporte":{"visitas":4200,"pedidos":17,"ventas":5700000,"inversion":730000}}
