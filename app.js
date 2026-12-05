@@ -95,7 +95,7 @@ function table(rows){const V=VIEWS[st.view],q=st.q.toLowerCase();const g=new Map
 }
 // events
 document.querySelectorAll("[data-preset]").forEach(b=>b.onclick=()=>{const p=b.dataset.preset;
-  if(p==="7"){st.to=MAX;st.from=addDays(MAX,-6)}else if(p==="ago"){st.from="2026-08-27";st.to="2026-08-31"}else if(p==="sep"){st.from="2026-09-01";st.to="2026-09-30"}else if(p==="oct"){st.from="2026-10-01";st.to=MAX<"2026-10-31"?MAX:"2026-10-31"}else if(p==="nov"){st.from="2026-11-01";st.to=MAX<"2026-11-30"?MAX:"2026-11-30"}else{st.from=MIN;st.to=MAX}
+  if(p==="7"){st.to=MAX;st.from=addDays(MAX,-6)}else if(p==="ago"){st.from="2026-08-27";st.to="2026-08-31"}else if(p==="sep"){st.from="2026-09-01";st.to="2026-09-30"}else if(p==="oct"){st.from="2026-10-01";st.to=MAX<"2026-10-31"?MAX:"2026-10-31"}else if(p==="nov"){st.from="2026-11-01";st.to=MAX<"2026-11-30"?MAX:"2026-11-30"}else if(p==="dic"){st.from="2026-12-01";st.to=MAX<"2026-12-31"?MAX:"2026-12-31"}else{st.from=MIN;st.to=MAX}
   document.querySelectorAll("[data-preset]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
 dF.onchange=()=>{if(dF.value){st.from=dF.value<MIN?MIN:dF.value;if(st.from>st.to)st.to=st.from;clearPreset();render()}};
 dT.onchange=()=>{if(dT.value){st.to=dT.value>MAX?MAX:dT.value;if(st.to<st.from)st.from=st.to;clearPreset();render()}};
