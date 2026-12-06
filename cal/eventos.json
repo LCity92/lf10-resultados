@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T02:21:26.582Z",
+ "actualizado": "2026-12-06T11:55:15.095Z",
  "errores": [],
  "total": 466,
  "eventos": [
@@ -2393,7 +2393,7 @@
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "Final: 2-1",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -2406,7 +2406,7 @@
    "detalle": "Gillette Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "En juego",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2416,10 +2416,10 @@
    "tipo": "partido",
    "competencia": "Liga MX",
    "titulo": "Cruz Azul vs Toluca",
-   "detalle": "2nd Leg - Toluca lead 2-1 on aggregate · Estadio Banorte",
+   "detalle": "2nd Leg - Cruz Azul advance 3-2 on aggregate · Estadio Banorte",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 2-0",
    "fuente": "ESPN"
   },
   {
