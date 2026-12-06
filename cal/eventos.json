@@ -1,68 +1,8 @@
 {
- "actualizado": "2026-12-06T11:55:15.095Z",
+ "actualizado": "2026-12-06T20:31:42.115Z",
  "errores": [],
  "total": 466,
  "eventos": [
-  {
-   "id": "espn-uefa.europa-401915534",
-   "fecha": "2026-11-05",
-   "hora": "12:45",
-   "tipo": "partido",
-   "competencia": "Europa League",
-   "titulo": "AC Milan vs Ferencvaros",
-   "detalle": "San Siro",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 0-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.europa-401915526",
-   "fecha": "2026-11-05",
-   "hora": "12:45",
-   "tipo": "partido",
-   "competencia": "Europa League",
-   "titulo": "Crystal Palace vs TSG Hoffenheim",
-   "detalle": "Selhurst Park",
-   "prioridad": 2,
-   "motivos": [
-    "Jefferson Lerma"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.europa-401915529",
-   "fecha": "2026-11-05",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Europa League",
-   "titulo": "AZ Alkmaar vs Juventus",
-   "detalle": "AFAS Stadion",
-   "prioridad": 2,
-   "motivos": [
-    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
-   ],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.europa-401915525",
-   "fecha": "2026-11-05",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Europa League",
-   "titulo": "Benfica vs Lech Poznan",
-   "detalle": "Estádio da Luz",
-   "prioridad": 2,
-   "motivos": [
-    "Richard Ríos"
-   ],
-   "estado": "Final: 3-1",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-arg.1-401841660",
    "fecha": "2026-11-06",
@@ -2434,7 +2374,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 0-1",
    "fuente": "ESPN"
   },
   {
@@ -2449,7 +2389,7 @@
    "motivos": [
     "Camiseta James 14/15"
    ],
-   "estado": "",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2464,7 +2404,7 @@
    "motivos": [
     "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 4-0",
    "fuente": "ESPN"
   },
   {
@@ -2477,7 +2417,7 @@
    "detalle": "Bank of America Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 3-1",
    "fuente": "ESPN"
   },
   {
@@ -2492,7 +2432,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2790,6 +2730,36 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-col.1-401937811",
+   "fecha": "2026-12-08",
+   "hora": "20:15",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "América de Cali vs Atlético Bucaramanga",
+   "detalle": "Pascual Guerrero",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401937812",
+   "fecha": "2026-12-08",
+   "hora": "20:15",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Millonarios vs Deportivo Cali",
+   "detalle": "Estadio Nemesio Camacho El Campín",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-uefa.champions-401915283",
    "fecha": "2026-12-09",
    "hora": "12:45",
@@ -2909,6 +2879,36 @@
    "detalle": "MHPArena",
    "prioridad": 1,
    "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401937813",
+   "fecha": "2026-12-09",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Atlético Nacional vs Once Caldas",
+   "detalle": "Atanasio Girardot",
+   "prioridad": 3,
+   "motivos": [
+    "James Rodríguez · Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401937810",
+   "fecha": "2026-12-09",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Independiente Santa Fe vs Independiente Medellín",
+   "detalle": "Estadio Nemesio Camacho El Campín",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
    "estado": "",
    "fuente": "ESPN"
   },
