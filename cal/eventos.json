@@ -1,38 +1,8 @@
 {
- "actualizado": "2026-12-05T20:29:39.052Z",
+ "actualizado": "2026-12-06T02:21:26.582Z",
  "errores": [],
- "total": 468,
+ "total": 466,
  "eventos": [
-  {
-   "id": "espn-col.1-401877959",
-   "fecha": "2026-11-04",
-   "hora": "18:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Cúcuta Deportivo vs Independiente Santa Fe",
-   "detalle": "General Santander",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877910",
-   "fecha": "2026-11-04",
-   "hora": "20:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Millonarios vs América de Cali",
-   "detalle": "Estadio Nemesio Camacho El Campín",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 0-0",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-uefa.europa-401915534",
    "fecha": "2026-11-05",
@@ -2393,7 +2363,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "En juego",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2408,7 +2378,7 @@
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 1-0",
    "fuente": "ESPN"
   },
   {
@@ -2423,7 +2393,7 @@
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2436,7 +2406,7 @@
    "detalle": "Gillette Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
