@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T02:34:03.886Z",
+ "actualizado": "2026-12-07T13:26:05.445Z",
  "errores": [],
  "total": 468,
  "eventos": [
@@ -2517,7 +2517,7 @@
    "motivos": [
     "Camisetas Adidas en inventario"
    ],
-   "estado": "En juego",
+   "estado": "Final: 2-0",
    "fuente": "ESPN"
   },
   {
@@ -2527,10 +2527,10 @@
    "tipo": "partido",
    "competencia": "Liga MX",
    "titulo": "Guadalajara vs Monterrey",
-   "detalle": "2nd Leg - Monterrey lead 1-0 on aggregate · Estadio Akron",
+   "detalle": "2nd Leg - Tied on aggregate - MTY win on away goals · Estadio Akron",
    "prioridad": 1,
    "motivos": [],
-   "estado": "En juego",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
