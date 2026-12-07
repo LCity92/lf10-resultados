@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablero de la estrategia · La Navidad se juega en LF10</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: vestuario antes del partido, claro y directo, para que todo el equipo entienda su papel
+   IDEA: la pizarra táctica del técnico: cómo se mueve el balón de la pauta a la compra y de vuelta
+   PICTURE: una cancha en pizarra oscura con tres líneas (atraer, convertir, repetir) y la comunidad en el centro
+   COLOUR and TYPE: negro LF10 #15151B, rojo #D7262E, dorado #E7B43C; Oswald para títulos, Inter para texto
+   LAYOUT: pizarra arriba, luego etapas con selector, propuestas, piezas, públicos, roles, reglas, medición y decisiones */
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F1,#111116);--card:light-dark(#FFFFFF,#1C1C23);--ink:light-dark(#15151B,#F2F0EC);--mute:light-dark(#5E5D66,#A9A7B0);--line:light-dark(#E4E0D8,#2E2E37);--red:#D7262E;--gold:#E7B43C;--dark:#15151B;--pitch:#14231B}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}h3{font-size:20px;font-weight:600}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:70ch;margin:0 0 22px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;white-space:nowrap}
+.t-on{background:#1F7A45;color:#fff}.t-new{background:var(--gold);color:var(--dark)}.t-wait{background:light-dark(#E9E6DF,#33333C);color:var(--ink)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card p{margin:6px 0 0}.card ul{margin:8px 0 0;padding-left:18px}.card li{margin:4px 0}
+.scroll{overflow-x:auto}html{scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--dark);color:#F2F0EC}
+.top .row{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:flex-end;justify-content:space-between}
+.top h1{font-size:clamp(34px,5vw,52px);font-weight:700}.top h1 b{color:var(--red);font-weight:700}
+.top p{color:#C9C7CF;margin:10px 0 0;max-width:60ch}
+.kpis{display:flex;flex-wrap:wrap;gap:12px}
+.kpi{border:1px solid #34343D;border-radius:12px;padding:10px 16px;min-width:140px}
+.kpi span{display:block;font-size:13px;color:#A9A7B0}.kpi strong{font:600 30px/1.1 Oswald,sans-serif;color:#fff;white-space:nowrap}
+.kpi.g strong{color:var(--gold)}
+nav.scroll{display:flex;gap:6px;padding:10px max(5vw,16px);background:var(--dark);border-top:1px solid #2A2A32;position:sticky;top:0;z-index:5}
+nav a{flex:none;color:#E9E7EE;text-decoration:none;font-size:14px;padding:8px 12px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:#2A2A32;outline:none}
+@media(max-width:900px){nav.scroll{position:static}}
+</style>
+<header class="top band"><div class="wrap row">
+<div><h1>La Navidad se juega en <b>LF10</b></h1>
+<p>El tablero de la estrategia de diciembre: qué vamos a hacer, cómo se conecta cada cosa y quién la hace. Foco en lf10.com; la tienda en Bogotá apoya.</p></div>
+<div class="kpis">
+<div class="kpi g"><span>Meta lf10.com</span><strong>$500 M</strong></div>
+<div class="kpi"><span>Pauta del mes</span><strong>$23 M</strong></div>
+<div class="kpi"><span>Campaña</span><strong>4–31 dic</strong></div>
+</div></div></header>
+<nav class="scroll" aria-label="Secciones">
+<a href="#pizarra">La jugada</a><a href="#etapas">Etapa por etapa</a><a href="#ya">Ya está corriendo</a><a href="#propuestas">Lo que proponemos</a><a href="#piezas">Piezas</a><a href="#publicos">Públicos</a><a href="#equipo">Quién hace qué</a><a href="#reglas">Reglas</a><a href="#medicion">Cómo medimos</a><a href="#decisiones">Decisiones</a>
+</nav>
+
+<style>
+.board{background:var(--pitch);color:#EDEBE6;border-radius:18px;padding:clamp(16px,3vw,32px);position:relative;overflow:hidden;
+background-image:linear-gradient(90deg,transparent calc(50% - 1px),rgba(255,255,255,.14) calc(50% - 1px),rgba(255,255,255,.14) calc(50% + 1px),transparent calc(50% + 1px)),radial-gradient(circle at 50% 50%,transparent 118px,rgba(255,255,255,.14) 119px,rgba(255,255,255,.14) 121px,transparent 122px)}
+.lines{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1fr) 34px minmax(0,1fr);gap:10px;align-items:stretch;position:relative}
+.line h3{font-size:22px;color:var(--gold);margin-bottom:4px}.line .sub{font-size:14px;color:#B9C4BC;margin:0 0 10px}
+.chip{background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.chip b{display:block;color:#fff}.chip small{color:#C4CEC7;font-size:13px;display:block;margin-top:2px}
+.arrow{display:flex;align-items:center;justify-content:center;color:var(--gold);font:700 28px Oswald,sans-serif}
+.club{margin:16px auto 0;max-width:640px;text-align:center;background:var(--red);color:#fff;border-radius:999px;padding:12px 22px;font-weight:600}
+.club small{display:block;font-weight:400;opacity:.9}
+.loop{text-align:center;color:#C4CEC7;font-size:14px;margin-top:10px}
+@media(max-width:760px){.lines{grid-template-columns:minmax(0,1fr)}.arrow{transform:rotate(90deg);height:30px}}
+</style>
+<section class="band" id="pizarra"><div class="wrap">
+<h2>La jugada: atraer, convertir y hacer que vuelvan</h2>
+<p class="lead">Todo lo que hacemos en diciembre cumple una de tres funciones. La pauta y las redes traen gente; la página, WhatsApp y la tienda venden; el correo, las automatizaciones y la comunidad hacen que vuelvan. Si una pieza no cumple ninguna, no se hace.</p>
+<div class="board">
+<div class="lines">
+<div class="line"><h3>1 · Atraer</h3><p class="sub">Que nos vean y entren</p>
+<div class="chip"><b>Pauta digital</b><small>Meta, TikTok y Google llevan a comprar en lf10.com</small></div>
+<div class="chip"><b>Pauta de tienda</b><small>Solo Bogotá: “Visítanos, la Navidad ya llegó a LF10”</small></div>
+<div class="chip"><b>Redes y colaboraciones</b><small>Reels de guayos y de la camiseta de James, el Tigre Córdoba, creadores</small></div>
+</div>
+<div class="arrow" aria-hidden="true">→</div>
+<div class="line"><h3>2 · Convertir</h3><p class="sub">Que compren</p>
+<div class="chip"><b>lf10.com</b><small>Banner por etapa, fichas iguales al anuncio, envío gratis</small></div>
+<div class="chip"><b>WhatsApp “Te asesoramos”</b><small>Para el que no sabe qué regalar; servicio al cliente cierra la venta</small></div>
+<div class="chip"><b>Tienda en Bogotá</b><small>Experiencia y asesoría; recibe a quien se le hizo tarde</small></div>
+</div>
+<div class="arrow" aria-hidden="true">→</div>
+<div class="line"><h3>3 · Repetir</h3><p class="sub">Que vuelvan y recomienden</p>
+<div class="chip"><b>Correos</b><small>10 en el mes, uno por momento clave</small></div>
+<div class="chip"><b>Automatizaciones</b><small>Pedido abandonado, gracias por tu compra, recompra</small></div>
+<div class="chip"><b>Comunidad Club LF10</b><small>Primicias, preventas y acceso antes que nadie</small></div>
+</div>
+</div>
+<div class="club">Club LF10: el centro de la jugada<small>Cada compra, chat y visita termina invitando a la comunidad, y la comunidad recibe primero lo nuevo</small></div>
+<p class="loop">↺ Lo que aprendemos en “Repetir” vuelve a la pauta: quien compró recibe complementos, quien abandonó recibe un recordatorio</p>
+</div>
+</div></section>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tabs button{font:600 15px Inter,sans-serif;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--dark);color:#fff;border-color:var(--dark)}
+:root[data-theme=dark] .tabs button[aria-selected=true]{background:var(--red);border-color:var(--red)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tabs button[aria-selected=true]{background:var(--red);border-color:var(--red)}}
+.tabs button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.head{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:baseline;margin-bottom:14px}
+.head strong{font:600 22px Oswald,sans-serif}.head span{color:var(--mute);white-space:nowrap}
+.fr h3{font-size:17px;font-family:Inter,sans-serif;font-weight:700;color:var(--red)}
+.fr .who{font-size:13px;color:var(--mute);margin-top:8px}
+</style>
+<section class="band" id="etapas" style="background:light-dark(#EFECE6,#17171D)"><div class="wrap">
+<h2>Etapa por etapa: qué sale en cada frente</h2>
+<p class="lead">Cuatro etapas con nombre de partido. Escoge una para ver qué dice la pauta, el banner, los correos, WhatsApp, las redes y la comunidad en esos días.</p>
+<div class="tabs" role="tablist" id="tabs"></div>
+<div class="head" id="ehead"></div>
+<div class="grid" id="frentes"></div>
+</div></section>
+
+<section class="band" id="ya"><div class="wrap">
+<h2>Ya está corriendo (5 de diciembre)</h2>
+<p class="lead">Lo que ya se montó con aprobación de la dirección. Desde aquí se construye el resto.</p>
+<div class="grid">
+<div class="card"><span class="tag t-on">Activo</span><h3 style="margin-top:8px">Pauta de Navidad en Meta</h3><p>El catálogo de Black Friday ahora es “La Navidad se juega en LF10”, con las piezas nuevas de Lotto, Skechers, Puma y Nike. Under Armour se apagó por no tener pieza nueva.</p></div>
+<div class="card"><span class="tag t-on">Activo</span><h3 style="margin-top:8px">Reel de regalos con creadora</h3><p>Video de regalos de Navidad con @andre_escobar19 en Meta (a la web y a WhatsApp) y en TikTok, hasta el 24 de diciembre.</p></div>
+<div class="card"><span class="tag t-on">Activo</span><h3 style="margin-top:8px">Pedido abandonado</h3><p>Tres correos automáticos (1 hora, 24 horas y 72 horas) a quien deja la compra a medias. Antes no recuperábamos ninguno.</p></div>
+<div class="card"><span class="tag t-on">Activo</span><h3 style="margin-top:8px">Se apagó lo que no vendía</h3><p>Campañas en rojo del semáforo (Puma fans, catálogo Skechers, Inter en TikTok, búsqueda de Skechers en Google) para pasar la plata a lo que sí vende.</p></div>
+</div>
+</div></section>
+
+<style>
+.prop{border-top:5px solid var(--gold)}.prop.main{border-top-color:var(--red)}
+.prop .how{background:light-dark(#F7F5F1,#24242C);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:15px}
+.big2{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}
+</style>
+<section class="band" id="propuestas" style="background:light-dark(#EFECE6,#17171D)"><div class="wrap">
+<h2>Lo que proponemos arrancar ya</h2>
+<p class="lead">Lo nuevo que necesita aprobación. Lo más importante es la comunidad: nos da un canal propio que no depende de la pauta y que sigue vendiendo en enero.</p>
+<div class="grid big2">
+<div class="card prop main"><span class="tag t-new">Propuesta</span><h3 style="margin-top:8px">Comunidad Club LF10</h3>
+<p>Un lugar donde los fanáticos de LF10 se enteran antes que nadie. Dos niveles:</p>
+<ul><li><b>Canal de WhatsApp “Club LF10”</b>, abierto y gratis. Nadie ve el número de los demás. Primicias de llegadas, tallas que vuelven, preventas 24 horas antes, asesoría y detrás de cámaras.</li>
+<li><b>Lista VIP “Los del 10”</b> para los 164 clientes que han comprado más de $1 M: acceso anticipado, invitación a eventos y trato personal de servicio al cliente.</li>
+<li><b>Instagram:</b> canal de difusión con el mismo contenido para quien no usa WhatsApp.</li></ul>
+<div class="how"><b>Cómo se llena:</b> enlace en el correo de compra, en la bio de Instagram y TikTok, en el mensaje de WhatsApp después de cada venta y QR en la tienda y las bolsas. Solo entra quien quiere (Ley 1581).<br><b>Cómo se alimenta:</b> 3 publicaciones por semana (Camilo) y respuestas de servicio al cliente (Andrés). Primera primicia: la llegada de la camiseta del Barcelona.</div></div>
+<div class="card prop"><span class="tag t-new">Propuesta</span><h3 style="margin-top:8px">Automatizaciones que siguen vendiendo solas</h3>
+<ul><li><b>Pedido abandonado</b> · activo desde el 5 dic.</li>
+<li><b>Bienvenida</b> a quien se suscribe: qué es LF10, asesoría por WhatsApp e invitación al Club.</li>
+<li><b>Gracias por tu compra</b>: cuidado del producto e invitación al Club.</li>
+<li><b>Recompra a los 30, 60 y 90 días</b> con complementos (medias, canilleras, guantes) según lo que compró.</li>
+<li><b>Te extrañamos</b> para los 1.961 clientes que no compran hace más de 90 días, en Pretemporada.</li></ul>
+<div class="how"><b>Necesitamos:</b> confirmar los permisos de Marketing en Shopify para montarlas. Meta: recuperar 5% de los carritos y subir la recompra de 8,8% a 10%.</div></div>
+<div class="card prop"><span class="tag t-new">Propuesta</span><h3 style="margin-top:8px">WhatsApp que cierra ventas</h3>
+<p>Los anuncios de “¿No sabes qué regalar? Te asesoramos” ya traen conversaciones por menos de $1.000 cada una. Falta que cada chat termine en venta.</p>
+<div class="how">Guion de servicio al cliente con 3 regalos por precio (alto, medio y bajo), enlace directo al producto y registro diario de qué pedidos salieron de WhatsApp.</div></div>
+<div class="card prop"><span class="tag t-new">Propuesta</span><h3 style="margin-top:8px">Colaboraciones y jugador</h3>
+<ul><li>Videos del Tigre Córdoba y de creadores como @andre_escobar19, con pauta.</li>
+<li><b>Plan con jugador (opcional):</b> encuentro en la tienda con los mejores compradores. Si el jugador no puede ir, saludo personalizado solo para 2 o 3 personas.</li>
+<li>Siempre “obsequio” o “beneficio”, nunca sorteo.</li></ul></div>
+<div class="card prop"><span class="tag t-wait">Por confirmar</span><h3 style="margin-top:8px">Gift card digital y Barcelona</h3>
+<p><b>Gift card</b> de $100, $200, $300 y $500 mil para el que se quedó sin tiempo, si contabilidad la aprueba. <b>Camiseta del Barcelona</b> como lanzamiento: primero al Club, luego a todos. Falta la fecha de llegada.</p></div>
+</div>
+</div></section>
+
+<style>
+.tier{border-left:6px solid var(--line)}.tier.g1{border-left-color:#1F7A45}.tier.g2{border-left-color:var(--gold)}.tier.g3{border-left-color:#9A98A2}
+.num{font:600 30px Oswald,sans-serif;white-space:nowrap}
+</style>
+<section class="band" id="piezas"><div class="wrap">
+<h2>Piezas: 16 videos y 24 diseños, por prioridad</h2>
+<p class="lead">Lo que le pedimos a redes y diseño. El detalle de cada pieza está en el documento para redes; aquí, lo que importa para entender el plan.</p>
+<div class="grid">
+<div class="card tier g1"><h3>Indispensable</h3><p class="num">5 videos · 13 diseños</p><p>Banner y piezas “La Navidad llegó a LF10” (web y tienda), guayos hasta 50%, regalos en tres precios, una pieza por público, “Te asesoramos por WhatsApp”, “Quedan X días para Navidad”, tienda en Bogotá y cabeceras de correo.</p></div>
+<div class="card tier g2"><h3>Suma mucho</h3><p class="num">6 videos · 7 diseños</p><p>Recopilatorio de visitas de los dueños (material que ya existe), experiencia del tercer piso y asesores expertos, camiseta de James con su dorsal, Barcelona.</p></div>
+<div class="card tier g3"><h3>Si da el tiempo</h3><p class="num">5 videos · 4 diseños</p><p>Gift card, Pretemporada 2027 y variaciones para refrescar la pauta cuando una pieza se canse.</p></div>
+</div>
+<p class="lead" style="margin-top:16px">Lo que más vende, según los datos de noviembre: producto claro con precio o porcentaje, videos de los dueños y catálogo. Lo que no: piezas solo con un porcentaje, “50% en todo” sin producto y videos emotivos sin compra.</p>
+</div></section>
+
+<style>
+.pub h3{font-size:18px}.pub .give{margin-top:8px;font-size:15px}.pub .give b{color:var(--red)}
+</style>
+<section class="band" id="publicos" style="background:light-dark(#EFECE6,#17171D)"><div class="wrap">
+<h2>A quién le hablamos y qué le damos</h2>
+<p class="lead">Una pieza por público. La pirámide de don Miguel: arriba el coleccionista, abajo las familias y las escuelitas.</p>
+<div class="grid" id="pubs"></div>
+</div></section>
+
+<style>
+.team td,.team th{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.team{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden}
+.team th{background:var(--dark);color:#fff;font-weight:600}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<section class="band" id="equipo"><div class="wrap">
+<h2>Quién hace qué</h2>
+<p class="lead">Una persona responsable por frente. Si algo no tiene dueño, no pasa.</p>
+<table class="team stack"><thead><tr><th>Frente</th><th>Responsable</th><th>Qué entrega</th></tr></thead><tbody id="team"></tbody></table>
+</div></section>
+
+<style>
+.rule{display:flex;gap:12px;align-items:flex-start}.rule i{font-style:normal;color:var(--red);font:700 22px Oswald,sans-serif;line-height:1}
+</style>
+<section class="band" id="reglas" style="background:var(--dark);color:#F2F0EC"><div class="wrap">
+<h2>Reglas del juego</h2>
+<p class="lead" style="color:#B9B7C0">Lo que no se negocia en ninguna pieza, correo o mensaje.</p>
+<div class="grid" id="rules"></div>
+</div></section>
+
+<style>
+.meter{height:10px;border-radius:99px;background:light-dark(#E9E6DF,#2C2C35);overflow:hidden;margin-top:10px}
+.meter i{display:block;height:100%;background:var(--red)}
+.m .num{font-size:26px}
+</style>
+<section class="band" id="medicion"><div class="wrap">
+<h2>Cómo medimos si vamos ganando</h2>
+<p class="lead">El marcador se ve a diario en el <a href="https://lcity92.github.io/lf10-resultados/objetivos.html">tablero de objetivos</a>, con la meta diaria de Nicolás.</p>
+</div></section>
+
+<style>
+.dec{counter-reset:d;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.dec li{counter-increment:d;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 56px;position:relative}
+.dec li::before{content:counter(d);position:absolute;left:16px;top:12px;font:700 24px Oswald,sans-serif;color:var(--red)}
+.dec small{display:block;color:var(--mute)}
+footer{color:var(--mute);font-size:14px}
+</style>
+<section class="band" id="decisiones" style="background:light-dark(#EFECE6,#17171D)"><div class="wrap">
+<h2>Lo que necesitamos aprobar esta semana</h2>
+<ol class="dec">
+<li><b>Crear el Club LF10</b> (canal de WhatsApp, lista VIP y canal de Instagram) y empezar a invitar desde el lunes 7.<small>Responsables: Camilo y Andrés</small></li>
+<li><b>Permisos de Marketing en Shopify</b> para montar bienvenida, gracias por tu compra y recompra.<small>Responsable: dueño de la tienda</small></li>
+<li><b>Confirmar el envío gratis desde $300 mil</b> en la página, porque sale en la pauta y en el banner.<small>Responsables: Fernando y Luis</small></li>
+<li><b>Horario de la tienda el 23 y 24 de diciembre</b> para la pauta y el correo de “¿Se te hizo tarde?”.<small>Responsable: tienda</small></li>
+<li><b>Gift card digital</b>: sí o no.<small>Responsable: contabilidad</small></li>
+<li><b>Plan con jugador</b>: sí o no, y qué jugador.<small>Decide: don Miguel</small></li>
+<li><b>Fecha de llegada de la camiseta del Barcelona.</b><small>Responsable: Mike</small></li>
+</ol>
+<footer style="margin-top:24px">Fuentes: estrategia de diciembre, meta diaria de Nicolás, pedido de piezas a redes, bitácora y resultados de pauta al 5 de diciembre de 2026.</footer>
+</div></section>
+
+<script>
+{
+const E=[
+ {id:'saque',n:'Saque inicial',d:'4–6 dic',meta:'$80 M',pauta:'$4,9 M',end:6,
+  f:{'Pauta digital':'“La Navidad llegó a LF10. Encuentra lo que vas a regalar en lf10.com”. Remarketing a quien visitó en Black Friday.',
+  'Pauta de tienda':'Bogotá: “La Navidad ya llegó a LF10. Visítanos”.',
+  'Banner web':'“La Navidad llegó a LF10. Encuentra lo que vas a regalar”.',
+  'Correos':'Sáb 5 · “Llegó la Navidad”: regalos en tres precios (alto, medio y bajo).',
+  'WhatsApp':'Anuncios “Te asesoramos” activos. Guion de regalos por precio.',
+  'Redes':'Video “La Navidad llegó a LF10” con material que ya existe e historias de regalos por precio.',
+  'Comunidad':'Se crea el Club LF10 y se pone el enlace en bio, correos y WhatsApp.',
+  'Automatizaciones':'Pedido abandonado activo (1 h, 24 h y 72 h).'}},
+ {id:'tiempo',n:'Juega con tiempo',d:'7–19 dic',meta:'$235 M',pauta:'$14,5 M',end:19,
+  f:{'Pauta digital':'“No dejes tu regalo para el final: guayos hasta 50% y envío gratis desde $300 mil”. Una pieza por público; más fuerza en la quincena (14 y 15).',
+  'Pauta de tienda':'Bogotá: “Anticípate. Ven y encuentra el regalo perfecto”.',
+  'Banner web':'“No dejes tu regalo para el final. Guayos hasta 50% y envío gratis desde $300 mil”.',
+  'Correos':'Lun 7 guayos hasta 50% · Jue 10 un regalo para cada hincha · Lun 14 quincena y envío gratis · Mié 16 la camiseta de James con su dorsal · Vie 18 Barcelona, si ya llegó.',
+  'WhatsApp':'“¿No sabes qué regalar? Escríbenos”. Mensaje de gracias con invitación al Club después de cada venta.',
+  'Redes':'Reels de guayos y de la camiseta de James. Historias diarias “Quedan X días para Navidad”.',
+  'Comunidad':'Primicias: tallas que vuelven y preventa del Barcelona 24 horas antes para el Club.',
+  'Automatizaciones':'Bienvenida y gracias por tu compra, si se aprueban los permisos.'}},
+ {id:'reposicion',n:'Tiempo de reposición',d:'20–24 dic',meta:'$100 M',pauta:'$1,6 M',end:24,
+  f:{'Pauta digital':'Solo remarketing a carritos y visitantes: “Lo mejor del fútbol, en lf10.com”, sin prometer entrega para Navidad.',
+  'Pauta de tienda':'Aquí va el peso de la pauta. Bogotá: “¿Se te hizo tarde? Tu regalo te espera en la tienda”, con horarios.',
+  'Banner web':'“Regala fútbol. Guayos hasta 50%”, con el horario de la tienda arriba.',
+  'Correos':'Dom 20 solo Bogotá: “¿Se te hizo tarde? La tienda te espera” · Mar 22 gift card digital, si se aprueba.',
+  'WhatsApp':'Atender rápido: qué hay en la tienda y en qué horario. Sin prometer fechas de entrega.',
+  'Redes':'Historias desde la tienda con horarios y regalos listos para llevar.',
+  'Comunidad':'Aviso al Club: horario especial de la tienda y lo que está disponible.',
+  'Automatizaciones':'Sin cambios. Sin retiro en tienda de compras web.'}},
+ {id:'pretemporada',n:'Pretemporada 2027',d:'25–31 dic',meta:'$85 M',pauta:'$2,0 M',end:31,
+  f:{'Pauta digital':'“Estrena tus guayos para 2027: hasta 50% hasta el 31”, a quien recibió plata de regalo y a quien compró en Navidad.',
+  'Pauta de tienda':'Bogotá: “Ven a estrenar: mídete y escoge con asesoría”.',
+  'Banner web':'“Estrena 2027. Guayos hasta 50% hasta el 31”.',
+  'Correos':'Sáb 26 “Estrena tus guayos” · Mar 29 últimos días de descuento.',
+  'WhatsApp':'Cambios de talla y asesoría para estrenar.',
+  'Redes':'Reels de guayos para estrenar y fotos de clientes estrenando, con su permiso.',
+  'Comunidad':'Adelanto de lo que llega en enero, primero para el Club.',
+  'Automatizaciones':'“Te extrañamos” a quien no compra hace 90 días. Complementos a quien compró en Navidad.'}}
+];
+const W={'Pauta digital':'Juan','Pauta de tienda':'Juan, con la tienda','Banner web':'Fernando y Julián','Correos':'Luis y Julián','WhatsApp':'Andrés y servicio al cliente','Redes':'Camilo y Cristian','Comunidad':'Camilo y Andrés','Automatizaciones':'Luis y Juan'};
+const tabs=document.getElementById('tabs'),head=document.getElementById('ehead'),fr=document.getElementById('frentes');
+function show(i){
+ [...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+ const e=E[i];
+ head.innerHTML=`<strong>${e.n}</strong><span>${e.d}</span><span>Meta web ${e.meta}</span><span>Pauta ${e.pauta}</span>`;
+ fr.innerHTML=Object.entries(e.f).map(([k,v])=>`<div class="card fr"><h3>${k}</h3><p>${v}</p><p class="who">${W[k]}</p></div>`).join('');
+}
+tabs.innerHTML=E.map((e,i)=>`<button role="tab" id="tab-${e.id}">${e.n}<br><small style="font-weight:400">${e.d}</small></button>`).join('');
+[...tabs.children].forEach((b,i)=>b.addEventListener('click',()=>show(i)));
+tabs.addEventListener('keydown',ev=>{const c=[...tabs.children].findIndex(b=>b.getAttribute('aria-selected')==='true');if(ev.key==='ArrowRight'){const n=(c+1)%E.length;show(n);tabs.children[n].focus()}if(ev.key==='ArrowLeft'){const n=(c+E.length-1)%E.length;show(n);tabs.children[n].focus()}});
+const now=new Date();let start=0;
+if(now.getFullYear()===2026&&now.getMonth()===11){start=E.findIndex(e=>now.getDate()<=e.end);if(start<0)start=3}
+show(start);
+
+const P=[
+ ['El que juega','Juega fútbol y sabe lo que quiere.','Guayos hasta 50% y asesoría técnica (FG, SG, F50, Predator).'],
+ ['El hincha','Compra la camiseta de su club.','Camisetas de clubes con tallas disponibles; sin descuento en camisetas.'],
+ ['El coleccionista y fan de jugador','Busca lo que nadie más tiene.','La camiseta de James con su dorsal, Real Madrid 14/15 y el lanzamiento del Barcelona.'],
+ ['Papás de escuelita','Compran para sus hijos que entrenan.','Guayos de niño (Lotto, Skechers), kits y complementos.'],
+ ['El que no sabe de fútbol','Quiere regalar y no sabe qué.','Regalos en tres precios, asesoría por WhatsApp y gift card.'],
+ ['Cliente VIP','Ha comprado más de $1 M (164 personas).','Club LF10: primicias, preventa y trato personal.']
+];
+document.getElementById('pubs').innerHTML=P.map(p=>`<div class="card pub"><h3>${p[0]}</h3><p>${p[1]}</p><p class="give"><b>Le damos:</b> ${p[2]}</p></div>`).join('');
+
+const T=[
+ ['Estrategia y pauta','Juan','Plan, pauta digital y de tienda, piezas que se piden, informe a la dirección'],
+ ['Ventas de lf10.com','Angie','Meta del mes y seguimiento diario'],
+ ['Meta e inventario','Nicolás y Mike','Meta diaria, inventario por talla y fecha del Barcelona'],
+ ['Redes','Camilo y Cristian','Reels, historias, contenido del Club y cobertura de la tienda'],
+ ['Diseño','Julián','Banners, gráficas de pauta y cabeceras de correo'],
+ ['Web','Fernando y Luis','Banner por etapa, colecciones, fichas iguales al anuncio, correos y automatizaciones'],
+ ['Servicio al cliente','Andrés, José y equipo','WhatsApp que cierra ventas, invitación al Club y registro de pedidos'],
+ ['Tienda','Equipo de tienda','Horarios, experiencia y registro de cómo llegó cada cliente'],
+ ['Aprobación','Don Miguel','Aprueba el plan una vez y las piezas clave']
+];
+document.getElementById('team').innerHTML=T.map(t=>`<tr><td><b>${t[0]}</b></td><td>${t[1]}</td><td>${t[2]}</td></tr>`).join('');
+
+const R=['No prometemos fechas de entrega para Navidad.','No hay retiro en tienda de compras web.','“Hasta 50%” en guayos; las camisetas no llevan descuento.','“Obsequio” o “beneficio”, nunca sorteo, rifa ni concurso.','No se pauta Nike con Atlético Nacional.','El evento de la Liga no se publicita.','Menos es más: un producto, un mensaje, un precio.','Todo enlace lleva UTM para saber de dónde vino la venta.'];
+document.getElementById('rules').innerHTML=R.map((r,i)=>`<div class="rule"><i>${i+1}</i><span>${r}</span></div>`).join('');
+
+
+}
+</script>
+</body>
+</html>
