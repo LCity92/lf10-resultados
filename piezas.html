@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Piezas LF10</title>
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f5f4f2; --surface:#fcfcfb; --line:#e3e1dd; --fg:#141312; --fg2:#57534e; --muted:#8a857f;
+  --accent:#9b2c1f; --chip:#efedea; --good:#1d7a4f; --good-soft:#e2f1e8; --mid:#9a6a00; --mid-soft:#f6eccf; --bad:#b3261e; --bad-soft:#f7e1de;
+  --meta:#2a78d6; --tiktok:#eb6834; --google:#1baf7a;
+  --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif; --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121211; --surface:#1a1a19; --line:#2e2d2b; --fg:#f6f5f2; --fg2:#c3c2b7; --muted:#8f8c85; --accent:#e0765f; --chip:#262523;
+  --good:#5cc58f; --good-soft:#173525; --mid:#e2b34a; --mid-soft:#3a2f12; --bad:#f08a80; --bad-soft:#3d1c19;
+  --meta:#3987e5; --tiktok:#d95926; --google:#199e70; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121211; --surface:#1a1a19; --line:#2e2d2b; --fg:#f6f5f2; --fg2:#c3c2b7; --muted:#8f8c85; --accent:#e0765f; --chip:#262523;
+  --good:#5cc58f; --good-soft:#173525; --mid:#e2b34a; --mid-soft:#3a2f12; --bad:#f08a80; --bad-soft:#3d1c19;
+  --meta:#3987e5; --tiktok:#d95926; --google:#199e70; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:14px;line-height:1.45}
+.wrap{max-width:1280px;margin:0 auto;padding:20px 20px 48px;display:grid;gap:18px}
+@media (max-width:640px){.wrap{padding-inline:16px}}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;border-bottom:2px solid var(--fg);padding-bottom:12px}
+h1{font-family:var(--display);font-weight:600;font-size:26px;margin:0;text-transform:uppercase;letter-spacing:.05em}
+.back{font-size:13px;color:var(--fg2);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;white-space:nowrap}
+.sub{color:var(--fg2);font-size:13px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;border-bottom:1px solid var(--line)}
+.fgroup{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.flabel{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-right:2px}
+button.chip{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--fg2);padding:5px 12px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+button.chip[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+button.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.cnt{font-size:11px;opacity:.75}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.sum div{background:var(--surface);padding:12px 14px}
+.sum b{display:block;font-family:var(--display);font-size:26px;font-weight:600;line-height:1.1}
+.sum span{font-size:12px;color:var(--fg2)}
+section.grp{display:grid;gap:10px}
+.grp h2{font-family:var(--display);font-size:20px;font-weight:600;margin:6px 0 0;text-transform:uppercase;letter-spacing:.04em;display:flex;align-items:center;gap:8px}
+.grp h2 .tag{font-family:var(--body);font-size:12px;font-weight:500;text-transform:none;letter-spacing:0;padding:2px 9px;border-radius:999px}
+.grp .why{color:var(--fg2);font-size:13px;margin-top:-4px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+@media (max-width:640px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;text-align:left;font:inherit;color:inherit;padding:0}
+.card:hover{border-color:var(--fg2)}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.thumb{aspect-ratio:4/3;background:var(--chip);display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;border-bottom:1px solid var(--line)}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;background:#fff}
+.thumb .ph{padding:12px;text-align:center;color:var(--muted);font-size:12px;display:grid;gap:6px;justify-items:center}
+.thumb .ph b{font-family:var(--display);font-size:20px;color:var(--fg2);font-weight:600;word-break:break-word;line-height:1.1}
+.thumb .pf{position:absolute;left:8px;top:8px;font-size:11px;font-weight:600;color:#fff;padding:2px 8px;border-radius:999px}
+.rank{position:absolute;right:8px;top:8px;background:rgba(20,19,18,.78);color:#fff;font-size:11px;padding:2px 7px;border-radius:999px}
+.body{padding:10px 12px 12px;display:grid;gap:6px}
+.nm{font-weight:600;font-size:13px;word-break:break-word;line-height:1.3}
+.camp{font-size:11px;color:var(--muted);word-break:break-word}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:2px}
+.stats div{display:grid}
+.stats b{font-size:15px;font-variant-numeric:tabular-nums}
+.stats span{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.verdict{font-size:12px;padding:2px 8px;border-radius:999px;justify-self:start}
+.v-good{background:var(--good-soft);color:var(--good)}.v-mid{background:var(--mid-soft);color:var(--mid)}.v-bad{background:var(--bad-soft);color:var(--bad)}.v-low{background:var(--chip);color:var(--fg2)}
+.na{color:var(--muted);font-size:13px;padding:8px 0}
+details.more summary{cursor:pointer;color:var(--fg2);font-size:13px;padding:4px 0}
+dialog{border:none;border-radius:12px;padding:0;max-width:min(920px,94vw);width:100%;background:var(--surface);color:var(--fg)}
+dialog::backdrop{background:rgba(0,0,0,.65)}
+.dlg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+@media (max-width:700px){.dlg{grid-template-columns:1fr}}
+.dimg{background:#fff;display:flex;align-items:center;justify-content:center;min-height:240px}
+.dimg img{max-width:100%;max-height:78vh;display:block}
+.dinfo{padding:18px;display:grid;gap:10px;align-content:start}
+.dinfo h3{margin:0;font-size:17px;word-break:break-word}
+.dinfo dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:14px}
+.dinfo dt{color:var(--fg2)}.dinfo dd{margin:0;font-variant-numeric:tabular-nums;font-weight:600}
+.close{justify-self:end;font:inherit;border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:4px 12px;cursor:pointer}
+.note{font-size:12px;color:var(--muted)}
+footer{color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><h1>Piezas: qué funciona y qué no</h1><div class="sub" id="rangeLabel"></div></div>
+  <a class="back" href="index.html">← Volver al tablero</a>
+</header>
+
+<div class="bar" role="region" aria-label="Filtros">
+  <div class="fgroup"><span class="flabel">Plataforma</span><span id="plats"></span></div>
+  <div class="fgroup"><span class="flabel">Periodo</span><span id="pers"></span></div>
+</div>
+
+<div class="sum" id="sum"></div>
+<div id="groups"></div>
+<footer id="foot"></footer>
+</div>
+
+<dialog id="dlg" aria-label="Pieza">
+  <div class="dlg">
+    <div class="dimg" id="dImg"></div>
+    <div class="dinfo">
+      <button class="close" id="dClose">Cerrar ✕</button>
+      <h3 id="dName"></h3>
+      <div class="camp" id="dCamp"></div>
+      <span class="verdict" id="dVer"></span>
+      <dl id="dStats"></dl>
+      <div class="note" id="dNote"></div>
+    </div>
+  </div>
+</dialog>
+
+<script>
+const PL=[["META","Meta","--meta"],["TIKTOK","TikTok","--tiktok"],["GOOGLE","Google","--google"]];
+const fmt$=n=>"$"+Math.round(n).toLocaleString("es-CO");
+const fmtN=n=>Math.round(n).toLocaleString("es-CO");
+const fdate=d=>new Date(d+"T12:00:00").toLocaleDateString("es-CO",{day:"numeric",month:"short"});
+const addDays=(d,n)=>{const x=new Date(d+"T12:00:00");x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+let ROWS=[],THUMB={},ADN={},MAX="",st={plat:"META",per:"7"},cur=[];
+const PERS=[["7","Últimos 7 días"],["14","Últimos 14 días"],["30","Últimos 30 días"],["dic","Diciembre"],["nov","Noviembre"]];
+const MIN_SPEND=30000; // por debajo de esto, muy poco gasto para juzgar
+
+function range(){
+  if(st.per==="dic")return["2026-12-01",MAX];
+  if(st.per==="nov")return["2026-11-01","2026-11-30"];
+  return[addDays(MAX,-(+st.per-1)),MAX];
+}
+function build(){
+  const[from,to]=range();
+  const m=new Map();
+  ROWS.forEach(r=>{const[d,p,foco,camp,set,ad,tipo,res,sp,imp,clk]=r;if(d<from||d>to)return;
+    const nm=ADN[ad]||ad;const k=p+"|"+nm;const o=m.get(k)||{k,p,ad:nm,raws:new Set(),camp,tipo,ven:0,msg:0,sp:0,imp:0,clk:0,days:new Set(),last:d};o.raws.add(ad);
+    o.sp+=sp||0;o.imp+=imp||0;o.clk+=clk||0;if(tipo==="VENTAS")o.ven+=res||0;else o.msg+=res||0;
+    if((sp||0)>0)o.days.add(d);if(d>=o.last){o.last=d;o.camp=camp}if(tipo==="VENTAS")o.tipo="VENTAS";m.set(k,o)});
+  return[...m.values()].filter(o=>o.sp>0);
+}
+function classify(list){
+  // promedio de costo por venta de la plataforma en el periodo
+  const ventas=list.filter(o=>o.tipo==="VENTAS");
+  const tv=ventas.reduce((a,o)=>a+o.ven,0),ts=ventas.reduce((a,o)=>a+o.sp,0);
+  const avg=tv?ts/tv:null;
+  list.forEach(o=>{
+    if(o.tipo!=="VENTAS"){o.v=o.msg>0?"msg":(o.sp<MIN_SPEND?"low":"bad");return}
+    if(o.ven===0)o.v=o.sp<MIN_SPEND?"low":"bad";
+    else if(avg&&o.sp/o.ven<=avg*1.15&&o.ven>=2)o.v="good";
+    else o.v="mid";
+  });
+  return avg;
+}
+const VER={good:["Funciona","v-good"],mid:["Vende, pero caro","v-mid"],bad:["No ha vendido","v-bad"],low:["Muy poco gasto para saber","v-low"],msg:["Trae mensajes","v-good"]};
+const thumbOf=o=>[...o.raws].map(r=>THUMB[o.p+"|"+r]).find(Boolean);
+function thumbHTML(o,rank){
+  const p=PL.find(x=>x[0]===o.p);const src=thumbOf(o);
+  const pf=`<span class="pf" style="background:var(${p[2]})">${p[1]}</span>`;
+  const rk=rank?`<span class="rank">#${rank}</span>`:"";
+  if(src)return`<div class="thumb">${pf}${rk}<img loading="lazy" src="${esc(src)}" alt="Pieza ${esc(o.ad)}"></div>`;
+  const txt=o.p==="GOOGLE"?"Anuncio de texto en Google (no tiene imagen)":"Sin imagen guardada todavía";
+  return`<div class="thumb">${pf}${rk}<div class="ph"><b>${esc(o.ad.replace(/_/g," "))}</b><span>${txt}</span></div></div>`;
+}
+function cardHTML(o,i,rank){
+  const cpv=o.tipo==="VENTAS"?(o.ven?fmt$(o.sp/o.ven):"—"):(o.msg?fmt$(o.sp/o.msg):"—");
+  const r1=o.tipo==="VENTAS"?[fmtN(o.ven),"Ventas"]:[fmtN(o.msg),"Mensajes"];
+  const r3=o.tipo==="VENTAS"?"Costo x venta":"Costo x msj";
+  return`<button class="card" data-i="${i}" aria-label="Ver pieza ${esc(o.ad)}">${thumbHTML(o,rank)}<div class="body">
+    <span class="verdict ${VER[o.v][1]}">${VER[o.v][0]}</span>
+    <div class="nm">${esc(o.ad)}</div><div class="camp">${esc([...o.raws].join(' · '))}</div>
+    <div class="stats"><div><b>${r1[0]}</b><span>${r1[1]}</span></div><div><b>${fmt$(o.sp)}</b><span>Gasto</span></div><div><b>${cpv}</b><span>${r3}</span></div></div>
+  </div></button>`;
+}
+function render(){
+  const[from,to]=range();
+  $("rangeLabel").textContent=`Del ${fdate(from)} al ${fdate(to)} 2026 · toca una pieza para verla en grande`;
+  const all=build();
+  $("plats").innerHTML=PL.map(([k,n,c])=>{const c2=all.filter(o=>o.p===k).length;return`<button class="chip" data-plat="${k}" aria-pressed="${st.plat===k}"><i class="dot" style="background:var(${c})"></i>${n} <span class="cnt">${c2}</span></button>`}).join(" ");
+  $("pers").innerHTML=PERS.map(([k,n])=>`<button class="chip" data-per="${k}" aria-pressed="${st.per===k}">${n}</button>`).join(" ");
+  const list=all.filter(o=>o.p===st.plat);const avg=classify(list);
+  const sp=list.reduce((a,o)=>a+o.sp,0),ven=list.reduce((a,o)=>a+o.ven,0);
+  const g=list.filter(o=>o.v==="good"||o.v==="msg"),mi=list.filter(o=>o.v==="mid"),b=list.filter(o=>o.v==="bad"),lo=list.filter(o=>o.v==="low");
+  const spBad=b.reduce((a,o)=>a+o.sp,0);
+  $("sum").innerHTML=`<div><b>${list.length}</b><span>piezas con gasto</span></div><div><b>${fmtN(ven)}</b><span>ventas</span></div><div><b>${avg?fmt$(avg):"—"}</b><span>costo promedio por venta</span></div><div><b>${g.length}</b><span>funcionan</span></div><div><b>${fmt$(spBad)}</b><span>gastado en piezas sin ventas</span></div>`;
+  const sortV=(x,y)=>y.ven-x.ven||y.msg-x.msg||x.sp-y.sp;
+  cur=[];const add=arr=>arr.map(o=>{cur.push(o);return cur.length-1});
+  const sec=(title,tag,cls,why,arr,sort,ranked)=>{if(!arr.length)return"";const s=[...arr].sort(sort);const idx=add(s);
+    return`<section class="grp"><h2>${title} <span class="tag ${cls}">${arr.length}</span></h2><div class="why">${why}</div><div class="cards">${s.map((o,j)=>cardHTML(o,idx[j],ranked?j+1:0)).join("")}</div></section>`};
+  const avgTxt=avg?fmt$(avg):"el promedio";
+  let h="";
+  h+=sec("Funcionan","",VER.good[1],`Venden 2 o más y cada venta sale igual o más barata que el promedio de ${PL.find(p=>p[0]===st.plat)[1]} (${avgTxt}).`,g,sortV,true);
+  h+=sec("Venden, pero caro","",VER.mid[1],`Han vendido, pero cada venta cuesta más que el promedio, o solo llevan 1 venta.`,mi,(x,y)=>x.sp/Math.max(x.ven,.01)-y.sp/Math.max(y.ven,.01),false);
+  h+=sec("No han vendido","",VER.bad[1],`Gastaron más de ${fmt$(MIN_SPEND)} en el periodo y no trajeron ninguna venta.`,b,(x,y)=>y.sp-x.sp,false);
+  if(lo.length){const s=[...lo].sort((x,y)=>y.sp-x.sp);const idx=add(s);
+    h+=`<details class="more"><summary>${lo.length} piezas con muy poco gasto para juzgar (menos de ${fmt$(MIN_SPEND)})</summary><div class="cards" style="margin-top:10px">${s.map((o,j)=>cardHTML(o,idx[j],0)).join("")}</div></details>`}
+  $("groups").innerHTML=h||'<div class="na">No hubo gasto en esta plataforma en el periodo elegido.</div>';
+  $("foot").textContent=`Ventas y gasto: Meta Ads Manager, TikTok Ads Manager y Google Ads, datos hasta el ${fdate(MAX)}. Las imágenes son la vista previa de cada anuncio tal como la muestra la plataforma; en videos es un cuadro del video.`;
+}
+function openDlg(i){const o=cur[i];if(!o)return;const src=thumbOf(o);
+  $("dImg").innerHTML=src?`<img src="${esc(src)}" alt="Pieza ${esc(o.ad)}">`:`<div class="ph" style="padding:40px;color:var(--muted)">${o.p==="GOOGLE"?"Anuncio de texto en Google: no tiene imagen.":"Todavía no hay imagen guardada de esta pieza."}</div>`;
+  $("dName").textContent=o.ad;$("dCamp").textContent=`${PL.find(p=>p[0]===o.p)[1]} · ${o.camp} · ${[...o.raws].join(' · ')}`;
+  $("dVer").className="verdict "+VER[o.v][1];$("dVer").textContent=VER[o.v][0];
+  const rs=o.tipo==="VENTAS"?[["Ventas",fmtN(o.ven)],["Costo por venta",o.ven?fmt$(o.sp/o.ven):"—"]]:[["Mensajes",fmtN(o.msg)],["Costo por mensaje",o.msg?fmt$(o.sp/o.msg):"—"]];
+  const ctr=o.imp&&o.clk?((o.clk/o.imp)*100).toLocaleString("es-CO",{maximumFractionDigits:2})+"%":"—";
+  $("dStats").innerHTML=[...rs,["Gasto",fmt$(o.sp)],["Días al aire",o.days.size],["Impresiones",o.imp?fmtN(o.imp):"—"],["Clics",o.clk?fmtN(o.clk):"—"],["% de clic",ctr]].map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join("");
+  $("dNote").textContent=o.p==="TIKTOK"&&!o.clk?"TikTok no reporta clics por anuncio en estos datos.":"";
+  $("dlg").showModal();
+  try{history.replaceState(null,"","#"+encodeURIComponent(o.k))}catch(e){}
+}
+document.addEventListener("click",e=>{
+  const pl=e.target.closest("[data-plat]");if(pl){st.plat=pl.dataset.plat;save();render();return}
+  const pe=e.target.closest("[data-per]");if(pe){st.per=pe.dataset.per;save();render();return}
+  const c=e.target.closest(".card");if(c){openDlg(+c.dataset.i)}
+});
+$("dClose").onclick=()=>$("dlg").close();
+$("dlg").addEventListener("click",e=>{if(e.target===$("dlg"))$("dlg").close()});
+$("dlg").addEventListener("close",()=>{try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}});
+function save(){try{localStorage.setItem("lf10piezas",JSON.stringify(st))}catch(e){}}
+try{const s=JSON.parse(localStorage.getItem("lf10piezas")||"null");if(s&&s.plat&&s.per)st=s}catch(e){}
+const q="?v="+Date.now();
+Promise.all([fetch("data.json"+q).then(r=>r.json()),fetch("piezas.json"+q).then(r=>r.json()).catch(()=>({})),fetch("app.js"+q).then(r=>r.text()).catch(()=>"")]).then(([D,T,A])=>{
+  ROWS=D;THUMB=T;try{const mm=A.match(/^const ADN=(\{.*?\});/m);if(mm)ADN=JSON.parse(mm[1])}catch(e){}MAX=D.reduce((a,r)=>r[0]>a?r[0]:a,"");
+  let want=decodeURIComponent(location.hash.slice(1));
+  if(want&&want.includes("|")){st.plat=want.split("|")[0];st.per="30"}
+  render();
+  if(want){const i=cur.findIndex(o=>o.k===want);if(i>=0)openDlg(i)}
+}).catch(e=>{$("groups").innerHTML='<div class="na">No se pudieron cargar los datos.</div>';console.error(e)});
+</script>
+</body>
+</html>
