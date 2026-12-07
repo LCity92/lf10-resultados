@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-06T20:31:42.115Z",
+ "actualizado": "2026-12-07T02:34:03.886Z",
  "errores": [],
- "total": 466,
+ "total": 468,
  "eventos": [
   {
    "id": "espn-arg.1-401841660",
@@ -2432,7 +2432,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "En juego",
+   "estado": "Final: 1-0",
    "fuente": "ESPN"
   },
   {
@@ -2445,7 +2445,7 @@
    "detalle": "Toyota Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-2",
    "fuente": "ESPN"
   },
   {
@@ -2458,7 +2458,7 @@
    "detalle": "Estadio Más Monumental",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 6-1",
    "fuente": "ESPN"
   },
   {
@@ -2474,22 +2474,7 @@
     "Liga BetPlay",
     "James Rodríguez · Liga BetPlay"
    ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401937614",
-   "fecha": "2026-12-06",
-   "hora": "18:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Once Caldas vs Independiente Santa Fe",
-   "detalle": "Palogrande",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "",
+   "estado": "Final: 2-0",
    "fuente": "ESPN"
   },
   {
@@ -2502,7 +2487,22 @@
    "detalle": "BC Place",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 4-2",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401937614",
+   "fecha": "2026-12-06",
+   "hora": "19:00",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Once Caldas vs Independiente Santa Fe",
+   "detalle": "Palogrande",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "Final: 0-1",
    "fuente": "ESPN"
   },
   {
@@ -2517,7 +2517,7 @@
    "motivos": [
     "Camisetas Adidas en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2527,10 +2527,10 @@
    "tipo": "partido",
    "competencia": "Liga MX",
    "titulo": "Guadalajara vs Monterrey",
-   "detalle": "2nd Leg - Tied on aggregate · Estadio Akron",
+   "detalle": "2nd Leg - Monterrey lead 1-0 on aggregate · Estadio Akron",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -3039,6 +3039,32 @@
    "motivos": [
     "Luis Javier Suárez"
    ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-usa.1-401938766",
+   "fecha": "2026-12-12",
+   "hora": "18:30",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "New England Revolution vs Charlotte FC",
+   "detalle": "Gillette Stadium",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-usa.1-401938810",
+   "fecha": "2026-12-12",
+   "hora": "21:00",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "Vancouver Whitecaps vs St. Louis CITY SC",
+   "detalle": "BC Place",
+   "prioridad": 1,
+   "motivos": [],
    "estado": "",
    "fuente": "ESPN"
   },
