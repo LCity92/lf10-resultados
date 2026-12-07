@@ -82,13 +82,14 @@ ul.rules{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--fg2)} ul.ru
     <input id="q" type="search" placeholder="Buscar producto, marca o equipo…">
     <select id="tipo"><option value="">Todos los tipos</option></select>
     <select id="marca"><option value="">Todas las marcas</option></select>
+    <label class="sub" style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="llega"> Solo lo que está por llegar</label>
   </div>
   <div class="scroll" style="margin-top:10px">
     <table>
       <thead><tr>
         <th data-k="0">Producto</th><th data-k="1">Marca</th>
-        <th class="n" data-k="2">Vendidas 30 días</th><th class="n" data-k="3">Ventas (COP)</th>
-        <th class="n" data-k="5">Inventario</th><th class="n" data-k="7">Días de inventario</th><th data-k="6">Qué hacer</th>
+        <th class="n" data-k="2">Vendidas 30 días</th><th class="n" data-k="3">Ventas (COP)</th><th class="n" data-k="10">Oct</th><th class="n" data-k="11">Nov</th><th class="n" data-k="12">Dic 1–6</th>
+        <th class="n" data-k="5">Inventario</th><th class="n" data-k="7">Días de inventario</th><th data-k="6">Qué hacer</th><th data-k="13">Por llegar</th>
       </tr></thead>
       <tbody id="tb"></tbody>
     </table>
@@ -99,10 +100,17 @@ ul.rules{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--fg2)} ul.ru
 <div class="card">
   <h2>Mucho inventario y ninguna venta en 30 días</h2>
   <div class="sub">Productos con 60 o más unidades que no vendieron nada en el período. Candidatos para contenido, combos o descuento, no para pauta de venta directa.</div>
-  <div class="scroll" style="margin-top:10px"><table><thead><tr><th>Producto</th><th class="n">Inventario</th></tr></thead><tbody id="tz"></tbody></table></div>
+  <div class="scroll" style="margin-top:10px"><table><thead><tr><th>Producto</th><th class="n">Oct</th><th class="n">Nov</th><th class="n">Inventario</th></tr></thead><tbody id="tz"></tbody></table></div>
 </div>
 
-<div class="note">Fuente: reportes de Shopify (ventas netas por producto e inventario disponible en todas las ubicaciones, tienda y bodega). Incluye productos con 2 o más unidades vendidas. Las tallas de un mismo producto se suman.</div>
+<div class="card">
+  <h2>Lo que está llegando o por llegar</h2>
+  <div class="sub">Del cronograma de entrada de mercancía de producto. Va por pedido y marca, no por referencia: los productos de la tabla se marcan "Por llegar" cuando su nombre coincide con lo que trae el pedido.</div>
+  <div class="scroll" style="margin-top:10px"><table><thead><tr><th>Marca</th><th>Categoría</th><th>Pedido</th><th>Ingreso</th><th class="n">Referencias</th><th class="n">Unidades</th><th>Qué trae</th><th>Estado</th></tr></thead><tbody id="tl"></tbody></table></div>
+  <div class="note" id="lnota"></div>
+</div>
+
+<div class="note">Columnas Oct, Nov y Dic 1–6: unidades vendidas por mes en Shopify (ventas netas). Fuente: reportes de Shopify (ventas netas por producto e inventario disponible en todas las ubicaciones, tienda y bodega). Incluye productos con 2 o más unidades vendidas. Las tallas de un mismo producto se suman.</div>
 </div>
 
 <script>
@@ -116,9 +124,14 @@ function estado(r){const v=r[2],inv=r[5];
   if(v>=3&&inv>=Math.max(20,2*v)) return 'pautar';
   return 'normal';}
 const nombre={pautar:'Pautar ya',normal:'Vende, inventario justo',poco:'Queda poco: reponer',agotado:'Agotado: no pautar'};
-fetch('cruce.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d;
+const opt=u=>fetch(u+'?'+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
+const fd=s=>s?s.split('-').reverse().join('/'):'—';
+let LL=[];
+const llegaDe=t=>{const tl=t.toLowerCase();const h=LL.find(l=>l[8]==='Por llegar'&&l[7].some(k=>tl.includes(k.toLowerCase())));return h?h[0]+' · pedido '+fd(h[2]):'';};
+Promise.all([fetch('cruce.json?'+Date.now()).then(r=>r.json()),opt('meses.json'),opt('llegadas.json')]).then(([d,M,Lg])=>{D=d;
+  LL=Lg?Lg.r:[];const P=M?M.p:{};const mv=(t,i)=>P[t]?P[t][i]:null;
   document.getElementById('periodo').textContent='Ventas del '+d.desde.split('-').reverse().join('/')+' al '+d.hasta.split('-').reverse().join('/')+' · inventario al '+d.actualizado.split('-').reverse().join('/')+' · Black Friday: '+d.bf_desde.slice(8)+' nov – '+d.bf_hasta.slice(8)+' dic';
-  rows=d.s.map(r=>{const x=[r[0],r[1],r[2],r[3]*1000,r[4],r[5]];x[6]=estado(x);x[7]=(x[5]>0&&x[2]>0)?Math.round(x[5]/(x[2]/30)):null;x[8]=x[2]>=3&&x[4]/x[2]>=0.6;x[9]=tipoDe(r[0]);return x;});
+  rows=d.s.map(r=>{const x=[r[0],r[1],r[2],r[3]*1000,r[4],r[5]];x[6]=estado(x);x[7]=(x[5]>0&&x[2]>0)?Math.round(x[5]/(x[2]/30)):null;x[8]=x[2]>=3&&x[4]/x[2]>=0.6;x[9]=tipoDe(r[0]);x[10]=mv(r[0],0);x[11]=mv(r[0],2);x[12]=mv(r[0],4);x[13]=llegaDe(r[0]);return x;});
   const tipos=[...new Set(rows.map(r=>r[9]))].sort(),marcas=[...new Set(rows.map(r=>r[1]))].sort();
   tipos.forEach(t=>tipo.insertAdjacentHTML('beforeend',`<option>${t}</option>`));
   marcas.forEach(t=>marca.insertAdjacentHTML('beforeend',`<option>${t}</option>`));
@@ -126,14 +139,17 @@ fetch('cruce.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d;
   const ex={pautar:'Lo que va en banners y pauta',normal:'Correos y redes',poco:'Pedir reposición',agotado:'Sacar de banners'};
   kpis.innerHTML=['pautar','normal','poco','agotado'].map(k=>`<div class="k ${k}" data-f="${k}"><div class="t">${nombre[k]}</div><div class="v">${c[k]||0}</div><div class="m">${ex[k]}</div></div>`).join('');
   kpis.querySelectorAll('.k').forEach(el=>el.onclick=()=>{filtro=filtro===el.dataset.f?'':el.dataset.f;kpis.querySelectorAll('.k').forEach(e=>e.classList.toggle('on',e.dataset.f===filtro));pinta();});
-  tz.innerHTML=d.z.map(z=>`<tr><td><a href="${link(z[0])}" target="_blank" rel="noopener">${z[0]}</a></td><td class="n">${fmt(z[1])}</td></tr>`).join('');
+  tz.innerHTML=d.z.map(z=>`<tr><td><a href="${link(z[0])}" target="_blank" rel="noopener">${z[0]}</a></td><td class="n">${fmt(mv(z[0],0))}</td><td class="n">${fmt(mv(z[0],2))}</td><td class="n">${fmt(z[1])}</td></tr>`).join('');
+  tl.innerHTML=LL.map(l=>{const n=rows.filter(x=>x[13]&&l[8]==='Por llegar'&&l[7].some(k=>x[0].toLowerCase().includes(k.toLowerCase()))).length;return `<tr><td>${l[0]}</td><td>${l[1]}</td><td>${fd(l[2])}</td><td>${l[3]?fd(l[3]):'Sin fecha'}</td><td class="n">${fmt(l[4])}</td><td class="n">${fmt(l[5])}</td><td>${l[6]}${n?` <span class="note">(${n} en la tabla)</span>`:''}</td><td><span class="tag ${l[8]==='Llegó'?'pautar':'poco'}">${l[8]}</span></td></tr>`}).join('');
+  lnota.textContent=Lg?('Cronograma revisado el '+fd(Lg.actualizado)+'. '+Lg.nota):'';
+  if(M) periodo.textContent+=' · ventas por mes al '+fd(M.meses[2][3]);
   pinta();});
 function pinta(){const qv=q.value.toLowerCase().trim(),tv=tipo.value,mv=marca.value;
-  let r=rows.filter(x=>(!filtro||x[6]===filtro)&&(!tv||x[9]===tv)&&(!mv||x[1]===mv)&&(!qv||(x[0]+' '+x[1]).toLowerCase().includes(qv)));
+  let r=rows.filter(x=>(!llega.checked||x[13])&&(!filtro||x[6]===filtro)&&(!tv||x[9]===tv)&&(!mv||x[1]===mv)&&(!qv||(x[0]+' '+x[1]).toLowerCase().includes(qv)));
   r.sort((a,b)=>{let A=a[sortK],B=b[sortK];if(A==null)A=-1;if(B==null)B=-1;return (A>B?1:A<B?-1:0)*sortDir;});
-  tb.innerHTML=r.map(x=>`<tr><td><a href="${link(x[0])}" target="_blank" rel="noopener">${x[0]}</a></td><td>${x[1]}</td><td class="n">${fmt(x[2])}</td><td class="n">$${fmt(x[3])}</td><td class="n">${fmt(x[5])}</td><td class="n">${x[7]==null?'—':fmt(x[7])}</td><td><span class="tag ${x[6]}">${nombre[x[6]]}</span>${x[8]?'<span class="tag bf">Black Friday</span>':''}</td></tr>`).join('');
+  tb.innerHTML=r.map(x=>`<tr><td><a href="${link(x[0])}" target="_blank" rel="noopener">${x[0]}</a></td><td>${x[1]}</td><td class="n">${fmt(x[2])}</td><td class="n">$${fmt(x[3])}</td><td class="n">${fmt(x[10])}</td><td class="n">${fmt(x[11])}</td><td class="n">${fmt(x[12])}</td><td class="n">${fmt(x[5])}</td><td class="n">${x[7]==null?'—':fmt(x[7])}</td><td><span class="tag ${x[6]}">${nombre[x[6]]}</span>${x[8]?'<span class="tag bf">Black Friday</span>':''}</td><td>${x[13]?`<span class="tag normal">${x[13]}</span>`:''}</td></tr>`).join('');
   cuenta.textContent=r.length+' productos';}
-['input','change'].forEach(e=>{q.addEventListener(e,pinta);tipo.addEventListener(e,pinta);marca.addEventListener(e,pinta);});
+['input','change'].forEach(e=>{q.addEventListener(e,pinta);llega.addEventListener(e,pinta);tipo.addEventListener(e,pinta);marca.addEventListener(e,pinta);});
 document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=+th.dataset.k;sortDir=sortK===k?-sortDir:-1;sortK=k;pinta();});
 </script>
 </body>

@@ -1,0 +1,102 @@
+{
+"actualizado": "2026-12-07",
+"fuente": "Cronograma de entrada de mercancía de producto (Mike), Google Sheets",
+"nota": "El cronograma va por pedido y marca, no por referencia: se cruza con los productos por palabras clave. Pedidos sin fecha de ingreso = por llegar sin fecha.",
+"r": [
+[
+"Adidas",
+"Calzado y textil",
+"2026-12-04",
+null,
+13,
+651,
+"Camiseta Millonarios 80 Años de hombre; camisetas de Boca y River (lanzamiento en enero); últimos Adipure (los que publicita Pedri)",
+[
+"Millonarios Tercera 80",
+"Camiseta adidas Boca",
+"River Plate",
+"Adipure"
+],
+"Por llegar"
+],
+[
+"Nike",
+"Accesorios",
+"2026-11-30",
+null,
+10,
+384,
+"Accesorios del Barcelona",
+[
+"Balón Nike Barcelona",
+"Balón Nike Academy FC Barcelona",
+"Morral Nike FC Barcelona",
+"Gorra Nike FC Barcelona"
+],
+"Por llegar"
+],
+[
+"Nike",
+"Calzado y textil",
+"2026-11-24",
+null,
+21,
+726,
+"Camisetas Energy y camisetas del Barcelona",
+[
+"Camiseta Nike FC Barcelona",
+"Chaqueta Nike Barcelona",
+"Energy"
+],
+"Por llegar"
+],
+[
+"Nike",
+"Calzado",
+"2026-11-13",
+null,
+2,
+24,
+"Guayo y torretín de Vini Jr. (24 unidades)",
+[
+"Vini"
+],
+"Por llegar"
+],
+[
+"Nike",
+"Textil",
+"2026-11-09",
+null,
+19,
+372,
+"Sin detalle en el cronograma",
+[],
+"Por llegar"
+],
+[
+"Adidas",
+"Calzado y textil",
+null,
+"2026-11-17",
+48,
+1170,
+"Última entrega del año de Adidas",
+[],
+"Llegó"
+],
+[
+"Adidas",
+"Calzado (camiseta)",
+"2026-10-22",
+null,
+1,
+808,
+"Camiseta James Real Madrid 14/15 (ya está en inventario)",
+[
+"Real Madrid Tercera 14/15"
+],
+"Llegó"
+]
+]
+}
