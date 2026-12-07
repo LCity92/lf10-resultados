@@ -96,10 +96,11 @@ function table(rows){const V=VIEWS[st.view],q=st.q.toLowerCase();const g=new Map
 // events
 document.querySelectorAll("[data-preset]").forEach(b=>b.onclick=()=>{const p=b.dataset.preset;
   if(p==="7"){st.to=MAX;st.from=addDays(MAX,-6)}else if(p==="ago"){st.from="2026-08-27";st.to="2026-08-31"}else if(p==="sep"){st.from="2026-09-01";st.to="2026-09-30"}else if(p==="oct"){st.from="2026-10-01";st.to=MAX<"2026-10-31"?MAX:"2026-10-31"}else if(p==="nov"){st.from="2026-11-01";st.to=MAX<"2026-11-30"?MAX:"2026-11-30"}else if(p==="dic"){st.from="2026-12-01";st.to=MAX<"2026-12-31"?MAX:"2026-12-31"}else{st.from=MIN;st.to=MAX}
+  st.year=p==="year";
   document.querySelectorAll("[data-preset]").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
 dF.onchange=()=>{if(dF.value){st.from=dF.value<MIN?MIN:dF.value;if(st.from>st.to)st.to=st.from;clearPreset();render()}};
 dT.onchange=()=>{if(dT.value){st.to=dT.value>MAX?MAX:dT.value;if(st.to<st.from)st.from=st.to;clearPreset();render()}};
-function clearPreset(){document.querySelectorAll("[data-preset]").forEach(x=>x.setAttribute("aria-pressed","false"))}
+function clearPreset(){st.year=false;document.querySelectorAll("[data-preset]").forEach(x=>x.setAttribute("aria-pressed","false"))}
 const OBJS=[...new Set(R.map(r=>r.obj))].sort((x,y)=>{const sx=R.filter(r=>r.obj===x).reduce((s,r)=>s+r.sp,0),sy=R.filter(r=>r.obj===y).reduce((s,r)=>s+r.sp,0);return sy-sx});
 st.objs=new Set(OBJS);
 const og=document.getElementById("objGroup");
@@ -133,6 +134,10 @@ function exclDay(){ const GMAP=gmap(), G=(window.SHOP&&SHOP.groups)||{}, X={}; c
   return X }
 function shopRender(){
   if(!window.SHOP)return;
+  const yv=!!(st.year&&window.HIST);document.getElementById('dayView').hidden=yv;document.getElementById('yearView').hidden=!yv;
+  {const sh=document.querySelector('section.shop'),h=sh.querySelector('h2'),sb=sh.querySelector('.sub');if(!h.dataset.o){h.dataset.o=h.textContent;sb.dataset.o=sb.textContent}
+   h.textContent=yv?'Ventas en la tienda mes a mes: antes y desde que llegamos':h.dataset.o;sb.textContent=yv?'Pedidos y ventas de Shopify de cada mes de 2026, comparados con lo que se invirtió en pauta y con el mismo mes de 2025.':sb.dataset.o}
+  if(yv){yearRender();return}
   const PD=paidDay(), XD=exclDay();
   const SD=SHOP.daily.map(r=>{const x=XD[r[0]]||[0,0];return [r[0],Math.max(r[1]-x[0],0),Math.max(r[2]-x[1],0)]}), first=SD[0][0], last=SD.at(-1)[0];
   const from=st.from<first?first:st.from, to=st.to>last?last:st.to;
@@ -256,3 +261,36 @@ function creativesRender(){const body=document.getElementById("crBody");if(!body
     return `<tr><td class="rk">${i+1}</td><td><b></b>${fo.length?`<small>Objetivo: ${fo.join(", ")}</small>`:""}</td><td><span class="tag">${o.t}</span></td><td>${[...o.pl].join(" · ")}</td><td>${o.days.size} día${o.days.size===1?"":"s"}<small>${o.a===o.b?fdate(o.a):fdate(o.a)+" – "+fdate(o.b)}</small></td><td class="n">${o.vi?fmtN(o.vi):"—"}</td><td class="n">${o.sp?fmt$(o.sp):"—"}</td><td class="n">${o.foco.has("VENTAS")?fmtN(o.ven):"—"}</td><td class="n">${cpv?`<span class="sem" style="background:${semC(cpv)}"></span>${fmt$(cpv)}`:"—"}</td></tr>`}).join("");
   [...body.querySelectorAll("tr td b")].forEach((b,i)=>b.textContent=show[i].ad);
   const more=document.getElementById("crMore");if(more){const rest=L.length-show.length;more.hidden=rest<=0;more.textContent=`Ver ${Math.min(10,rest)} más (quedan ${rest})`}}
+
+// ---- Todo el año: mes a mes (Shopify + pauta de cada mes)
+function yearRender(){
+  const H=window.HIST,RW=H.rows,MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+  const mn=m=>MES[+m.slice(5)-1];
+  const sp=r=>Object.values(r.pl).reduce((a,v)=>a+v[0],0), rep=r=>Object.values(r.pl).reduce((a,v)=>a+v[1],0);
+  const WHO={antes:['Agencia anterior','--organic'],cambio:['Cambio (llegamos el 27 ago)','--band2'],lf10:['Con nosotros','--paid']};
+  const col=w=>w==='cambio'?css('--paid')+'88':css(WHO[w][1]);
+  const avg=(ms,lab,sub,c)=>{const x=RW.filter(r=>ms.includes(r.m));const n=x.length||1;const o=x.reduce((a,r)=>a+r.ord,0)/n,s=x.reduce((a,r)=>a+r.sale,0)/n,p=x.reduce((a,r)=>a+sp(r),0)/n;
+    return `<div style="--c:${c}"><span>${lab}</span><b>${fmtN(o)} pedidos/mes</b><em>${short$(s)} en ventas por mes · pauta ${short$(p)}/mes</em><em>${p?'Cada $1 de pauta acompañó $'+(s/p).toLocaleString('es-CO',{maximumFractionDigits:1})+' en ventas':'Sin pauta'}</em><em>${sub}</em></div>`};
+  const ly=(ms,lab,sub)=>{const x=RW.filter(r=>ms.includes(r.m));const n=x.length||1;return `<div style="--c:var(--muted)"><span>${lab}</span><b>${fmtN(x.reduce((a,r)=>a+r.ord25,0)/n)} pedidos/mes</b><em>${short$(x.reduce((a,r)=>a+r.sale25,0)/n)} en ventas por mes</em><em>${sub}</em></div>`};
+  document.getElementById('yearK').innerHTML=
+    avg(['2026-01','2026-02','2026-03','2026-04','2026-05','2026-06','2026-07'],'Antes de nosotros · ene – jul 2026','Agencia anterior; incluye el Mundial en junio',css('--organic'))+
+    avg(['2026-09','2026-10','2026-11'],'Con nosotros · sep – nov 2026','Meses completos; septiembre trae el lanzamiento de la camiseta Nacional',css('--paid'))+
+    avg(['2026-10','2026-11'],'Con nosotros sin septiembre · oct – nov','Para no inflar el promedio con el lanzamiento',css('--paid'))+
+    ly(['2026-09','2026-10','2026-11'],'Los mismos meses en 2025 · sep – nov','Shopify, para comparar contra el año pasado');
+  document.getElementById('yearLg').innerHTML=`<span><i class="dot" style="background:var(--organic)"></i>Pedidos 2026 · agencia anterior</span><span><i class="dot" style="background:var(--paid)"></i>Pedidos 2026 · con nosotros</span><span><i class="dot" style="background:${css('--fg2')}33;border:1px solid var(--fg2)"></i>Pedidos del mismo mes en 2025</span><span><i class="dot" style="background:var(--fg)"></i>Inversión en pauta (eje derecho)</span>`;
+  charts['cYear']?.destroy();
+  const o=baseOpts(v=>fmtN(v));o.scales.y.stacked=false;o.scales.x.stacked=false;
+  o.scales.y1={position:'right',beginAtZero:true,grid:{display:false},border:{display:false},ticks:{color:css('--fg2'),font:{size:11},callback:v=>short$(v)}};
+  o.plugins.tooltip.callbacks={title:it=>{const r=RW[it[0].dataIndex];return mn(r.m)+' 2026 · '+WHO[r.who][0]+(r.m===H.shop_until.slice(0,7)?' (parcial)':'')},label:c=>c.dataset.yAxisID==='y1'?' Pauta: '+fmt$(c.raw):' '+c.dataset.label+': '+fmtN(c.raw)+' pedidos'};
+  charts['cYear']=new Chart(document.getElementById('cYear'),{data:{labels:RW.map(r=>mn(r.m)),datasets:[
+    {type:'line',label:'Pauta',data:RW.map(sp),yAxisID:'y1',borderColor:css('--fg'),backgroundColor:css('--fg'),pointRadius:3,tension:.25,order:0},
+    {type:'bar',label:'2025',data:RW.map(r=>r.ord25),backgroundColor:css('--fg2')+'22',borderColor:css('--fg2')+'88',borderWidth:1,borderRadius:3,maxBarThickness:26,order:2},
+    {type:'bar',label:'2026',data:RW.map(r=>r.ord),backgroundColor:RW.map(r=>col(r.who)),borderRadius:3,maxBarThickness:26,order:1}]},options:o});
+  const tag=w=>`<span class="tag" style="background:${col(w)};${w==='antes'?'color:var(--fg)':''}">${w==='antes'?'Agencia anterior':w==='cambio'?'Cambio':'Con nosotros'}</span>`;
+  const pl=r=>['META','TIKTOK','GOOGLE'].filter(k=>r.pl[k]&&r.pl[k][0]>0).map(k=>pname(k)[1]).join(' + ')||'—';
+  document.getElementById('yearT').innerHTML=`<thead><tr><th>Mes</th><th>Quién manejó la pauta</th><th>Pedidos</th><th>Venta tienda</th><th>Pedidos 2025</th><th>Inversión en pauta</th><th>Ventas que reportan las plataformas</th><th>Venta por cada $1 de pauta</th></tr></thead><tbody>${RW.map(r=>{const s=sp(r),p=rep(r);const part=r.m===H.shop_until.slice(0,7);
+    return `<tr><td><b>${mn(r.m)}</b>${part?'<small>hasta el '+fdate(H.shop_until)+'</small>':''}</td><td>${tag(r.who)}<small>${r.note||pl(r)}</small></td><td>${fmtN(r.ord)}</td><td>${short$(r.sale)}</td><td>${r.ord25!=null?fmtN(r.ord25):'—'}</td><td>${s?fmt$(s):'—'}<small>${pl(r)}</small></td><td>${fmtN(p)}</td><td>${s?'$'+(r.sale/s).toLocaleString('es-CO',{maximumFractionDigits:1}):'—'}</td></tr>`}).join('')}</tbody>`;
+  document.getElementById('yearN').innerHTML=`<span><b>Cómo leerlo:</b> "Pedidos" y "Venta tienda" son de Shopify (todos los canales). "Inversión en pauta" suma Meta, TikTok y Google de cada mes. Antes del 27 de agosto los datos salen de las campañas de la agencia anterior en Meta y en la cuenta de Google 831-731-3545.</span>
+   <span><b>Ojo con las "ventas que reportan las plataformas":</b> cada plataforma se atribuye la venta si la persona vio o tocó su anuncio, así que dos plataformas pueden contar el mismo pedido (en junio Meta y Google juntas reportaron más ventas que pedidos tuvo la tienda). Sirve para comparar meses, no como cifra exacta.</span>
+   <span><b>Meses especiales:</b> junio tuvo el Mundial y septiembre el lanzamiento de la camiseta de Nacional, que traen demanda propia. Por eso mostramos también el promedio de octubre y noviembre sin septiembre.</span>`;
+}

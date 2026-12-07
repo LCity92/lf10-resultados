@@ -159,6 +159,7 @@ table.pt td.big{font-family:var(--display);font-size:22px;font-weight:600}
     <button class="chip" data-preset="oct" id="poct">Octubre</button>
     <button class="chip" data-preset="nov" id="pnov">Noviembre</button>
     <button class="chip" data-preset="dic" id="pdic">Diciembre</button>
+    <button class="chip" data-preset="year" id="pyear">Todo el año</button>
     <button class="chip" data-preset="all" id="pall">Todo</button>
     <input type="date" id="dFrom" aria-label="Desde"> <input type="date" id="dTo" aria-label="Hasta">
   </div>
@@ -171,10 +172,32 @@ table.pt td.big{font-family:var(--display);font-size:22px;font-weight:600}
 <section class="panel shop" aria-label="Ventas pauta vs orgánico">
   <h2>Ventas en la tienda: por pauta vs orgánicas</h2>
   <div class="sub">"Por pauta" = ventas que reportan Meta, TikTok y Google. "Orgánicas" = pedidos de la tienda en Shopify menos las ventas por pauta.</div>
+  <div id="dayView">
   <div class="shopk" id="shopk"></div>
   <div class="legend"><span><i class="dot" style="background:var(--paid)"></i>Por pauta</span><span><i class="dot" style="background:var(--organic)"></i>Orgánicas</span></div>
   <div class="chartbox"><canvas id="cShop" aria-label="Pedidos diarios por pauta y orgánicos"></canvas></div>
   <div class="ptable" id="periods"></div>
+  </div>
+  <div id="yearView" hidden>
+  <style>
+  #yearView .yk{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:12px 0}
+  #yearView .yk>div{background:var(--surface);padding:12px 14px;display:grid;gap:3px;border-top:4px solid var(--c)}
+  #yearView .yk span{font-size:12px;color:var(--fg2)}#yearView .yk b{font-family:var(--display);font-size:26px;font-weight:600;line-height:1.1}
+  #yearView .yk em{font-style:normal;font-size:12px;color:var(--fg2)}
+  #yearView .yt{width:100%;border-collapse:collapse;font-size:13px;min-width:820px}
+  #yearView .yt th{text-align:right;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--fg2);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--line)}
+  #yearView .yt td{text-align:right;padding:7px 8px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+  #yearView .yt td:first-child,#yearView .yt th:first-child,#yearView .yt td:nth-child(2),#yearView .yt th:nth-child(2){text-align:left}
+  #yearView .yt small{display:block;color:var(--muted);font-size:11px}
+  #yearView .tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;color:#fff}
+  #yearView .note{font-size:12.5px;color:var(--fg2);margin-top:10px;display:grid;gap:4px}
+  </style>
+  <div class="yk" id="yearK"></div>
+  <div class="legend" id="yearLg"></div>
+  <div class="chartbox" style="height:340px"><canvas id="cYear" aria-label="Pedidos por mes en 2026 y 2025 con inversión en pauta"></canvas></div>
+  <div style="overflow-x:auto;margin-top:10px"><table class="yt" id="yearT"></table></div>
+  <div class="note" id="yearN"></div>
+  </div>
   <h2 style="margin-top:10px" id="histT" hidden>Historia semanal desde que abrió la tienda</h2>
   <div class="sub" id="histS" hidden>Pedidos de la tienda por semana desde diciembre 2024. En rojo, las ventas reportadas por las plataformas desde que empezó la pauta LF10.</div>
   <div class="bands" id="bands" hidden></div>
@@ -414,7 +437,7 @@ table.pt td.big{font-family:var(--display);font-size:22px;font-weight:600}
 </div>
 </div>
 <script>
-(function(){const q='?v='+Date.now();Promise.all([fetch('data.json'+q).then(r=>r.json()),fetch('shop.json'+q).then(r=>r.json()).catch(()=>null),fetch('extra.json'+q).then(r=>r.json()).catch(()=>null),fetch('crx.json'+q).then(r=>r.json()).catch(()=>null),fetch('piezas.json'+q).then(r=>r.json()).catch(()=>({}))]).then(([d,s,x,c,t])=>{window.THUMBS=t||{};window.CRX=c;window.DATA=d;window.SHOP=s;window.EXTRA=x;const e=document.createElement('script');e.src='app.js'+q;document.body.appendChild(e)}).catch(e=>{document.getElementById('kpis').innerHTML='<div class="kpi">No se pudieron cargar los datos. Recarga la página.</div>'})})();
+(function(){const q='?v='+Date.now();Promise.all([fetch('data.json'+q).then(r=>r.json()),fetch('shop.json'+q).then(r=>r.json()).catch(()=>null),fetch('extra.json'+q).then(r=>r.json()).catch(()=>null),fetch('crx.json'+q).then(r=>r.json()).catch(()=>null),fetch('piezas.json'+q).then(r=>r.json()).catch(()=>({})),fetch('hist.json'+q).then(r=>r.json()).catch(()=>null)]).then(([d,s,x,c,t,h])=>{window.THUMBS=t||{};window.HIST=h;window.CRX=c;window.DATA=d;window.SHOP=s;window.EXTRA=x;const e=document.createElement('script');e.src='app.js'+q;document.body.appendChild(e)}).catch(e=>{document.getElementById('kpis').innerHTML='<div class="kpi">No se pudieron cargar los datos. Recarga la página.</div>'})})();
 </script>
 
 
