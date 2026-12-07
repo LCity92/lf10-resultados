@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Ventas e inventario LF10</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#141312">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f5f4f2; --surface:#fcfcfb; --line:#e3e1dd; --fg:#141312; --fg2:#57534e; --muted:#8a857f;
+  --accent:#9b2c1f; --chip:#efedea; --ok:#1f8a5b; --okbg:#e5f4e4; --warn:#a06a00; --warnbg:#f9eeda; --bad:#c0392b; --badbg:#fbebeb; --info:#2f5d8a; --infobg:#e7f1fb;
+  --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#121211; --surface:#1a1a19; --line:#2e2d2b; --fg:#f6f5f2; --fg2:#c3c2b7; --muted:#8f8c85; --accent:#e0765f; --chip:#262523;
+  --ok:#2fae76; --okbg:#173023; --warn:#e0a83a; --warnbg:#33281a; --bad:#e0624f; --badbg:#3a1e1b; --info:#7fb0e0; --infobg:#1b2735; color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:14px;line-height:1.45}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 20px 48px;display:grid;gap:18px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;border-bottom:2px solid var(--fg);padding-bottom:12px}
+h1{font-family:var(--display);font-weight:600;font-size:26px;margin:0;text-transform:uppercase;letter-spacing:.06em}
+h2{font-family:var(--display);font-weight:600;font-size:19px;margin:0 0 8px;text-transform:uppercase;letter-spacing:.05em;color:var(--fg2)}
+.back{font-size:13px;color:var(--fg2);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;white-space:nowrap}
+.sub{font-size:13px;color:var(--fg2)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.k{border-radius:12px;padding:12px 14px;border:1px solid var(--line);cursor:pointer;background:var(--surface)}
+.k.on{outline:2px solid var(--fg)}
+.k .v{font-family:var(--display);font-size:30px;font-weight:700;line-height:1}
+.k .t{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.k .m{font-size:12px;color:var(--fg2);margin-top:4px}
+.k.pautar .t{color:var(--ok)} .k.poco .t{color:var(--warn)} .k.agotado .t{color:var(--bad)} .k.normal .t{color:var(--info)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools input,.tools select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)}
+.tools input{flex:1;min-width:200px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--fg2);font-weight:600;padding:8px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+td a{color:var(--fg);text-decoration:none} td a:hover{text-decoration:underline}
+.tag{display:inline-block;font-size:11px;font-weight:600;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.tag.pautar{background:var(--okbg);color:var(--ok)} .tag.poco{background:var(--warnbg);color:var(--warn)} .tag.agotado{background:var(--badbg);color:var(--bad)} .tag.normal{background:var(--infobg);color:var(--info)}
+.tag.bf{background:var(--chip);color:var(--fg2);margin-left:4px}
+.scroll{overflow-x:auto}
+.note{font-size:12px;color:var(--muted)}
+ul.rules{margin:6px 0 0;padding-left:18px;font-size:13px;color:var(--fg2)} ul.rules li{margin:3px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Ventas e inventario</h1>
+    <div class="sub" id="periodo"></div>
+  </div>
+  <a class="back" href="index.html">← Volver al tablero</a>
+</header>
+
+<div class="card">
+  <h2>Para qué sirve</h2>
+  <div class="sub">Cruza lo que más se vende en lf10.com con el inventario disponible, para que lo que va en banners, pauta y correos sea lo que se vende <b>y</b> lo que tenemos. Toca una tarjeta para filtrar.</div>
+  <ul class="rules">
+    <li><b style="color:var(--ok)">Pautar ya:</b> vendió 3 o más en 30 días y tiene inventario para al menos 2 meses al ritmo actual (y mínimo 20 unidades).</li>
+    <li><b style="color:var(--info)">Vende, con inventario justo:</b> se vende y hay inventario, pero no tanto. Sirve para correos y redes, sin meterle mucha pauta.</li>
+    <li><b style="color:var(--warn)">Queda poco:</b> se vende, pero quedan menos unidades de las que se vendieron en el mes (o menos de 10). No pautar; reponer.</li>
+    <li><b style="color:var(--bad)">Agotado:</b> se vendió pero hoy no hay inventario. Sacarlo de banners y pauta.</li>
+    <li><span class="tag bf">Black Friday</span> 60% o más de lo vendido fue en la semana de Black Friday: se vendió por el descuento.</li>
+  </ul>
+</div>
+
+<div class="kpis" id="kpis"></div>
+
+<div class="card">
+  <div class="tools">
+    <input id="q" type="search" placeholder="Buscar producto, marca o equipo…">
+    <select id="tipo"><option value="">Todos los tipos</option></select>
+    <select id="marca"><option value="">Todas las marcas</option></select>
+  </div>
+  <div class="scroll" style="margin-top:10px">
+    <table>
+      <thead><tr>
+        <th data-k="0">Producto</th><th data-k="1">Marca</th>
+        <th class="n" data-k="2">Vendidas 30 días</th><th class="n" data-k="3">Ventas (COP)</th>
+        <th class="n" data-k="5">Inventario</th><th class="n" data-k="7">Días de inventario</th><th data-k="6">Qué hacer</th>
+      </tr></thead>
+      <tbody id="tb"></tbody>
+    </table>
+  </div>
+  <div class="note" id="cuenta"></div>
+</div>
+
+<div class="card">
+  <h2>Mucho inventario y ninguna venta en 30 días</h2>
+  <div class="sub">Productos con 60 o más unidades que no vendieron nada en el período. Candidatos para contenido, combos o descuento, no para pauta de venta directa.</div>
+  <div class="scroll" style="margin-top:10px"><table><thead><tr><th>Producto</th><th class="n">Inventario</th></tr></thead><tbody id="tz"></tbody></table></div>
+</div>
+
+<div class="note">Fuente: reportes de Shopify (ventas netas por producto e inventario disponible en todas las ubicaciones, tienda y bodega). Incluye productos con 2 o más unidades vendidas. Las tallas de un mismo producto se suman.</div>
+</div>
+
+<script>
+const fmt=n=>n==null?'—':n.toLocaleString('es-CO');
+const tipoDe=t=>{const w=t.split(' ')[0];return w.replace('Torretin','Torretín');};
+const link=t=>'https://www.lf10.com/search?q='+encodeURIComponent(t.split(' | ')[0]);
+let D,rows,filtro='',sortK=2,sortDir=-1;
+function estado(r){const v=r[2],inv=r[5];
+  if(inv==null||inv<=0) return 'agotado';
+  if(inv<Math.max(10,v)) return 'poco';
+  if(v>=3&&inv>=Math.max(20,2*v)) return 'pautar';
+  return 'normal';}
+const nombre={pautar:'Pautar ya',normal:'Vende, inventario justo',poco:'Queda poco: reponer',agotado:'Agotado: no pautar'};
+fetch('cruce.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d;
+  document.getElementById('periodo').textContent='Ventas del '+d.desde.split('-').reverse().join('/')+' al '+d.hasta.split('-').reverse().join('/')+' · inventario al '+d.actualizado.split('-').reverse().join('/')+' · Black Friday: '+d.bf_desde.slice(8)+' nov – '+d.bf_hasta.slice(8)+' dic';
+  rows=d.s.map(r=>{const x=[r[0],r[1],r[2],r[3]*1000,r[4],r[5]];x[6]=estado(x);x[7]=(x[5]>0&&x[2]>0)?Math.round(x[5]/(x[2]/30)):null;x[8]=x[2]>=3&&x[4]/x[2]>=0.6;x[9]=tipoDe(r[0]);return x;});
+  const tipos=[...new Set(rows.map(r=>r[9]))].sort(),marcas=[...new Set(rows.map(r=>r[1]))].sort();
+  tipos.forEach(t=>tipo.insertAdjacentHTML('beforeend',`<option>${t}</option>`));
+  marcas.forEach(t=>marca.insertAdjacentHTML('beforeend',`<option>${t}</option>`));
+  const c={};rows.forEach(r=>{c[r[6]]=(c[r[6]]||0)+1});
+  const ex={pautar:'Lo que va en banners y pauta',normal:'Correos y redes',poco:'Pedir reposición',agotado:'Sacar de banners'};
+  kpis.innerHTML=['pautar','normal','poco','agotado'].map(k=>`<div class="k ${k}" data-f="${k}"><div class="t">${nombre[k]}</div><div class="v">${c[k]||0}</div><div class="m">${ex[k]}</div></div>`).join('');
+  kpis.querySelectorAll('.k').forEach(el=>el.onclick=()=>{filtro=filtro===el.dataset.f?'':el.dataset.f;kpis.querySelectorAll('.k').forEach(e=>e.classList.toggle('on',e.dataset.f===filtro));pinta();});
+  tz.innerHTML=d.z.map(z=>`<tr><td><a href="${link(z[0])}" target="_blank" rel="noopener">${z[0]}</a></td><td class="n">${fmt(z[1])}</td></tr>`).join('');
+  pinta();});
+function pinta(){const qv=q.value.toLowerCase().trim(),tv=tipo.value,mv=marca.value;
+  let r=rows.filter(x=>(!filtro||x[6]===filtro)&&(!tv||x[9]===tv)&&(!mv||x[1]===mv)&&(!qv||(x[0]+' '+x[1]).toLowerCase().includes(qv)));
+  r.sort((a,b)=>{let A=a[sortK],B=b[sortK];if(A==null)A=-1;if(B==null)B=-1;return (A>B?1:A<B?-1:0)*sortDir;});
+  tb.innerHTML=r.map(x=>`<tr><td><a href="${link(x[0])}" target="_blank" rel="noopener">${x[0]}</a></td><td>${x[1]}</td><td class="n">${fmt(x[2])}</td><td class="n">$${fmt(x[3])}</td><td class="n">${fmt(x[5])}</td><td class="n">${x[7]==null?'—':fmt(x[7])}</td><td><span class="tag ${x[6]}">${nombre[x[6]]}</span>${x[8]?'<span class="tag bf">Black Friday</span>':''}</td></tr>`).join('');
+  cuenta.textContent=r.length+' productos';}
+['input','change'].forEach(e=>{q.addEventListener(e,pinta);tipo.addEventListener(e,pinta);marca.addEventListener(e,pinta);});
+document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=+th.dataset.k;sortDir=sortK===k?-sortDir:-1;sortK=k;pinta();});
+</script>
+</body>
+</html>
