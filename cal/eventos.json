@@ -1,82 +1,8 @@
 {
- "actualizado": "2026-12-08T04:24:14.562Z",
+ "actualizado": "2026-12-08T18:26:41.905Z",
  "errores": [],
- "total": 474,
+ "total": 469,
  "eventos": [
-  {
-   "id": "espn-ger.1-401884745",
-   "fecha": "2026-11-07",
-   "hora": "09:30",
-   "tipo": "partido",
-   "competencia": "Bundesliga",
-   "titulo": "Borussia Dortmund vs SV Elversberg",
-   "detalle": "Signal Iduna Park",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ger.1-401884740",
-   "fecha": "2026-11-07",
-   "hora": "09:30",
-   "tipo": "partido",
-   "competencia": "Bundesliga",
-   "titulo": "Mainz vs Bayern Munich",
-   "detalle": "MEWA ARENA",
-   "prioridad": 3,
-   "motivos": [
-    "Luis Díaz (Lucho) / camisetas Adidas"
-   ],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-fifa.wworld.u17-401916257",
-   "fecha": "2026-11-07",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "Mundial Femenino Sub-17",
-   "titulo": "North Korea U17 vs Brazil U17",
-   "detalle": "Mohammed VI Football Academy",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 6-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-tur.1-401888371",
-   "fecha": "2026-11-07",
-   "hora": "11:00",
-   "tipo": "partido",
-   "competencia": "Superliga de Turquía",
-   "titulo": "Galatasaray vs Amed SFK",
-   "detalle": "RAMS Park",
-   "prioridad": 2,
-   "motivos": [
-    "Davinson Sánchez"
-   ],
-   "estado": "Final: 4-3",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-eng.1-401878757",
-   "fecha": "2026-11-07",
-   "hora": "12:30",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Nottingham Forest vs Manchester City",
-   "detalle": "The City Ground",
-   "prioridad": 3,
-   "motivos": [
-    "Daniel Muñoz (muy cercano a la casa)",
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 3-1",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-fifa.wworld.u17-401916269",
    "fecha": "2026-11-07",
@@ -2569,7 +2495,7 @@
    "detalle": "Viking Stadion",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2582,7 +2508,7 @@
    "detalle": "Estadio de la Cerámica",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2868,6 +2794,32 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-fifa.world.u17-401937009",
+   "fecha": "2026-12-10",
+   "hora": "08:00",
+   "tipo": "partido",
+   "competencia": "Mundial Sub-17",
+   "titulo": "Spain U17 vs Senegal U17",
+   "detalle": "Aspire Zone Pitch 7",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-fifa.world.u17-401937034",
+   "fecha": "2026-12-10",
+   "hora": "10:00",
+   "tipo": "partido",
+   "competencia": "Mundial Sub-17",
+   "titulo": "France U17 vs Italy U17",
+   "detalle": "Aspire Zone Pitch 2",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-uefa.europa-401915499",
    "fecha": "2026-12-10",
    "hora": "12:45",
@@ -2894,32 +2846,6 @@
    "motivos": [
     "Jefferson Lerma"
    ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-fifa.world.u17-401937034",
-   "fecha": "2026-12-10",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Mundial Sub-17",
-   "titulo": "France U17 vs Italy U17",
-   "detalle": "",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-fifa.world.u17-401937009",
-   "fecha": "2026-12-10",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Mundial Sub-17",
-   "titulo": "Spain U17 vs Senegal U17",
-   "detalle": "",
-   "prioridad": 3,
-   "motivos": [],
    "estado": "",
    "fuente": "ESPN"
   },
