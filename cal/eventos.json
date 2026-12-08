@@ -1,53 +1,8 @@
 {
- "actualizado": "2026-12-07T13:26:05.445Z",
+ "actualizado": "2026-12-08T04:24:14.562Z",
  "errores": [],
- "total": 468,
+ "total": 474,
  "eventos": [
-  {
-   "id": "espn-arg.1-401841660",
-   "fecha": "2026-11-06",
-   "hora": "17:15",
-   "tipo": "partido",
-   "competencia": "Liga de Argentina",
-   "titulo": "Unión (Santa Fe) vs Vélez Sarsfield",
-   "detalle": "15 de Abril",
-   "prioridad": 2,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401878064",
-   "fecha": "2026-11-06",
-   "hora": "18:00",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Boyacá Chicó FC vs Internacional de Bogotá",
-   "detalle": "La Independencia",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay (colaboración Umbro)"
-   ],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877916",
-   "fecha": "2026-11-06",
-   "hora": "20:00",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Fortaleza CEIF vs Independiente Medellín",
-   "detalle": "Metropolitano de Techo",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 0-3",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-ger.1-401884745",
    "fecha": "2026-11-07",
@@ -2551,7 +2506,7 @@
    "detalle": "Aspire Zone Pitch 5",
    "prioridad": 3,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-1",
    "fuente": "ESPN"
   },
   {
@@ -2561,10 +2516,10 @@
    "tipo": "partido",
    "competencia": "Mundial Sub-17",
    "titulo": "Italy U17 vs Brazil U17",
-   "detalle": "Aspire Zone Pitch 7",
+   "detalle": "Italy U17 advance 3-2 on penalties · Aspire Zone Pitch 7",
    "prioridad": 3,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-0",
    "fuente": "ESPN"
   },
   {
@@ -2574,10 +2529,10 @@
    "tipo": "partido",
    "competencia": "Mundial Sub-17",
    "titulo": "Mali U17 vs Senegal U17",
-   "detalle": "Aspire Zone Pitch 3",
+   "detalle": "Senegal U17 advance 6-5 on penalties · Aspire Zone Pitch 3",
    "prioridad": 3,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -2587,10 +2542,10 @@
    "tipo": "partido",
    "competencia": "Mundial Sub-17",
    "titulo": "Spain U17 vs Argentina U17",
-   "detalle": "Aspire Zone Pitch 2",
+   "detalle": "Spain U17 advance 4-3 on penalties · Aspire Zone Pitch 2",
    "prioridad": 3,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -2943,6 +2898,32 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-fifa.world.u17-401937034",
+   "fecha": "2026-12-10",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Mundial Sub-17",
+   "titulo": "France U17 vs Italy U17",
+   "detalle": "",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-fifa.world.u17-401937009",
+   "fecha": "2026-12-10",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Mundial Sub-17",
+   "titulo": "Spain U17 vs Senegal U17",
+   "detalle": "",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-uefa.europa-401915493",
    "fecha": "2026-12-10",
    "hora": "15:00",
@@ -2969,6 +2950,19 @@
    "motivos": [
     "Richard Ríos"
    ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-mex.1-401938871",
+   "fecha": "2026-12-10",
+   "hora": "21:00",
+   "tipo": "partido",
+   "competencia": "Liga MX",
+   "titulo": "Cruz Azul vs Guadalajara",
+   "detalle": "1st Leg · Estadio Banorte",
+   "prioridad": 1,
+   "motivos": [],
    "estado": "",
    "fuente": "ESPN"
   },
@@ -3039,6 +3033,19 @@
    "motivos": [
     "Luis Javier Suárez"
    ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401938808",
+   "fecha": "2026-12-12",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Rosario Central vs River Plate",
+   "detalle": "Estadio Único Diego Armando Maradona",
+   "prioridad": 1,
+   "motivos": [],
    "estado": "",
    "fuente": "ESPN"
   },
@@ -3167,6 +3174,19 @@
    "motivos": [
     "Camisetas New Balance en inventario"
    ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-mex.1-401938872",
+   "fecha": "2026-12-13",
+   "hora": "21:07",
+   "tipo": "partido",
+   "competencia": "Liga MX",
+   "titulo": "Guadalajara vs Cruz Azul",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Akron",
+   "prioridad": 1,
+   "motivos": [],
    "estado": "",
    "fuente": "ESPN"
   },
@@ -3807,6 +3827,66 @@
    "prioridad": 1,
    "motivos": [
     "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.fa-401938981",
+   "fecha": "2027-01-09",
+   "hora": "10:00",
+   "tipo": "partido",
+   "competencia": "FA Cup",
+   "titulo": "Exeter City vs Manchester City",
+   "detalle": "St James Park",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.fa-401939111",
+   "fecha": "2027-01-09",
+   "hora": "10:00",
+   "tipo": "partido",
+   "competencia": "FA Cup",
+   "titulo": "Leeds United vs Crystal Palace",
+   "detalle": "Elland Road",
+   "prioridad": 2,
+   "motivos": [
+    "Jefferson Lerma"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.fa-401939112",
+   "fecha": "2027-01-09",
+   "hora": "10:00",
+   "tipo": "partido",
+   "competencia": "FA Cup",
+   "titulo": "Nottingham Forest vs Liverpool",
+   "detalle": "The City Ground",
+   "prioridad": 3,
+   "motivos": [
+    "Daniel Muñoz (muy cercano a la casa)"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.fa-401939110",
+   "fecha": "2027-01-09",
+   "hora": "10:00",
+   "tipo": "partido",
+   "competencia": "FA Cup",
+   "titulo": "Wolverhampton Wanderers vs Everton",
+   "detalle": "Molineux Stadium",
+   "prioridad": 2,
+   "motivos": [
+    "Jhon Arias"
    ],
    "estado": "",
    "fuente": "ESPN"
