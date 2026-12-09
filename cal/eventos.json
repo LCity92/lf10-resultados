@@ -1,98 +1,8 @@
 {
- "actualizado": "2026-12-09T05:46:31.573Z",
+ "actualizado": "2026-12-09T20:58:44.226Z",
  "errores": [],
- "total": 463,
+ "total": 457,
  "eventos": [
-  {
-   "id": "espn-eng.1-401879243",
-   "fecha": "2026-11-08",
-   "hora": "09:00",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Crystal Palace vs Liverpool",
-   "detalle": "Selhurst Park",
-   "prioridad": 2,
-   "motivos": [
-    "Jefferson Lerma"
-   ],
-   "estado": "Final: 1-3",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ita.1-401875018",
-   "fecha": "2026-11-08",
-   "hora": "09:00",
-   "tipo": "partido",
-   "competencia": "Serie A",
-   "titulo": "Genoa vs AC Milan",
-   "detalle": "Stadio Luigi Ferraris",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-por.1-401885394",
-   "fecha": "2026-11-08",
-   "hora": "13:00",
-   "tipo": "partido",
-   "competencia": "Liga de Portugal",
-   "titulo": "Vitória de Guimaraes vs FC Porto",
-   "detalle": "Estádio D. Afonso Henriques",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas New Balance en inventario"
-   ],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877958",
-   "fecha": "2026-11-08",
-   "hora": "14:00",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Independiente Santa Fe vs Deportivo Pasto",
-   "detalle": "Estadio Nemesio Camacho El Campín",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 5-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ita.1-401875003",
-   "fecha": "2026-11-08",
-   "hora": "14:45",
-   "tipo": "partido",
-   "competencia": "Serie A",
-   "titulo": "Fiorentina vs Juventus",
-   "detalle": "Stadio Artemio Franchi",
-   "prioridad": 2,
-   "motivos": [
-    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
-   ],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-por.1-401885401",
-   "fecha": "2026-11-08",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga de Portugal",
-   "titulo": "Estrela vs Benfica",
-   "detalle": "Estádio José Gomes",
-   "prioridad": 2,
-   "motivos": [
-    "Richard Ríos"
-   ],
-   "estado": "Final: 2-3",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-col.1-401878067",
    "fecha": "2026-11-08",
@@ -2549,7 +2459,7 @@
    "detalle": "Estadio La Cartuja",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-0",
    "fuente": "ESPN"
   },
   {
@@ -2562,7 +2472,7 @@
    "detalle": "Národny Futbalovy Stadión",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-3",
    "fuente": "ESPN"
   },
   {
@@ -2577,7 +2487,7 @@
    "motivos": [
     "Camiseta James 14/15"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2592,7 +2502,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2605,7 +2515,7 @@
    "detalle": "Raiffeisen Arena (Linz)",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2618,7 +2528,7 @@
    "detalle": "Stade Bollaert-Delelis",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2633,7 +2543,7 @@
    "motivos": [
     "Camisetas New Balance en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2646,7 +2556,7 @@
    "detalle": "Philips Stadion",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2659,7 +2569,7 @@
    "detalle": "MHPArena",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
