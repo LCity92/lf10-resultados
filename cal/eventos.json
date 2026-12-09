@@ -1,109 +1,8 @@
 {
- "actualizado": "2026-12-08T18:26:41.905Z",
+ "actualizado": "2026-12-09T05:46:31.573Z",
  "errores": [],
- "total": 469,
+ "total": 463,
  "eventos": [
-  {
-   "id": "espn-fifa.wworld.u17-401916269",
-   "fecha": "2026-11-07",
-   "hora": "13:30",
-   "tipo": "partido",
-   "competencia": "Mundial Femenino Sub-17",
-   "titulo": "Japan U17 vs Nigeria U17",
-   "detalle": "Mohammed VI Football Academy",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-esp.1-401882808",
-   "fecha": "2026-11-07",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "LaLiga",
-   "titulo": "Valencia vs Real Madrid",
-   "detalle": "Mestalla Stadium",
-   "prioridad": 2,
-   "motivos": [
-    "Camiseta James 14/15"
-   ],
-   "estado": "Final: 0-3",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-por.1-401885395",
-   "fecha": "2026-11-07",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga de Portugal",
-   "titulo": "Sporting CP vs Moreirense",
-   "detalle": "Estádio José Alvalade",
-   "prioridad": 2,
-   "motivos": [
-    "Luis Javier Suárez"
-   ],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-arg.1-401841669",
-   "fecha": "2026-11-07",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga de Argentina",
-   "titulo": "Boca Juniors vs Defensa y Justicia",
-   "detalle": "Alberto José Armando (La Bombonera)",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Adidas en inventario"
-   ],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877771",
-   "fecha": "2026-11-07",
-   "hora": "16:05",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Once Caldas vs Águilas Doradas",
-   "detalle": "Palogrande",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401878041",
-   "fecha": "2026-11-07",
-   "hora": "18:10",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Atlético Nacional vs Deportivo Pereira",
-   "detalle": "Atanasio Girardot",
-   "prioridad": 3,
-   "motivos": [
-    "James Rodríguez · Liga BetPlay"
-   ],
-   "estado": "Final: 4-3",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-761947",
-   "fecha": "2026-11-07",
-   "hora": "19:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "San Diego FC vs Sporting Kansas City",
-   "detalle": "Snapdragon Stadium",
-   "prioridad": 2,
-   "motivos": [
-    "Luis Javier Suárez"
-   ],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-eng.1-401879243",
    "fecha": "2026-11-08",
@@ -2495,7 +2394,7 @@
    "detalle": "Viking Stadion",
    "prioridad": 1,
    "motivos": [],
-   "estado": "En juego",
+   "estado": "Final: 3-2",
    "fuente": "ESPN"
   },
   {
@@ -2508,7 +2407,7 @@
    "detalle": "Estadio de la Cerámica",
    "prioridad": 1,
    "motivos": [],
-   "estado": "En juego",
+   "estado": "Final: 4-2",
    "fuente": "ESPN"
   },
   {
@@ -2523,7 +2422,7 @@
    "motivos": [
     "Davinson Sánchez"
    ],
-   "estado": "",
+   "estado": "Final: 3-3",
    "fuente": "ESPN"
   },
   {
@@ -2538,7 +2437,7 @@
    "motivos": [
     "Luis Javier Suárez"
    ],
-   "estado": "",
+   "estado": "Final: 0-0",
    "fuente": "ESPN"
   },
   {
@@ -2551,7 +2450,7 @@
    "detalle": "Villa Park",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2566,7 +2465,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2581,7 +2480,7 @@
    "motivos": [
     "Luis Díaz (Lucho) / camisetas Adidas"
    ],
-   "estado": "",
+   "estado": "Final: 3-5",
    "fuente": "ESPN"
   },
   {
@@ -2594,7 +2493,7 @@
    "detalle": "Old Trafford",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2607,7 +2506,7 @@
    "detalle": "Stadio Diego Armando Maradona",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2622,7 +2521,7 @@
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 1-2",
    "fuente": "ESPN"
   },
   {
@@ -2637,7 +2536,7 @@
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -6602,6 +6501,21 @@
    "prioridad": 2,
    "motivos": [
     "Davinson Sánchez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-usa.1-401932433",
+   "fecha": "2027-04-07",
+   "hora": "20:00",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "San Diego FC vs Sporting Kansas City",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
    ],
    "estado": "",
    "fuente": "ESPN"
