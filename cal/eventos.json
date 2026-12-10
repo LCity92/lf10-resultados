@@ -1,64 +1,8 @@
 {
- "actualizado": "2026-12-09T20:58:44.226Z",
+ "actualizado": "2026-12-10T09:38:22.605Z",
  "errores": [],
- "total": 457,
+ "total": 453,
  "eventos": [
-  {
-   "id": "espn-col.1-401878067",
-   "fecha": "2026-11-08",
-   "hora": "16:05",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Jaguares de Córdoba vs Atlético Bucaramanga",
-   "detalle": "Estadio Jaraguay (Municipal de Montería)",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 0-4",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401878070",
-   "fecha": "2026-11-08",
-   "hora": "18:10",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Deportes Tolima vs Millonarios",
-   "detalle": "Estadio Manuel Murillo Toro",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401878031",
-   "fecha": "2026-11-08",
-   "hora": "20:15",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Alianza FC vs Llaneros FC",
-   "detalle": "Armando Maestre Pavajeau",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877908",
-   "fecha": "2026-11-08",
-   "hora": "20:45",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "América de Cali vs Deportivo Cali",
-   "detalle": "Pascual Guerrero",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 0-0",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-col.1-401877901",
    "fecha": "2026-11-09",
@@ -2487,7 +2431,7 @@
    "motivos": [
     "Camiseta James 14/15"
    ],
-   "estado": "En juego",
+   "estado": "Final: 2-4",
    "fuente": "ESPN"
   },
   {
@@ -2502,7 +2446,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "En juego",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2515,7 +2459,7 @@
    "detalle": "Raiffeisen Arena (Linz)",
    "prioridad": 1,
    "motivos": [],
-   "estado": "En juego",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -2528,7 +2472,7 @@
    "detalle": "Stade Bollaert-Delelis",
    "prioridad": 1,
    "motivos": [],
-   "estado": "En juego",
+   "estado": "Final: 4-0",
    "fuente": "ESPN"
   },
   {
@@ -2543,7 +2487,7 @@
    "motivos": [
     "Camisetas New Balance en inventario"
    ],
-   "estado": "En juego",
+   "estado": "Final: 1-2",
    "fuente": "ESPN"
   },
   {
@@ -2556,7 +2500,7 @@
    "detalle": "Philips Stadion",
    "prioridad": 1,
    "motivos": [],
-   "estado": "En juego",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2569,7 +2513,7 @@
    "detalle": "MHPArena",
    "prioridad": 1,
    "motivos": [],
-   "estado": "En juego",
+   "estado": "Final: 0-1",
    "fuente": "ESPN"
   },
   {
@@ -2584,7 +2528,7 @@
    "motivos": [
     "James Rodríguez · Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -2599,7 +2543,7 @@
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 2-0",
    "fuente": "ESPN"
   },
   {
