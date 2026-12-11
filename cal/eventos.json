@@ -1,23 +1,8 @@
 {
- "actualizado": "2026-12-10T09:38:22.605Z",
+ "actualizado": "2026-12-11T05:53:27.928Z",
  "errores": [],
- "total": 453,
+ "total": 458,
  "eventos": [
-  {
-   "id": "espn-col.1-401877901",
-   "fecha": "2026-11-09",
-   "hora": "19:00",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Atlético Junior vs Cúcuta Deportivo",
-   "detalle": "Romelio Martínez",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-col.copa-401933182",
    "fecha": "2026-11-10",
@@ -2553,10 +2538,10 @@
    "tipo": "partido",
    "competencia": "Mundial Sub-17",
    "titulo": "Spain U17 vs Senegal U17",
-   "detalle": "Aspire Zone Pitch 7",
+   "detalle": "Spain U17 advance 4-2 on penalties · Aspire Zone Pitch 7",
    "prioridad": 3,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-0",
    "fuente": "ESPN"
   },
   {
@@ -2569,7 +2554,7 @@
    "detalle": "Aspire Zone Pitch 2",
    "prioridad": 3,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-3",
    "fuente": "ESPN"
   },
   {
@@ -2584,7 +2569,7 @@
    "motivos": [
     "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 1-5",
    "fuente": "ESPN"
   },
   {
@@ -2599,7 +2584,7 @@
    "motivos": [
     "Jefferson Lerma"
    ],
-   "estado": "",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -2614,7 +2599,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 3-0",
    "fuente": "ESPN"
   },
   {
@@ -2629,7 +2614,7 @@
    "motivos": [
     "Richard Ríos"
    ],
-   "estado": "",
+   "estado": "Final: 6-1",
    "fuente": "ESPN"
   },
   {
@@ -2642,7 +2627,7 @@
    "detalle": "1st Leg · Estadio Banorte",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2767,6 +2752,19 @@
    "fuente": "https://www.clarosports.com/colombia/liga-bet-play/estas-serian-las-fechas-de-las-finales-de-la-liga-betplay-2026-ii-y-la-copa-colombia-2026/"
   },
   {
+   "id": "espn-fifa.world.u17-401937008",
+   "fecha": "2026-12-13",
+   "hora": "07:30",
+   "tipo": "partido",
+   "competencia": "Mundial Sub-17",
+   "titulo": "Senegal U17 vs France U17",
+   "detalle": "Aspire Zone Pitch 2",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.1-401878741",
    "fecha": "2026-12-13",
    "hora": "09:00",
@@ -2778,6 +2776,19 @@
    "motivos": [
     "Daniel Muñoz (muy cercano a la casa)"
    ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-fifa.world.u17-401937033",
+   "fecha": "2026-12-13",
+   "hora": "11:00",
+   "tipo": "partido",
+   "competencia": "Mundial Sub-17",
+   "titulo": "Spain U17 vs Italy U17",
+   "detalle": "Ahmad bin Ali Stadium",
+   "prioridad": 3,
+   "motivos": [],
    "estado": "",
    "fuente": "ESPN"
   },
@@ -2857,13 +2868,28 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-col.1-401940753",
+   "fecha": "2026-12-13",
+   "hora": "18:30",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Independiente Santa Fe vs Atlético Bucaramanga",
+   "detalle": "1st Leg · Estadio Nemesio Camacho El Campín",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-mex.1-401938872",
    "fecha": "2026-12-13",
    "hora": "21:07",
    "tipo": "partido",
    "competencia": "Liga MX",
    "titulo": "Guadalajara vs Cruz Azul",
-   "detalle": "2nd Leg - Tied on aggregate · Estadio Akron",
+   "detalle": "2nd Leg - Cruz Azul lead 2-1 on aggregate · Estadio Akron",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -2936,6 +2962,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-col.copa-401940752",
+   "fecha": "2026-12-15",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Colombia",
+   "titulo": "América de Cali vs Once Caldas",
+   "detalle": "1st Leg · Pascual Guerrero",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.league_cup-401932163",
    "fecha": "2026-12-16",
    "hora": "14:30",
@@ -2960,6 +3001,21 @@
    "detalle": "Anfield",
    "prioridad": 1,
    "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401940757",
+   "fecha": "2026-12-16",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Atlético Bucaramanga vs Independiente Santa Fe",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Alfonso López",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
    "estado": "",
    "fuente": "ESPN"
   },
@@ -3062,6 +3118,21 @@
    "prioridad": 2,
    "motivos": [
     "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.copa-401940751",
+   "fecha": "2026-12-19",
+   "hora": "18:00",
+   "tipo": "partido",
+   "competencia": "Copa Colombia",
+   "titulo": "Once Caldas vs América de Cali",
+   "detalle": "2nd Leg - Tied on aggregate · Palogrande",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
    ],
    "estado": "",
    "fuente": "ESPN"
