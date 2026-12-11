@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-11T05:53:27.928Z",
+ "actualizado": "2026-12-11T23:30:29.010Z",
  "errores": [],
- "total": 458,
+ "total": 463,
  "eventos": [
   {
    "id": "espn-col.copa-401933182",
@@ -2662,7 +2662,7 @@
    "tipo": "partido",
    "competencia": "Superliga de Turquía",
    "titulo": "Eyupspor vs Galatasaray",
-   "detalle": "Esenyurt Necmi Kadioglu Stadi",
+   "detalle": "Recep Tayyip Erdogan Stadium",
    "prioridad": 2,
    "motivos": [
     "Davinson Sánchez"
@@ -3582,21 +3582,6 @@
    "fuente": "ESPN"
   },
   {
-   "id": "espn-eng.fa-401938981",
-   "fecha": "2027-01-09",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "FA Cup",
-   "titulo": "Exeter City vs Manchester City",
-   "detalle": "St James Park",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
    "id": "espn-eng.fa-401939111",
    "fecha": "2027-01-09",
    "hora": "10:00",
@@ -3607,21 +3592,6 @@
    "prioridad": 2,
    "motivos": [
     "Jefferson Lerma"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-eng.fa-401939112",
-   "fecha": "2027-01-09",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "FA Cup",
-   "titulo": "Nottingham Forest vs Liverpool",
-   "detalle": "The City Ground",
-   "prioridad": 3,
-   "motivos": [
-    "Daniel Muñoz (muy cercano a la casa)"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -3657,6 +3627,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-eng.fa-401939112",
+   "fecha": "2027-01-09",
+   "hora": "12:15",
+   "tipo": "partido",
+   "competencia": "FA Cup",
+   "titulo": "Nottingham Forest vs Liverpool",
+   "detalle": "The City Ground",
+   "prioridad": 3,
+   "motivos": [
+    "Daniel Muñoz (muy cercano a la casa)"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-ger.1-401884687",
    "fecha": "2027-01-09",
    "hora": "12:30",
@@ -3667,6 +3652,21 @@
    "prioridad": 3,
    "motivos": [
     "Luis Díaz (Lucho) / camisetas Adidas"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.fa-401938981",
+   "fecha": "2027-01-09",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "FA Cup",
+   "titulo": "Exeter City vs Manchester City",
+   "detalle": "St James Park",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -3771,6 +3771,21 @@
    "prioridad": 2,
    "tentativa": true,
    "fuente": "LF10"
+  },
+  {
+   "id": "espn-tur.1-401888213",
+   "fecha": "2027-01-15",
+   "hora": "12:00",
+   "tipo": "partido",
+   "competencia": "Superliga de Turquía",
+   "titulo": "Gaziantep FK vs Galatasaray",
+   "detalle": "Gaziantep Stadium",
+   "prioridad": 2,
+   "motivos": [
+    "Davinson Sánchez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
   },
   {
    "id": "espn-por.1-401885334",
@@ -3919,21 +3934,6 @@
    "prioridad": 2,
    "motivos": [
     "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-tur.1-401888213",
-   "fecha": "2027-01-17",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Superliga de Turquía",
-   "titulo": "Gaziantep FK vs Galatasaray",
-   "detalle": "Gaziantep Stadium",
-   "prioridad": 2,
-   "motivos": [
-    "Davinson Sánchez"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -4247,6 +4247,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-tur.1-401888358",
+   "fecha": "2027-01-23",
+   "hora": "08:00",
+   "tipo": "partido",
+   "competencia": "Superliga de Turquía",
+   "titulo": "Çorum FK vs Galatasaray",
+   "detalle": "Çorum Sehir Stadyumu",
+   "prioridad": 2,
+   "motivos": [
+    "Davinson Sánchez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-ger.1-401884664",
    "fecha": "2027-01-23",
    "hora": "09:30",
@@ -4407,21 +4422,6 @@
    "prioridad": 2,
    "motivos": [
     "Luis Javier Suárez"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-tur.1-401888358",
-   "fecha": "2027-01-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Superliga de Turquía",
-   "titulo": "Çorum FK vs Galatasaray",
-   "detalle": "Çorum Sehir Stadyumu",
-   "prioridad": 2,
-   "motivos": [
-    "Davinson Sánchez"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -4803,6 +4803,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-tur.1-401888194",
+   "fecha": "2027-01-31",
+   "hora": "11:00",
+   "tipo": "partido",
+   "competencia": "Superliga de Turquía",
+   "titulo": "Galatasaray vs Erzurum BB",
+   "detalle": "RAMS Park",
+   "prioridad": 2,
+   "motivos": [
+    "Davinson Sánchez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.1-401879154",
    "fecha": "2027-01-31",
    "hora": "11:30",
@@ -4889,21 +4904,6 @@
    "prioridad": 2,
    "motivos": [
     "Richard Ríos"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-tur.1-401888194",
-   "fecha": "2027-01-31",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Superliga de Turquía",
-   "titulo": "Galatasaray vs Erzurum BB",
-   "detalle": "RAMS Park",
-   "prioridad": 2,
-   "motivos": [
-    "Davinson Sánchez"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -6441,6 +6441,81 @@
    "prioridad": 2,
    "motivos": [
     "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.1-401879106",
+   "fecha": "2027-04-10",
+   "hora": "09:00",
+   "tipo": "partido",
+   "competencia": "Premier League",
+   "titulo": "AFC Bournemouth vs Manchester City",
+   "detalle": "Vitality Stadium",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.1-401879102",
+   "fecha": "2027-04-10",
+   "hora": "09:00",
+   "tipo": "partido",
+   "competencia": "Premier League",
+   "titulo": "Crystal Palace vs Everton",
+   "detalle": "Selhurst Park",
+   "prioridad": 2,
+   "motivos": [
+    "Jefferson Lerma"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.1-401878688",
+   "fecha": "2027-04-10",
+   "hora": "09:00",
+   "tipo": "partido",
+   "competencia": "Premier League",
+   "titulo": "Leeds United vs Nottingham Forest",
+   "detalle": "Elland Road",
+   "prioridad": 3,
+   "motivos": [
+    "Daniel Muñoz (muy cercano a la casa)"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ger.1-401884565",
+   "fecha": "2027-04-10",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Bundesliga",
+   "titulo": "Borussia Dortmund vs Schalke 04",
+   "detalle": "Signal Iduna Park",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ger.1-401884557",
+   "fecha": "2027-04-10",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Bundesliga",
+   "titulo": "SC Paderborn 07 vs Bayern Munich",
+   "detalle": "Home Deluxe Arena",
+   "prioridad": 3,
+   "motivos": [
+    "Luis Díaz (Lucho) / camisetas Adidas"
    ],
    "estado": "",
    "fuente": "ESPN"
