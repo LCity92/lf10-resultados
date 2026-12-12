@@ -1,39 +1,8 @@
 {
- "actualizado": "2026-12-11T23:30:29.010Z",
+ "actualizado": "2026-12-12T14:48:37.266Z",
  "errores": [],
- "total": 463,
+ "total": 462,
  "eventos": [
-  {
-   "id": "espn-col.copa-401933182",
-   "fecha": "2026-11-10",
-   "hora": "18:30",
-   "tipo": "partido",
-   "competencia": "Copa Colombia",
-   "titulo": "Internacional de Bogotá vs América de Cali",
-   "detalle": "1st Leg · Metropolitano de Techo",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay (colaboración Umbro)",
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.copa-401933181",
-   "fecha": "2026-11-10",
-   "hora": "20:30",
-   "tipo": "partido",
-   "competencia": "Copa Colombia",
-   "titulo": "Once Caldas vs Atlético Nacional",
-   "detalle": "1st Leg · Palogrande",
-   "prioridad": 3,
-   "motivos": [
-    "James Rodríguez · Liga BetPlay"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-col.1-401878034",
    "fecha": "2026-11-12",
@@ -2652,7 +2621,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -6516,6 +6485,21 @@
    "prioridad": 3,
    "motivos": [
     "Luis Díaz (Lucho) / camisetas Adidas"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-usa.1-401932419",
+   "fecha": "2027-04-10",
+   "hora": "20:00",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "Real Salt Lake vs Sporting Kansas City",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
    ],
    "estado": "",
    "fuente": "ESPN"
