@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T05:58:25.722Z",
+ "actualizado": "2026-12-13T21:36:27.453Z",
  "errores": [],
  "total": 468,
  "eventos": [
@@ -2730,7 +2730,7 @@
    "detalle": "Aspire Zone Pitch 2",
    "prioridad": 3,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 1-0",
    "fuente": "ESPN"
   },
   {
@@ -2745,7 +2745,7 @@
    "motivos": [
     "Daniel Muñoz (muy cercano a la casa)"
    ],
-   "estado": "",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
@@ -2758,7 +2758,7 @@
    "detalle": "Ahmad bin Ali Stadium",
    "prioridad": 3,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 1-3",
    "fuente": "ESPN"
   },
   {
@@ -2773,7 +2773,7 @@
    "motivos": [
     "Luis Díaz (Lucho) / camisetas Adidas"
    ],
-   "estado": "",
+   "estado": "Final: 3-1",
    "fuente": "ESPN"
   },
   {
@@ -2788,7 +2788,7 @@
    "motivos": [
     "Jefferson Lerma"
    ],
-   "estado": "",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2803,7 +2803,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2818,7 +2818,7 @@
    "motivos": [
     "Camiseta James 14/15"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2833,7 +2833,7 @@
    "motivos": [
     "Camisetas New Balance en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
