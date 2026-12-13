@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-12T14:48:37.266Z",
+ "actualizado": "2026-12-13T05:58:25.722Z",
  "errores": [],
- "total": 462,
+ "total": 468,
  "eventos": [
   {
    "id": "espn-col.1-401878034",
@@ -2621,7 +2621,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "En juego",
+   "estado": "Final: 4-2",
    "fuente": "ESPN"
   },
   {
@@ -2636,7 +2636,7 @@
    "motivos": [
     "Davinson Sánchez"
    ],
-   "estado": "",
+   "estado": "Final: 0-4",
    "fuente": "ESPN"
   },
   {
@@ -2651,7 +2651,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 3-3",
    "fuente": "ESPN"
   },
   {
@@ -2666,7 +2666,7 @@
    "motivos": [
     "Luis Javier Suárez"
    ],
-   "estado": "",
+   "estado": "Final: 0-4",
    "fuente": "ESPN"
   },
   {
@@ -2676,10 +2676,10 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Rosario Central vs River Plate",
-   "detalle": "Estadio Único Diego Armando Maradona",
+   "detalle": "River Plate win 4-2 on penalties · Estadio Único Diego Armando Maradona",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-0",
    "fuente": "ESPN"
   },
   {
@@ -2692,7 +2692,7 @@
    "detalle": "Gillette Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 2-0",
    "fuente": "ESPN"
   },
   {
@@ -2705,7 +2705,7 @@
    "detalle": "BC Place",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 2-0",
    "fuente": "ESPN"
   },
   {
@@ -6500,6 +6500,97 @@
    "prioridad": 2,
    "motivos": [
     "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-esp.1-401882622",
+   "fecha": "2027-04-11",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "LaLiga",
+   "titulo": "Osasuna vs Real Madrid",
+   "detalle": "El Sadar",
+   "prioridad": 2,
+   "motivos": [
+    "Camiseta James 14/15"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ita.1-401875093",
+   "fecha": "2027-04-11",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Serie A",
+   "titulo": "Fiorentina vs AC Milan",
+   "detalle": "Stadio Artemio Franchi",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ita.1-401874832",
+   "fecha": "2027-04-11",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Serie A",
+   "titulo": "Juventus vs Lecce",
+   "detalle": "Allianz Stadium",
+   "prioridad": 2,
+   "motivos": [
+    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-por.1-401885233",
+   "fecha": "2027-04-11",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "FC Famalicao vs Benfica",
+   "detalle": "Estádio Municipal 22 de Junho",
+   "prioridad": 2,
+   "motivos": [
+    "Richard Ríos"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-por.1-401885234",
+   "fecha": "2027-04-11",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "Sporting CP vs FC Porto",
+   "detalle": "Estádio José Alvalade",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez",
+    "Camisetas New Balance en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-tur.1-401888338",
+   "fecha": "2027-04-11",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Superliga de Turquía",
+   "titulo": "Amed SFK vs Galatasaray",
+   "detalle": "Diyarbakir Stadyumu",
+   "prioridad": 2,
+   "motivos": [
+    "Davinson Sánchez"
    ],
    "estado": "",
    "fuente": "ESPN"
