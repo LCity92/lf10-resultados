@@ -1,109 +1,8 @@
 {
- "actualizado": "2026-12-15T12:00:21.161Z",
+ "actualizado": "2026-12-16T05:57:10.384Z",
  "errores": [],
- "total": 464,
+ "total": 457,
  "eventos": [
-  {
-   "id": "espn-col.1-401877770",
-   "fecha": "2026-11-14",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Águilas Doradas vs Independiente Medellín",
-   "detalle": "Estadio Cincuentenario",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877917",
-   "fecha": "2026-11-14",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Atlético Bucaramanga vs Fortaleza CEIF",
-   "detalle": "Estadio Alfonso López",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401878029",
-   "fecha": "2026-11-14",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Atlético Nacional vs Once Caldas",
-   "detalle": "Atanasio Girardot",
-   "prioridad": 3,
-   "motivos": [
-    "James Rodríguez · Liga BetPlay"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401878043",
-   "fecha": "2026-11-14",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Cúcuta Deportivo vs Jaguares de Córdoba",
-   "detalle": "General Santander",
-   "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877893",
-   "fecha": "2026-11-14",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Deportivo Cali vs Deportes Tolima",
-   "detalle": "Deportivo Cali",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401877919",
-   "fecha": "2026-11-14",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Deportivo Pereira vs América de Cali",
-   "detalle": "Estadio Santiago de Las Atalayas",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 0-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401878024",
-   "fecha": "2026-11-14",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Millonarios vs Alianza FC",
-   "detalle": "Estadio Nemesio Camacho El Campín",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
   {
    "id": "espn-fifa.friendly-401921304",
    "fecha": "2026-11-17",
@@ -2868,7 +2767,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 5-0",
    "fuente": "ESPN"
   },
   {
@@ -2883,7 +2782,7 @@
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 1-0",
    "fuente": "ESPN"
   },
   {
@@ -3039,7 +2938,7 @@
    "tipo": "partido",
    "competencia": "Copa Colombia",
    "titulo": "Once Caldas vs América de Cali",
-   "detalle": "2nd Leg - Tied on aggregate · Palogrande",
+   "detalle": "2nd Leg - América de Cali lead 1-0 on aggregate · Palogrande",
    "prioridad": 3,
    "motivos": [
     "Liga BetPlay"
@@ -3789,6 +3688,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-ita.1-401875010",
+   "fecha": "2027-01-17",
+   "hora": "12:00",
+   "tipo": "partido",
+   "competencia": "Serie A",
+   "titulo": "AC Milan vs Torino",
+   "detalle": "San Siro",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-por.1-401885332",
    "fecha": "2027-01-17",
    "hora": "13:00",
@@ -3804,6 +3718,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-ita.1-401875059",
+   "fecha": "2027-01-17",
+   "hora": "14:45",
+   "tipo": "partido",
+   "competencia": "Serie A",
+   "titulo": "Juventus vs Genoa",
+   "detalle": "Allianz Stadium",
+   "prioridad": 2,
+   "motivos": [
+    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-esp.1-401882730",
    "fecha": "2027-01-17",
    "hora": "15:00",
@@ -3814,36 +3743,6 @@
    "prioridad": 2,
    "motivos": [
     "Camiseta James 14/15"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ita.1-401875010",
-   "fecha": "2027-01-17",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Serie A",
-   "titulo": "AC Milan vs Torino",
-   "detalle": "San Siro",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ita.1-401875059",
-   "fecha": "2027-01-17",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Serie A",
-   "titulo": "Juventus vs Genoa",
-   "detalle": "Allianz Stadium",
-   "prioridad": 2,
-   "motivos": [
-    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -4247,24 +4146,9 @@
    "fuente": "ESPN"
   },
   {
-   "id": "espn-esp.1-401882719",
-   "fecha": "2027-01-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "LaLiga",
-   "titulo": "Real Madrid vs Real Betis",
-   "detalle": "Santiago Bernabéu",
-   "prioridad": 2,
-   "motivos": [
-    "Camiseta James 14/15"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
    "id": "espn-ita.1-401875061",
    "fecha": "2027-01-24",
-   "hora": "15:00",
+   "hora": "12:00",
    "tipo": "partido",
    "competencia": "Serie A",
    "titulo": "Frosinone vs AC Milan",
@@ -4279,7 +4163,7 @@
   {
    "id": "espn-ita.1-401875012",
    "fecha": "2027-01-24",
-   "hora": "15:00",
+   "hora": "14:45",
    "tipo": "partido",
    "competencia": "Serie A",
    "titulo": "Juventus vs Cagliari",
@@ -4287,6 +4171,21 @@
    "prioridad": 2,
    "motivos": [
     "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-esp.1-401882719",
+   "fecha": "2027-01-24",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "LaLiga",
+   "titulo": "Real Madrid vs Real Betis",
+   "detalle": "Santiago Bernabéu",
+   "prioridad": 2,
+   "motivos": [
+    "Camiseta James 14/15"
    ],
    "estado": "",
    "fuente": "ESPN"
