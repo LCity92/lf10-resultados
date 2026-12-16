@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T05:57:10.384Z",
+ "actualizado": "2026-12-16T17:14:20.678Z",
  "errores": [],
  "total": 457,
  "eventos": [
@@ -3481,6 +3481,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-esp.1-401882739",
+   "fecha": "2027-01-09",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "LaLiga",
+   "titulo": "Real Madrid vs Levante",
+   "detalle": "Santiago Bernabéu",
+   "prioridad": 2,
+   "motivos": [
+    "Camiseta James 14/15"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-ita.1-401875035",
    "fecha": "2027-01-10",
    "hora": "14:45",
@@ -3491,21 +3506,6 @@
    "prioridad": 2,
    "motivos": [
     "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-esp.1-401882739",
-   "fecha": "2027-01-10",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "LaLiga",
-   "titulo": "Real Madrid vs Levante",
-   "detalle": "Santiago Bernabéu",
-   "prioridad": 2,
-   "motivos": [
-    "Camiseta James 14/15"
    ],
    "estado": "",
    "fuente": "ESPN"
