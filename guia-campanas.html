@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qué cambiar en cada campaña · LF10</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F1,#111116);--card:light-dark(#FFFFFF,#1C1C23);--ink:light-dark(#15151B,#F2F0EC);--mute:light-dark(#5E5D66,#A9A7B0);--line:light-dark(#E4E0D8,#2E2E37);--red:#D7262E;--gold:#E7B43C;--dark:#15151B;--soft:light-dark(#FBEAEA,#2A1A1C)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,Impact,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.2vw,38px);margin-bottom:6px}h3{font-size:20px;font-weight:600}
+a{color:var(--red)}
+.band{padding:clamp(26px,4vw,52px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--mute);max-width:72ch;margin:0 0 20px}
+.top{background:var(--dark);color:#F2F0EC}
+.top h1{font-size:clamp(32px,5vw,50px)}.top h1 b{color:var(--red)}
+.top p{color:#C9C7CF;max-width:68ch;margin:10px 0 0}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);background:var(--dark);border-top:1px solid #2A2A32;position:sticky;top:0;z-index:5}
+nav a{flex:none;color:#E9E7EE;text-decoration:none;font-size:14px;padding:8px 12px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:#2A2A32;outline:none}
+.two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card p{margin:6px 0 0}.card ul{margin:8px 0 0;padding-left:18px}.card li{margin:3px 0}
+.alert{border-left:5px solid var(--red);background:var(--soft)}
+.pieza{display:grid;gap:18px;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 16px}
+@media(max-width:820px){.pieza{grid-template-columns:1fr}}
+.pieza figure{margin:0}.pieza img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
+.pieza figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:14px;margin-top:10px}
+.meta dt{color:var(--mute)}.meta dd{margin:0;font-weight:500}
+.num{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font:600 14px Inter;margin-right:6px;vertical-align:2px}
+.ph{display:grid;place-items:center;min-height:180px;border:2px dashed var(--line);border-radius:10px;color:var(--mute);text-align:center;padding:16px;font-size:14px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--gold);color:var(--dark);margin-left:6px;vertical-align:3px}
+.tag.w{background:light-dark(#E9E6DF,#33333C);color:var(--ink)}
+.check label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line)}
+.check input{width:18px;height:18px;flex:none;margin-top:3px;accent-color:var(--red)}
+.small{font-size:13px;color:var(--mute)}
+@media print{nav.scroll{display:none}.pieza{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top band"><div class="wrap">
+<h1>Qué cambiar en <b>cada campaña</b></h1>
+<p>Cuando cambiamos de campaña o de temporada, cambian <strong>todas</strong> las piezas, también las que no se ven a primera vista (pop-up, correo de bienvenida, correos automáticos). Esta guía muestra cada pieza con una captura real de hoy, quién la cambia y qué revisar. Ejemplo: el 1 de enero no puede quedar nada de Navidad, y menos un descuento que ya no existe.</p>
+<p class="small" style="color:#A9A7B0">Capturas del 16 de diciembre de 2026 · Campaña actual: La Navidad se juega en LF10 · <a href="estrategia.html" style="color:#E7B43C">Volver al tablero de la estrategia</a></p>
+</div></header>
+<nav class="scroll" aria-label="Secciones">
+<a href="#niveles">Dos niveles</a><a href="#hallazgos">Lo que encontramos hoy</a><a href="#web">Web</a><a href="#datos">Pop-up y bienvenida</a><a href="#correo">Correo</a><a href="#whatsapp">WhatsApp</a><a href="#redes">Redes</a><a href="#pauta">Pauta</a><a href="#tienda">Tienda y marketplaces</a><a href="#cierre">Checklist de cierre</a>
+</nav>
+
+<section class="band" id="niveles"><div class="wrap">
+<h2>Dos niveles de cambio</h2>
+<div class="two">
+<div class="card"><h3>Cambio de campaña o temporada</h3><p>Ej.: de "La Navidad se juega en LF10" (4–24 dic) a "Estrena" (25–31 dic) y luego a la campaña de enero. <strong>Cambia la línea gráfica completa y todas las piezas de esta guía.</strong></p></div>
+<div class="card"><h3>Mensaje de la semana <span class="tag">🔁 rota</span></h3><p>Dentro de la misma campaña. Ej.: "No dejes tu regalo para el final". <strong>Misma línea gráfica, cambia el texto</strong> en las piezas marcadas 🔁: banner principal, barra de anuncio, correos, WhatsApp, pauta e historias.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="hallazgos" style="padding-top:0"><div class="wrap">
+<h2>Lo que encontramos hoy</h2>
+<p class="lead">Revisando la web el 16 de diciembre salieron estas piezas que no van con la campaña. Son justo el tipo de cosas que se quedan olvidadas.</p>
+<div class="two">
+<div class="card alert"><h3>El pop-up y el pie de página prometen "50% off Skechers"</h3><p>No dicen nada de Navidad y el pop-up no tiene imagen. Confirmar si ese beneficio sigue vigente; si no, es una promesa falsa a quien se suscribe.</p></div>
+<div class="card alert"><h3>El menú "NAVIDAD" lleva a la colección Sale</h3><p>El banner de esa página es un "%OFF" genérico, sin nada de Navidad. Quien entra desde la campaña no ve la campaña.</p></div>
+<div class="card alert"><h3>Compartir lf10.com no muestra imagen</h3><p>La portada no tiene imagen para compartir: al pegar el enlace en WhatsApp sale sin foto. Hay que poner una imagen de marca o de campaña.</p></div>
+<div class="card alert"><h3>Los banners principales no van parejos</h3><p>Unos tienen moño o gorro de Navidad (James Y-3, Barcelona) y otros no (New Balance, Bayern). Con la regla de "misma línea gráfica", todos los de la portada deberían ser de la campaña.</p></div>
+<div class="card alert"><h3>El anuncio de catálogo no tiene marco de campaña</h3><p>El catálogo de Navidad en Meta muestra solo productos, igual que el de Black Friday. Agregar el marco o portada de la campaña.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="web" style="padding-top:0"><div class="wrap">
+<h2>1. Página web (lf10.com)</h2>
+<p class="lead">Lo cambian Fernando (web) y Julián (diseño). Revisar siempre en computador <strong>y en celular</strong>: son archivos distintos.</p>
+
+<div class="pieza"><figure><img src="guia/web-portada.jpg" alt="Portada de lf10.com con la barra de anuncio, el menú Navidad y el banner principal marcados" loading="lazy"><figcaption>Portada en computador, 16 dic.</figcaption></figure>
+<div><h3><span class="num">1</span>Barra de anuncio superior <span class="tag">🔁 rota</span></h3><p>El texto de arriba ("Navidad para toda la familia"). Al abrirla muestra más mensajes (siguiente captura).</p>
+<h3 style="margin-top:14px"><span class="num">2</span>Enlace del menú de la campaña</h3><p>"NAVIDAD" en el menú. Cambiar el nombre y a dónde lleva cuando cambia la campaña.</p>
+<h3 style="margin-top:14px"><span class="num">3</span>Banner principal <span class="tag">🔁 rota</span></h3><p>El carrusel de la portada (hoy 5 banners). Todos con la línea gráfica de la campaña.</p>
+<dl class="meta"><dt>Tamaño</dt><dd>Horizontal para computador</dd><dt>Quién</dt><dd>Julián diseña · Fernando lo sube</dd></dl></div></div>
+
+<div class="pieza"><figure><img src="guia/web-barra-abierta.jpg" alt="Barra de anuncio abierta con los mensajes Navidad para toda la familia y Meses sin interés" loading="lazy"><figcaption>La barra de anuncio abierta.</figcaption></figure>
+<div><h3><span class="num">1</span>Mensajes de la barra abierta</h3><p>Cada mensaje tiene título, texto y enlace. Revisar que ninguno hable de una promoción o fecha vencida.</p>
+<dl class="meta"><dt>Quién</dt><dd>Fernando</dd></dl></div></div>
+
+<div class="pieza"><figure><img src="guia/web-banner-celular.jpg" alt="Versión para celular del banner del Barcelona con gorro de Navidad" loading="lazy" style="max-width:420px"><figcaption>El mismo banner en su versión para celular (800 × 800).</figcaption></figure>
+<div><h3><span class="num">3</span>Banner principal en celular <span class="tag">🔁 rota</span></h3><p>Cada banner tiene su versión cuadrada para celular. Es la que más se olvida y la que más gente ve: la mayoría de las visitas son desde el celular.</p>
+<dl class="meta"><dt>Tamaño</dt><dd>800 × 800</dd><dt>Quién</dt><dd>Julián diseña · Fernando lo sube</dd></dl></div></div>
+
+<div class="pieza"><figure><img src="guia/web-coleccion.jpg" alt="Página de la colección Sale con banner %OFF y etiquetas Regalos, Envío gratis y Nuevo en los productos" loading="lazy"><figcaption>A donde lleva el menú "NAVIDAD" hoy: la colección Sale.</figcaption></figure>
+<div><h3><span class="num">4</span>Banner de la colección de la campaña</h3><p>La página a donde llegan los anuncios, los correos y el menú. Su banner debe ser de la campaña (hoy es un "%OFF" genérico).</p>
+<h3 style="margin-top:14px"><span class="num">5</span>Etiquetas de los productos</h3><p>"Regalos", "Envío gratis", "Nuevo", "50%". Quitar las que ya no aplican al cambiar la campaña.</p>
+<dl class="meta"><dt>Quién</dt><dd>Fernando y Luis</dd></dl></div></div>
+
+<div class="pieza"><figure><div class="ph">Al pegar lf10.com en WhatsApp hoy sale sin imagen.<br>Captura pendiente: pegar el enlace en un chat propio y tomar pantallazo.</div></figure>
+<div><h3>Imagen al compartir el enlace</h3><p>La foto que sale cuando alguien pega lf10.com en WhatsApp, Facebook o X. Hoy la portada no tiene ninguna configurada.</p>
+<dl class="meta"><dt>Tamaño</dt><dd>1200 × 630</dd><dt>Quién</dt><dd>Fernando (en Shopify, preferencias de la tienda)</dd></dl></div></div>
+
+<div class="card"><h3>Además, en la web</h3><ul><li>Códigos de descuento de la campaña con fecha de vencimiento puesta en Shopify.</li><li>Banners secundarios de la portada (categorías, marcas) si llevan motivo de temporada.</li></ul></div>
+</div></section>
+
+<section class="band" id="datos" style="padding-top:0"><div class="wrap">
+<h2>2. Pop-up de suscripción y correo de bienvenida</h2>
+<p class="lead">Son las piezas "escondidas": nadie del equipo las ve a diario, pero le salen a cada persona nueva.</p>
+<div class="pieza"><figure><img src="guia/web-popup.jpg" alt="Pop-up de suscripción que ofrece 50% off Skechers" loading="lazy"><figcaption>El pop-up que sale al darle "Suscribirme", 16 dic.</figcaption></figure>
+<div><h3><span class="num">7</span>Pop-up de suscripción</h3><p>Imagen y texto de lo que se promete al suscribirse. Hoy dice "50% off Skechers", sin imagen y sin relación con la campaña.</p>
+<dl class="meta"><dt>Formatos</dt><dd>Computador y celular</dd><dt>Quién</dt><dd>Fernando y el chat de correo</dd></dl></div></div>
+<div class="pieza"><figure><img src="guia/web-pie-suscripcion.jpg" alt="Pie de página con el bloque Únete y obtén 50% off en la marca Skechers" loading="lazy"><figcaption>Pie de página de lf10.com.</figcaption></figure>
+<div><h3><span class="num">6</span>Bloque de suscripción del pie de página</h3><p>"Únete y obtén 50% off en la marca Skechers". Debe decir lo mismo que el pop-up y lo que de verdad recibe quien se suscribe.</p>
+<dl class="meta"><dt>Quién</dt><dd>Fernando</dd></dl></div></div>
+<div class="pieza"><figure><div class="ph">Captura pendiente: suscribirse con un correo de prueba y tomar pantallazo del correo que llega.</div></figure>
+<div><h3>Correo de bienvenida</h3><p>El que llega al suscribirse. Su imagen y su beneficio deben coincidir con el pop-up y con la campaña.</p>
+<dl class="meta"><dt>Quién</dt><dd>Chat de correo · Julián la imagen</dd></dl></div></div>
+</div></section>
+
+<section class="band" id="correo" style="padding-top:0"><div class="wrap">
+<h2>3. Correo electrónico</h2>
+<div class="pieza"><figure><div class="ph">Capturas pendientes: un correo masivo de la campaña y los correos automáticos (necesitan el permiso de Marketing de Shopify para el usuario de 360lab).</div></figure>
+<div><h3>Cabeceras de correo <span class="tag">🔁 rota</span></h3><ul><li>Cabecera de cada correo masivo de la campaña, con asunto y preheader del mensaje de la semana.</li><li>Cabeceras de los automáticos: <strong>carrito abandonado, pago abandonado, gracias por tu compra y recompra</strong>. Son los que más fácil se quedan con un árbol de Navidad en enero.</li></ul>
+<dl class="meta"><dt>Tamaño</dt><dd>600 px de ancho</dd><dt>Quién</dt><dd>Julián diseña · chat de correo los monta</dd></dl></div></div>
+</div></section>
+
+<section class="band" id="whatsapp" style="padding-top:0"><div class="wrap">
+<h2>4. WhatsApp</h2>
+<div class="pieza"><figure><div class="ph">Capturas pendientes desde el celular de servicio al cliente: catálogo de WhatsApp Business, estados y mensaje automático.</div></figure>
+<div><h3>Piezas de WhatsApp</h3><ul><li>Imagen para mensajes masivos o de difusión <span class="tag">🔁 rota</span></li><li>Pieza VIP (Los del 10 / Club LF10)</li><li>Portada del catálogo de WhatsApp Business y estados de servicio al cliente</li><li>Mensaje automático de bienvenida o ausencia</li><li>Guion de los asesores: qué beneficio está vigente y qué no prometer</li></ul>
+<dl class="meta"><dt>Quién</dt><dd>Andrés (servicio al cliente) · Julián las imágenes</dd></dl></div></div>
+</div></section>
+
+<section class="band" id="redes" style="padding-top:0"><div class="wrap">
+<h2>5. Redes sociales</h2>
+<div class="pieza"><figure><div class="ph">Capturas pendientes del perfil de Instagram (@lf10.oficial) y de TikTok desde el celular de redes.</div></figure>
+<div><h3>Piezas de redes</h3><ul><li>1 o 2 piezas de feed e historias que anuncien la campaña <span class="tag">🔁 rota</span></li><li>Portadas de las historias destacadas con motivo de temporada</li><li>Publicación fijada en el perfil</li><li>Enlace de la biografía apuntando a la colección de la campaña</li><li>Video para TikTok hecho para TikTok</li><li>Canal de WhatsApp / Club LF10: publicación de inicio de campaña</li></ul>
+<dl class="meta"><dt>Quién</dt><dd>Camilo y Cristian</dd></dl></div></div>
+</div></section>
+
+<section class="band" id="pauta" style="padding-top:0"><div class="wrap">
+<h2>6. Pauta</h2>
+<div class="pieza"><figure><img src="guia/pauta-catalogo.jpg" alt="Anuncio de catálogo en historias de Meta con guayos New Balance y sin marco de campaña" loading="lazy" style="max-width:260px"><figcaption>Anuncio de catálogo de Navidad en Meta: solo productos, sin marco de la campaña.</figcaption></figure>
+<div><h3>Piezas de pauta <span class="tag">🔁 rota</span></h3><ul><li>Meta: imagen 1:1 y 4:5, video o imagen 9:16 para historias y reels</li><li>Meta: marco o portada de los anuncios de catálogo (incluido el de carrito)</li><li>TikTok: video 9:16; página de destino sin logos de ligas</li><li>Google: imágenes y textos de la Performance Max y textos de búsqueda</li><li>Textos de los anuncios: que no digan un descuento o una fecha que ya terminó</li><li>Enlaces con UTM de la campaña</li></ul>
+<dl class="meta"><dt>Quién</dt><dd>Juan monta · Julián y redes hacen las piezas</dd></dl></div></div>
+</div></section>
+
+<section class="band" id="tienda" style="padding-top:0"><div class="wrap">
+<h2>7. Tienda física y 8. marketplaces</h2>
+<div class="two">
+<div class="card"><h3>Tienda de la calle 82</h3><ul><li>Pendón, vitrina o pantalla con la misma línea gráfica</li><li>Mensaje para los asesores: beneficio vigente y qué decir</li></ul><p class="small">Captura pendiente: foto de la vitrina y el pendón (Cristian, tienda).</p></div>
+<div class="card"><h3>Dafiti, Falabella y Mercado Libre</h3><ul><li>Banner de LF10 en cada marketplace, si la campaña aplica allá</li></ul><p class="small">Captura pendiente: página de LF10 en cada marketplace.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="cierre" style="padding-top:0"><div class="wrap">
+<h2>Checklist de cierre de campaña</h2>
+<p class="lead">El mismo día que termina una campaña. Las casillas se guardan solo en tu navegador.</p>
+<div class="card check" id="lista">
+<label><input type="checkbox"> Banner principal: computador y celular</label>
+<label><input type="checkbox"> Barra de anuncio (cerrada y abierta)</label>
+<label><input type="checkbox"> Enlace del menú y banner de la colección de la campaña</label>
+<label><input type="checkbox"> Etiquetas de los productos</label>
+<label><input type="checkbox"> Imagen al compartir lf10.com</label>
+<label><input type="checkbox"> Pop-up y bloque de suscripción del pie de página</label>
+<label><input type="checkbox"> Correo de bienvenida (probado con un correo de prueba desde el celular)</label>
+<label><input type="checkbox"> Cabeceras de correos masivos y automáticos (carrito, pago, gracias, recompra)</label>
+<label><input type="checkbox"> WhatsApp: difusión, VIP, catálogo, estados, mensaje automático y guion</label>
+<label><input type="checkbox"> Redes: destacadas, publicación fijada, enlace de la biografía</label>
+<label><input type="checkbox"> Pauta: Meta, TikTok y Google, con textos sin descuentos ni fechas vencidas</label>
+<label><input type="checkbox"> Códigos de descuento vencidos en Shopify</label>
+<label><input type="checkbox"> Tienda: pendón, vitrina, pantalla y mensaje a los asesores</label>
+<label><input type="checkbox"> Marketplaces</label>
+<label><input type="checkbox"> Un responsable confirma por escrito que todo quedó cambiado</label>
+</div>
+<p class="small" style="margin-top:14px">Próximos cambios: <strong>25 de diciembre</strong> (Navidad → Estrena) y <strong>1 de enero</strong> (campaña de enero, nada de Navidad).</p>
+</div></section>
+
+<script>
+(function(){var k='lf10-guia-cierre',box=document.querySelectorAll('#lista input');var s=[];
+try{s=JSON.parse(localStorage.getItem(k)||'[]')}catch(e){}
+box.forEach(function(b,i){b.checked=!!s[i];b.addEventListener('change',function(){var v=[].map.call(box,function(x){return x.checked});try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}})});})();
+</script>
+</body>
+</html>
