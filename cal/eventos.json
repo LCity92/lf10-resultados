@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T17:14:20.678Z",
+ "actualizado": "2026-12-17T00:05:10.174Z",
  "errores": [],
  "total": 457,
  "eventos": [
@@ -2797,7 +2797,7 @@
    "motivos": [
     "Jefferson Lerma"
    ],
-   "estado": "",
+   "estado": "Final: 1-0",
    "fuente": "ESPN"
   },
   {
@@ -2810,7 +2810,7 @@
    "detalle": "Anfield",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 4-2",
    "fuente": "ESPN"
   },
   {
