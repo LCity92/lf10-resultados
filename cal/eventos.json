@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T00:05:10.174Z",
+ "actualizado": "2026-12-17T05:52:20.725Z",
  "errores": [],
  "total": 457,
  "eventos": [
@@ -2820,12 +2820,12 @@
    "tipo": "partido",
    "competencia": "Liga BetPlay",
    "titulo": "Atlético Bucaramanga vs Independiente Santa Fe",
-   "detalle": "2nd Leg - Atlético Bucaramanga lead 2-0 on aggregate · Estadio Alfonso López",
+   "detalle": "2nd Leg - Tied on aggregate - SFE win 4-3 on penalties · Estadio Alfonso López",
    "prioridad": 3,
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 1-3",
    "fuente": "ESPN"
   },
   {
