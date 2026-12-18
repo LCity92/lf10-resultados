@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-18T17:43:11.448Z",
+ "actualizado": "2026-12-18T21:59:07.437Z",
  "errores": [],
- "total": 463,
+ "total": 519,
  "eventos": [
   {
    "id": "espn-fifa.friendly-401921304",
@@ -2853,7 +2853,7 @@
    "motivos": [
     "Luis Díaz (Lucho) / camisetas Adidas"
    ],
-   "estado": "",
+   "estado": "Final: 2-0",
    "fuente": "ESPN"
   },
   {
@@ -4778,6 +4778,45 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-conmebol.libertadores-401945573",
+   "fecha": "2027-02-02",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Real Potosí vs Melgar",
+   "detalle": "1st Leg",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945572",
+   "fecha": "2027-02-03",
+   "hora": "19:00",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Deportivo Recoleta vs Universidad Católica (Quito)",
+   "detalle": "1st Leg",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945571",
+   "fecha": "2027-02-04",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Deportivo La Guaira vs Nacional",
+   "detalle": "1st Leg",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.1-401879152",
    "fecha": "2027-02-06",
    "hora": "10:00",
@@ -4943,6 +4982,19 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-conmebol.libertadores-401945570",
+   "fecha": "2027-02-09",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Melgar vs Real Potosí",
+   "detalle": "2nd Leg - Tied on aggregate",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.1-401878708",
    "fecha": "2027-02-10",
    "hora": "15:00",
@@ -4984,6 +5036,32 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945590",
+   "fecha": "2027-02-10",
+   "hora": "19:00",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Universidad Católica (Quito) vs Deportivo Recoleta",
+   "detalle": "2nd Leg - Tied on aggregate",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945569",
+   "fecha": "2027-02-11",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Nacional vs Deportivo La Guaira",
+   "detalle": "2nd Leg - Tied on aggregate",
+   "prioridad": 1,
+   "motivos": [],
    "estado": "",
    "fuente": "ESPN"
   },
@@ -5118,6 +5196,114 @@
    "prioridad": 2,
    "motivos": [
     "Davinson Sánchez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945589",
+   "fecha": "2027-02-16",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Everton CD vs Santos",
+   "detalle": "1st Leg",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945568",
+   "fecha": "2027-02-16",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Independiente Rivadavia vs The Strongest",
+   "detalle": "1st Leg",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945591",
+   "fecha": "2027-02-17",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "TBD Home vs Athletico-PR",
+   "detalle": "1st Leg",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945593",
+   "fecha": "2027-02-17",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "TBD Home vs Deportivo Táchira",
+   "detalle": "1st Leg",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945594",
+   "fecha": "2027-02-17",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "TBD Home vs Libertad",
+   "detalle": "1st Leg",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945588",
+   "fecha": "2027-02-17",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Coquimbo Unido vs América de Cali",
+   "detalle": "1st Leg",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945567",
+   "fecha": "2027-02-18",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Aucas vs Montevideo City Torque",
+   "detalle": "1st Leg",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945566",
+   "fecha": "2027-02-18",
+   "hora": "19:00",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Sport Huancayo vs Atlético Nacional",
+   "detalle": "1st Leg",
+   "prioridad": 3,
+   "motivos": [
+    "James Rodríguez · Liga BetPlay"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -5318,6 +5504,328 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-conmebol.sudamericana-401945525",
+   "fecha": "2027-02-23",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Estudiantes de Mérida vs Academia Puerto Cabello",
+   "detalle": "1st Leg · Estadio Metropolitano de Mérida",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945538",
+   "fecha": "2027-02-23",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Ñublense vs Deportes Limache",
+   "detalle": "1st Leg · Estadio Municipal Oyarzún Arenas",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945586",
+   "fecha": "2027-02-23",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Santos vs Everton CD",
+   "detalle": "2nd Leg - Tied on aggregate",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945587",
+   "fecha": "2027-02-23",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "The Strongest vs Independiente Rivadavia",
+   "detalle": "2nd Leg - Tied on aggregate",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945547",
+   "fecha": "2027-02-23",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Independiente Medellín vs Once Caldas",
+   "detalle": "1st Leg · Atanasio Girardot",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945529",
+   "fecha": "2027-02-23",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Sportivo Ameliano vs Sportivo Trinidense",
+   "detalle": "1st Leg · Defensores del Chaco",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945543",
+   "fecha": "2027-02-23",
+   "hora": "21:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Libertad (Ecuador) vs Liga de Quito",
+   "detalle": "1st Leg · Banco del Austro Alejandro Serrano Aguil",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945595",
+   "fecha": "2027-02-24",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Athletico-PR vs TBD Away",
+   "detalle": "2nd Leg - Tied on aggregate",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945596",
+   "fecha": "2027-02-24",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Deportivo Táchira vs TBD Away",
+   "detalle": "2nd Leg - Tied on aggregate",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945592",
+   "fecha": "2027-02-24",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Libertad vs TBD Away",
+   "detalle": "2nd Leg - Tied on aggregate",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945541",
+   "fecha": "2027-02-24",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Albion FC vs Racing (Montevideo)",
+   "detalle": "1st Leg · Estadio Centenario",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945528",
+   "fecha": "2027-02-24",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Nacional Potosí vs Aurora",
+   "detalle": "1st Leg · Estadio Víctor Agustín Ugarte",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945565",
+   "fecha": "2027-02-24",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "América de Cali vs Coquimbo Unido",
+   "detalle": "2nd Leg - Tied on aggregate",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945549",
+   "fecha": "2027-02-24",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Guaraní vs Cerro Porteño",
+   "detalle": "1st Leg · Defensores del Chaco",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945523",
+   "fecha": "2027-02-24",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Guayaquil City FC vs Barcelona SC",
+   "detalle": "1st Leg · Estadio Christian Benítez Betancourt",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945524",
+   "fecha": "2027-02-24",
+   "hora": "21:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Cienciano del Cusco vs Sporting Cristal",
+   "detalle": "1st Leg · Estadio Inca Garcilaso de la Vega",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945564",
+   "fecha": "2027-02-25",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Montevideo City Torque vs Aucas",
+   "detalle": "2nd Leg - Tied on aggregate",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945537",
+   "fecha": "2027-02-25",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Guabirá vs Oriente Petrolero",
+   "detalle": "1st Leg · Estadio Gilberto Parada",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945554",
+   "fecha": "2027-02-25",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "UCV FC vs Portuguesa",
+   "detalle": "1st Leg · Estadio Olímpico de la UCV",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945542",
+   "fecha": "2027-02-25",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Universidad Católica vs La Serena",
+   "detalle": "1st Leg · Estadio San Carlos de Apoquindo",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945585",
+   "fecha": "2027-02-25",
+   "hora": "19:00",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Atlético Nacional vs Sport Huancayo",
+   "detalle": "2nd Leg - Tied on aggregate",
+   "prioridad": 3,
+   "motivos": [
+    "James Rodríguez · Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945539",
+   "fecha": "2027-02-25",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Montevideo Wanderers vs Deportivo Maldonado",
+   "detalle": "1st Leg · Parque Alfredo Víctor Viera",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945544",
+   "fecha": "2027-02-25",
+   "hora": "21:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Cusco FC vs Deportivo Garcilaso",
+   "detalle": "1st Leg · Estadio Inca Garcilaso de la Vega",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945560",
+   "fecha": "2027-02-25",
+   "hora": "21:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Deportivo Cali vs Atlético Bucaramanga",
+   "detalle": "1st Leg · Deportivo Cali",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.1-401878701",
    "fecha": "2027-02-27",
    "hora": "10:00",
@@ -5499,6 +6007,73 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-conmebol.sudamericana-401945533",
+   "fecha": "2027-03-02",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Academia Puerto Cabello vs Estudiantes de Mérida",
+   "detalle": "1st Leg · Estadio Misael Delgado",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945557",
+   "fecha": "2027-03-02",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Deportes Limache vs Ñublense",
+   "detalle": "1st Leg",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945546",
+   "fecha": "2027-03-02",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Once Caldas vs Independiente Medellín",
+   "detalle": "1st Leg · Palogrande",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945548",
+   "fecha": "2027-03-02",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Sportivo Trinidense vs Sportivo Ameliano",
+   "detalle": "1st Leg · Defensores del Chaco",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945540",
+   "fecha": "2027-03-02",
+   "hora": "21:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Liga de Quito vs Libertad (Ecuador)",
+   "detalle": "1st Leg · Rodrigo Paz Delgado",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.1-401878696",
    "fecha": "2027-03-03",
    "hora": "15:00",
@@ -5570,6 +6145,153 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945531",
+   "fecha": "2027-03-03",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Aurora vs Nacional Potosí",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Félix Capriles",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945526",
+   "fecha": "2027-03-03",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Racing (Montevideo) vs Albion FC",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Centenario",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945551",
+   "fecha": "2027-03-03",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Barcelona SC vs Guayaquil City FC",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Banco Pichincha",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945555",
+   "fecha": "2027-03-03",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Cerro Porteño vs Guaraní",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio ueno La Nueva Olla",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945527",
+   "fecha": "2027-03-03",
+   "hora": "21:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Sporting Cristal vs Cienciano del Cusco",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Nacional de Lima",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945545",
+   "fecha": "2027-03-04",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "La Serena vs Universidad Católica",
+   "detalle": "2nd Leg - Tied on aggregate",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945532",
+   "fecha": "2027-03-04",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Oriente Petrolero vs Guabirá",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Ramón Tahuichi",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945556",
+   "fecha": "2027-03-04",
+   "hora": "17:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Portuguesa vs UCV FC",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Olímpico de la UCV",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945550",
+   "fecha": "2027-03-04",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Deportivo Maldonado vs Montevideo Wanderers",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Domingo Burgueño Miguel",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945558",
+   "fecha": "2027-03-04",
+   "hora": "21:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Atlético Bucaramanga vs Deportivo Cali",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Alfonso López",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.sudamericana-401945530",
+   "fecha": "2027-03-04",
+   "hora": "21:00",
+   "tipo": "partido",
+   "competencia": "Copa Sudamericana",
+   "titulo": "Deportivo Garcilaso vs Cusco FC",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Inca Garcilaso de la Vega",
+   "prioridad": 1,
+   "motivos": [],
    "estado": "",
    "fuente": "ESPN"
   },
@@ -6522,6 +7244,36 @@
    "prioridad": 3,
    "motivos": [
     "Daniel Muñoz (muy cercano a la casa)"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ger.1-401884556",
+   "fecha": "2027-04-17",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Bundesliga",
+   "titulo": "Bayern Munich vs TSG Hoffenheim",
+   "detalle": "Allianz Arena",
+   "prioridad": 3,
+   "motivos": [
+    "Luis Díaz (Lucho) / camisetas Adidas"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ger.1-401884551",
+   "fecha": "2027-04-17",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Bundesliga",
+   "titulo": "FC Augsburg vs Borussia Dortmund",
+   "detalle": "WWK Arena",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
    ],
    "estado": "",
    "fuente": "ESPN"
