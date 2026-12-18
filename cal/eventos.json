@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-17T19:44:54.071Z",
+ "actualizado": "2026-12-18T00:35:27.133Z",
  "errores": [],
- "total": 457,
+ "total": 461,
  "eventos": [
   {
    "id": "espn-fifa.friendly-401921304",
@@ -2838,7 +2838,7 @@
    "detalle": "Highbury Stadium",
    "prioridad": 1,
    "motivos": [],
-   "estado": "",
+   "estado": "Final: 0-4",
    "fuente": "ESPN"
   },
   {
@@ -3551,6 +3551,36 @@
    "prioridad": 1,
    "motivos": [
     "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.league_cup-401945365",
+   "fecha": "2027-01-12",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Carabao Cup",
+   "titulo": "Everton vs Manchester City",
+   "detalle": "1st Leg · Hill Dickinson Stadium",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.league_cup-401945378",
+   "fecha": "2027-01-12",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Carabao Cup",
+   "titulo": "Liverpool vs Crystal Palace",
+   "detalle": "1st Leg · Anfield",
+   "prioridad": 2,
+   "motivos": [
+    "Jefferson Lerma"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -4713,6 +4743,36 @@
    "prioridad": 2,
    "motivos": [
     "Richard Ríos"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.league_cup-401945376",
+   "fecha": "2027-02-02",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Carabao Cup",
+   "titulo": "Crystal Palace vs Liverpool",
+   "detalle": "2nd Leg - Tied on aggregate · Selhurst Park",
+   "prioridad": 2,
+   "motivos": [
+    "Jefferson Lerma"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.league_cup-401945377",
+   "fecha": "2027-02-02",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Carabao Cup",
+   "titulo": "Manchester City vs Everton",
+   "detalle": "2nd Leg - Tied on aggregate · Etihad Stadium",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
    ],
    "estado": "",
    "fuente": "ESPN"
