@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-18T09:36:31.291Z",
+ "actualizado": "2026-12-18T17:43:11.448Z",
  "errores": [],
- "total": 461,
+ "total": 463,
  "eventos": [
   {
    "id": "espn-fifa.friendly-401921304",
@@ -4599,7 +4599,7 @@
   {
    "id": "espn-ger.1-401884655",
    "fecha": "2027-01-30",
-   "hora": "15:00",
+   "hora": "12:30",
    "tipo": "partido",
    "competencia": "Bundesliga",
    "titulo": "Bayern Munich vs Schalke 04",
@@ -4607,21 +4607,6 @@
    "prioridad": 3,
    "motivos": [
     "Luis Díaz (Lucho) / camisetas Adidas"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ger.1-401884654",
-   "fecha": "2027-01-30",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Bundesliga",
-   "titulo": "Borussia Dortmund vs TSG Hoffenheim",
-   "detalle": "Signal Iduna Park",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -4664,6 +4649,21 @@
    "competencia": "Premier League",
    "titulo": "Manchester City vs Arsenal",
    "detalle": "Etihad Stadium",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ger.1-401884654",
+   "fecha": "2027-01-31",
+   "hora": "11:30",
+   "tipo": "partido",
+   "competencia": "Bundesliga",
+   "titulo": "Borussia Dortmund vs TSG Hoffenheim",
+   "detalle": "Signal Iduna Park",
    "prioridad": 1,
    "motivos": [
     "Camisetas Puma en inventario"
@@ -4824,8 +4824,8 @@
   },
   {
    "id": "espn-ger.1-401884646",
-   "fecha": "2027-02-06",
-   "hora": "15:00",
+   "fecha": "2027-02-07",
+   "hora": "09:30",
    "tipo": "partido",
    "competencia": "Bundesliga",
    "titulo": "Bayern Munich vs SV Elversberg",
@@ -4839,8 +4839,8 @@
   },
   {
    "id": "espn-ger.1-401884638",
-   "fecha": "2027-02-06",
-   "hora": "15:00",
+   "fecha": "2027-02-07",
+   "hora": "11:30",
    "tipo": "partido",
    "competencia": "Bundesliga",
    "titulo": "SC Paderborn 07 vs Borussia Dortmund",
@@ -4990,7 +4990,7 @@
   {
    "id": "espn-ger.1-401884631",
    "fecha": "2027-02-13",
-   "hora": "15:00",
+   "hora": "09:30",
    "tipo": "partido",
    "competencia": "Bundesliga",
    "titulo": "1. FC Union Berlin vs Bayern Munich",
@@ -5005,7 +5005,7 @@
   {
    "id": "espn-ger.1-401884637",
    "fecha": "2027-02-13",
-   "hora": "15:00",
+   "hora": "09:30",
    "tipo": "partido",
    "competencia": "Bundesliga",
    "titulo": "Borussia Dortmund vs VfB Stuttgart",
@@ -5123,6 +5123,36 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-ger.1-401884628",
+   "fecha": "2027-02-20",
+   "hora": "09:30",
+   "tipo": "partido",
+   "competencia": "Bundesliga",
+   "titulo": "Bayern Munich vs FC Augsburg",
+   "detalle": "Allianz Arena",
+   "prioridad": 3,
+   "motivos": [
+    "Luis Díaz (Lucho) / camisetas Adidas"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ger.1-401884622",
+   "fecha": "2027-02-20",
+   "hora": "09:30",
+   "tipo": "partido",
+   "competencia": "Bundesliga",
+   "titulo": "Werder Bremen vs Borussia Dortmund",
+   "detalle": "Weserstadion",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.1-401879139",
    "fecha": "2027-02-20",
    "hora": "10:00",
@@ -5163,36 +5193,6 @@
    "prioridad": 3,
    "motivos": [
     "Daniel Muñoz (muy cercano a la casa)"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ger.1-401884628",
-   "fecha": "2027-02-20",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Bundesliga",
-   "titulo": "Bayern Munich vs FC Augsburg",
-   "detalle": "Allianz Arena",
-   "prioridad": 3,
-   "motivos": [
-    "Luis Díaz (Lucho) / camisetas Adidas"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ger.1-401884622",
-   "fecha": "2027-02-20",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Bundesliga",
-   "titulo": "Werder Bremen vs Borussia Dortmund",
-   "detalle": "Weserstadion",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -6491,6 +6491,37 @@
    "prioridad": 2,
    "motivos": [
     "Davinson Sánchez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.1-401879095",
+   "fecha": "2027-04-17",
+   "hora": "09:00",
+   "tipo": "partido",
+   "competencia": "Premier League",
+   "titulo": "Manchester City vs Crystal Palace",
+   "detalle": "Etihad Stadium",
+   "prioridad": 2,
+   "motivos": [
+    "Camisetas Puma en inventario",
+    "Jefferson Lerma"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.1-401878681",
+   "fecha": "2027-04-17",
+   "hora": "09:00",
+   "tipo": "partido",
+   "competencia": "Premier League",
+   "titulo": "Nottingham Forest vs Liverpool",
+   "detalle": "The City Ground",
+   "prioridad": 3,
+   "motivos": [
+    "Daniel Muñoz (muy cercano a la casa)"
    ],
    "estado": "",
    "fuente": "ESPN"
