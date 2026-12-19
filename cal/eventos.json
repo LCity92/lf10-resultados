@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-19T17:05:04.348Z",
+ "actualizado": "2026-12-19T21:18:41.959Z",
  "errores": [],
- "total": 517,
+ "total": 524,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -2837,7 +2837,7 @@
    "motivos": [
     "Davinson Sánchez"
    ],
-   "estado": "En juego",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2852,7 +2852,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "En juego",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
@@ -2867,7 +2867,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 2-0",
    "fuente": "ESPN"
   },
   {
@@ -2882,7 +2882,7 @@
    "motivos": [
     "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -4738,7 +4738,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Real Potosí vs Melgar",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Estadio Víctor Agustín Ugarte",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -4751,7 +4751,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Deportivo Recoleta vs Universidad Católica (Quito)",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Defensores del Chaco",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -4764,7 +4764,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Deportivo La Guaira vs Nacional",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Estadio Olímpico de la UCV",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -4942,7 +4942,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Melgar vs Real Potosí",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Monumental de la UNSA",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5000,7 +5000,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Universidad Católica (Quito) vs Deportivo Recoleta",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Olímpico Atahualpa",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5013,7 +5013,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Nacional vs Deportivo La Guaira",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Gran Parque Central",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5161,7 +5161,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Everton CD vs Santos",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Estadio Sausalito",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5174,7 +5174,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Independiente Rivadavia vs The Strongest",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Malvinas Argentinas (Mendoza)",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5226,7 +5226,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Coquimbo Unido vs América de Cali",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Estadio Francisco Sánchez Rumoroso",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -5241,7 +5241,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Aucas vs Montevideo City Torque",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Estadio Gonzalo Pozo Ripalda",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5490,7 +5490,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Santos vs Everton CD",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Estádio Vila Belmiro (Urbano Caldeira)",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5503,7 +5503,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "The Strongest vs Independiente Rivadavia",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Hernando Siles",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5622,7 +5622,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "América de Cali vs Coquimbo Unido",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Pascual Guerrero",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -5678,7 +5678,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Montevideo City Torque vs Aucas",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Centenario",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -7243,6 +7243,111 @@
    "prioridad": 2,
    "motivos": [
     "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-esp.1-401882610",
+   "fecha": "2027-04-18",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "LaLiga",
+   "titulo": "Getafe vs Real Madrid",
+   "detalle": "Estadio Coliseum",
+   "prioridad": 2,
+   "motivos": [
+    "Camiseta James 14/15"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ita.1-401874831",
+   "fecha": "2027-04-18",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Serie A",
+   "titulo": "AC Milan vs Napoli",
+   "detalle": "San Siro",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ita.1-401875072",
+   "fecha": "2027-04-18",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Serie A",
+   "titulo": "Venezia vs Juventus",
+   "detalle": "Stadio Pier Luigi Penzo",
+   "prioridad": 2,
+   "motivos": [
+    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-por.1-401885226",
+   "fecha": "2027-04-18",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "Benfica vs C.D. Nacional",
+   "detalle": "Estádio da Luz",
+   "prioridad": 2,
+   "motivos": [
+    "Richard Ríos"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-por.1-401885224",
+   "fecha": "2027-04-18",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "FC Porto vs Santa Clara",
+   "detalle": "Estádio do Dragão",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas New Balance en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-por.1-401885223",
+   "fecha": "2027-04-18",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "Maritimo vs Sporting CP",
+   "detalle": "Estádio do Marítimo",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-tur.1-401888119",
+   "fecha": "2027-04-18",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Superliga de Turquía",
+   "titulo": "Samsunspor vs Galatasaray",
+   "detalle": "Samsun 19 Mayis Stadium",
+   "prioridad": 2,
+   "motivos": [
+    "Davinson Sánchez"
    ],
    "estado": "",
    "fuente": "ESPN"
