@@ -1,54 +1,8 @@
 {
- "actualizado": "2026-12-18T21:59:07.437Z",
+ "actualizado": "2026-12-19T05:12:42.450Z",
  "errores": [],
- "total": 519,
+ "total": 517,
  "eventos": [
-  {
-   "id": "espn-fifa.friendly-401921304",
-   "fecha": "2026-11-17",
-   "hora": "18:00",
-   "tipo": "seleccion",
-   "competencia": "Amistosos internacionales",
-   "titulo": "Chile vs Colombia",
-   "detalle": "Estadio Monumental David Arellano",
-   "prioridad": 3,
-   "motivos": [
-    "Selección Colombia (todas las categorías, masculina y femenina)"
-   ],
-   "estado": "Final: 0-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.copa-401933183",
-   "fecha": "2026-11-17",
-   "hora": "18:30",
-   "tipo": "partido",
-   "competencia": "Copa Colombia",
-   "titulo": "Atlético Nacional vs Once Caldas",
-   "detalle": "2nd Leg - Tied on aggregate - CAL win 4-3 on penalties · Atanasio Girardot",
-   "prioridad": 3,
-   "motivos": [
-    "James Rodríguez · Liga BetPlay"
-   ],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.copa-401933121",
-   "fecha": "2026-11-17",
-   "hora": "20:30",
-   "tipo": "partido",
-   "competencia": "Copa Colombia",
-   "titulo": "América de Cali vs Internacional de Bogotá",
-   "detalle": "2nd Leg - América de Cali win 3-2 on aggregate · Pascual Guerrero",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay",
-    "Liga BetPlay (colaboración Umbro)"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
   {
    "id": "m-sub17-mundial",
    "fecha": "2026-11-19",
@@ -4784,7 +4738,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Real Potosí vs Melgar",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Estadio Víctor Agustín Ugarte",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -4797,7 +4751,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Deportivo Recoleta vs Universidad Católica (Quito)",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Defensores del Chaco",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -4810,7 +4764,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Deportivo La Guaira vs Nacional",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Estadio Olímpico de la UCV",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -4988,7 +4942,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Melgar vs Real Potosí",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Monumental de la UNSA",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5046,7 +5000,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Universidad Católica (Quito) vs Deportivo Recoleta",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Olímpico Atahualpa",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5059,7 +5013,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Nacional vs Deportivo La Guaira",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Gran Parque Central",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5207,7 +5161,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Everton CD vs Santos",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Estadio Sausalito",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5220,7 +5174,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Independiente Rivadavia vs The Strongest",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Malvinas Argentinas (Mendoza)",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5272,7 +5226,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Coquimbo Unido vs América de Cali",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Estadio Francisco Sánchez Rumoroso",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -5287,7 +5241,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Aucas vs Montevideo City Torque",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Estadio Gonzalo Pozo Ripalda",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5300,7 +5254,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Sport Huancayo vs Atlético Nacional",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Estadio Huancayo",
    "prioridad": 3,
    "motivos": [
     "James Rodríguez · Liga BetPlay"
@@ -5536,7 +5490,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Santos vs Everton CD",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Estádio Vila Belmiro (Urbano Caldeira)",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5549,7 +5503,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "The Strongest vs Independiente Rivadavia",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Hernando Siles",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5668,7 +5622,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "América de Cali vs Coquimbo Unido",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Pascual Guerrero",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -5724,7 +5678,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Montevideo City Torque vs Aucas",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Centenario",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5776,7 +5730,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Atlético Nacional vs Sport Huancayo",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Atanasio Girardot",
    "prioridad": 3,
    "motivos": [
     "James Rodríguez · Liga BetPlay"
@@ -6013,7 +5967,7 @@
    "tipo": "partido",
    "competencia": "Copa Sudamericana",
    "titulo": "Academia Puerto Cabello vs Estudiantes de Mérida",
-   "detalle": "1st Leg · Estadio Misael Delgado",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Misael Delgado",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -6026,7 +5980,7 @@
    "tipo": "partido",
    "competencia": "Copa Sudamericana",
    "titulo": "Deportes Limache vs Ñublense",
-   "detalle": "1st Leg",
+   "detalle": "2nd Leg - Tied on aggregate",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -6039,7 +5993,7 @@
    "tipo": "partido",
    "competencia": "Copa Sudamericana",
    "titulo": "Once Caldas vs Independiente Medellín",
-   "detalle": "1st Leg · Palogrande",
+   "detalle": "2nd Leg - Tied on aggregate · Palogrande",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -6054,7 +6008,7 @@
    "tipo": "partido",
    "competencia": "Copa Sudamericana",
    "titulo": "Sportivo Trinidense vs Sportivo Ameliano",
-   "detalle": "1st Leg · Defensores del Chaco",
+   "detalle": "2nd Leg - Tied on aggregate · Defensores del Chaco",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -6067,7 +6021,7 @@
    "tipo": "partido",
    "competencia": "Copa Sudamericana",
    "titulo": "Liga de Quito vs Libertad (Ecuador)",
-   "detalle": "1st Leg · Rodrigo Paz Delgado",
+   "detalle": "2nd Leg - Tied on aggregate · Rodrigo Paz Delgado",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -7274,6 +7228,21 @@
    "prioridad": 1,
    "motivos": [
     "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-usa.1-401932409",
+   "fecha": "2027-04-17",
+   "hora": "19:00",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "Austin FC vs Sporting Kansas City",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
    ],
    "estado": "",
    "fuente": "ESPN"
