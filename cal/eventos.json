@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T12:07:37.650Z",
+ "actualizado": "2026-12-19T17:05:04.348Z",
  "errores": [],
  "total": 517,
  "eventos": [
@@ -2822,7 +2822,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 2-1",
    "fuente": "ESPN"
   },
   {
@@ -2837,7 +2837,7 @@
    "motivos": [
     "Davinson Sánchez"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -2852,7 +2852,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -5254,7 +5254,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Sport Huancayo vs Atlético Nacional",
-   "detalle": "1st Leg",
+   "detalle": "1st Leg · Estadio Huancayo",
    "prioridad": 3,
    "motivos": [
     "James Rodríguez · Liga BetPlay"
@@ -5730,7 +5730,7 @@
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Atlético Nacional vs Sport Huancayo",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Atanasio Girardot",
    "prioridad": 3,
    "motivos": [
     "James Rodríguez · Liga BetPlay"
