@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T21:18:41.959Z",
+ "actualizado": "2026-12-20T05:00:03.388Z",
  "errores": [],
  "total": 524,
  "eventos": [
@@ -2882,7 +2882,7 @@
    "motivos": [
     "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
    ],
-   "estado": "En juego",
+   "estado": "Final: 0-3",
    "fuente": "ESPN"
   },
   {
@@ -2892,12 +2892,12 @@
    "tipo": "partido",
    "competencia": "Copa Colombia",
    "titulo": "Once Caldas vs América de Cali",
-   "detalle": "2nd Leg - América de Cali lead 1-0 on aggregate · Palogrande",
+   "detalle": "2nd Leg - Tied on aggregate - CAL win 4-3 on penalties · Palogrande",
    "prioridad": 3,
    "motivos": [
     "Liga BetPlay"
    ],
-   "estado": "",
+   "estado": "Final: 1-0",
    "fuente": "ESPN"
   },
   {
