@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-22T10:13:58.368Z",
+ "actualizado": "2026-12-22T19:19:45.796Z",
  "errores": [],
- "total": 518,
+ "total": 534,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,109 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-fifa.world.u17-401873531",
-   "fecha": "2026-11-21",
-   "hora": "07:30",
-   "tipo": "seleccion",
-   "competencia": "Mundial Sub-17",
-   "titulo": "Japan U17 vs Colombia U17",
-   "detalle": "Aspire Zone Pitch 9",
-   "prioridad": 3,
-   "motivos": [
-    "Selección Colombia (todas las categorías, masculina y femenina)"
-   ],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-eng.1-401879233",
-   "fecha": "2026-11-21",
-   "hora": "07:30",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Manchester City vs Fulham",
-   "detalle": "Etihad Stadium",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-tur.1-401888245",
-   "fecha": "2026-11-21",
-   "hora": "08:00",
-   "tipo": "partido",
-   "competencia": "Superliga de Turquía",
-   "titulo": "Galatasaray vs Samsunspor",
-   "detalle": "Basaksehir Fatih Terim Stadium",
-   "prioridad": 2,
-   "motivos": [
-    "Davinson Sánchez"
-   ],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ger.1-401884731",
-   "fecha": "2026-11-21",
-   "hora": "09:30",
-   "tipo": "partido",
-   "competencia": "Bundesliga",
-   "titulo": "Borussia Mönchengladbach vs Borussia Dortmund",
-   "detalle": "BORUSSIA-PARK",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-eng.1-401879238",
-   "fecha": "2026-11-21",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "AFC Bournemouth vs Nottingham Forest",
-   "detalle": "Vitality Stadium",
-   "prioridad": 3,
-   "motivos": [
-    "Daniel Muñoz (muy cercano a la casa)"
-   ],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-eng.1-401879235",
-   "fecha": "2026-11-21",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Coventry City vs Crystal Palace",
-   "detalle": "Coventry Building Society Arena",
-   "prioridad": 2,
-   "motivos": [
-    "Jefferson Lerma"
-   ],
-   "estado": "Final: 3-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933733",
-   "fecha": "2026-11-21",
-   "hora": "14:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "New England Revolution vs Philadelphia Union",
-   "detalle": "NE leads series 1-0 · Gillette Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-esp.1-401882798",
@@ -3439,21 +3336,6 @@
    "fuente": "ESPN"
   },
   {
-   "id": "espn-eng.league_cup-401945378",
-   "fecha": "2027-01-12",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Carabao Cup",
-   "titulo": "Liverpool vs Crystal Palace",
-   "detalle": "1st Leg · Anfield",
-   "prioridad": 2,
-   "motivos": [
-    "Jefferson Lerma"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
    "id": "espn-ger.1-401884682",
    "fecha": "2027-01-13",
    "hora": "14:30",
@@ -3464,6 +3346,21 @@
    "prioridad": 3,
    "motivos": [
     "Luis Díaz (Lucho) / camisetas Adidas"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.league_cup-401945378",
+   "fecha": "2027-01-13",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Carabao Cup",
+   "titulo": "Liverpool vs Crystal Palace",
+   "detalle": "1st Leg · Anfield",
+   "prioridad": 2,
+   "motivos": [
+    "Jefferson Lerma"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -3999,6 +3896,149 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-col.1-401949706",
+   "fecha": "2027-01-23",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Águilas Doradas vs Deportes Tolima",
+   "detalle": "",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401949707",
+   "fecha": "2027-01-23",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Alianza FC vs Independiente Medellín",
+   "detalle": "",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401949708",
+   "fecha": "2027-01-23",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "América de Cali vs Deportivo Pereira",
+   "detalle": "",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401949725",
+   "fecha": "2027-01-23",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Atlético Bucaramanga vs Real Cartagena",
+   "detalle": "",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401949727",
+   "fecha": "2027-01-23",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Atlético Nacional vs Internacional de Bogotá",
+   "detalle": "",
+   "prioridad": 3,
+   "motivos": [
+    "James Rodríguez · Liga BetPlay",
+    "Liga BetPlay (colaboración Umbro)"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401949709",
+   "fecha": "2027-01-23",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Deportes Quindío vs Llaneros FC",
+   "detalle": "",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401949704",
+   "fecha": "2027-01-23",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Deportivo Pasto vs Cúcuta Deportivo",
+   "detalle": "",
+   "prioridad": 3,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401949729",
+   "fecha": "2027-01-23",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Fortaleza CEIF vs Deportivo Cali",
+   "detalle": "",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401949728",
+   "fecha": "2027-01-23",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Independiente Santa Fe vs Atlético Junior",
+   "detalle": "",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-col.1-401949726",
+   "fecha": "2027-01-23",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga BetPlay",
+   "titulo": "Once Caldas vs Millonarios",
+   "detalle": "",
+   "prioridad": 3,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.1-401879164",
    "fecha": "2027-01-23",
    "hora": "15:00",
@@ -4129,6 +4169,36 @@
    "prioridad": 2,
    "motivos": [
     "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949773",
+   "fecha": "2027-01-24",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Estudiantes de La Plata vs Boca Juniors",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949752",
+   "fecha": "2027-01-24",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Unión (Santa Fe) vs Belgrano (Córdoba)",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -4616,31 +4686,31 @@
    "fuente": "ESPN"
   },
   {
-   "id": "espn-eng.league_cup-401945376",
-   "fecha": "2027-02-02",
+   "id": "espn-arg.1-401949763",
+   "fecha": "2027-01-31",
    "hora": "15:00",
    "tipo": "partido",
-   "competencia": "Carabao Cup",
-   "titulo": "Crystal Palace vs Liverpool",
-   "detalle": "2nd Leg - Tied on aggregate · Selhurst Park",
-   "prioridad": 2,
+   "competencia": "Liga de Argentina",
+   "titulo": "Boca Juniors vs Talleres (Córdoba)",
+   "detalle": "",
+   "prioridad": 1,
    "motivos": [
-    "Jefferson Lerma"
+    "Camisetas Adidas en inventario"
    ],
    "estado": "",
    "fuente": "ESPN"
   },
   {
-   "id": "espn-eng.league_cup-401945377",
-   "fecha": "2027-02-02",
+   "id": "espn-arg.1-401949795",
+   "fecha": "2027-01-31",
    "hora": "15:00",
    "tipo": "partido",
-   "competencia": "Carabao Cup",
-   "titulo": "Manchester City vs Everton",
-   "detalle": "2nd Leg - Tied on aggregate · Etihad Stadium",
-   "prioridad": 1,
+   "competencia": "Liga de Argentina",
+   "titulo": "San Lorenzo vs Unión (Santa Fe)",
+   "detalle": "",
+   "prioridad": 2,
    "motivos": [
-    "Camisetas Puma en inventario"
+    "Liga BetPlay"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -4659,6 +4729,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-eng.league_cup-401945376",
+   "fecha": "2027-02-03",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Carabao Cup",
+   "titulo": "Crystal Palace vs Liverpool",
+   "detalle": "2nd Leg - Tied on aggregate · Selhurst Park",
+   "prioridad": 2,
+   "motivos": [
+    "Jefferson Lerma"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-conmebol.libertadores-401945572",
    "fecha": "2027-02-03",
    "hora": "19:00",
@@ -4668,6 +4753,21 @@
    "detalle": "1st Leg · Defensores del Chaco",
    "prioridad": 1,
    "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.league_cup-401945377",
+   "fecha": "2027-02-04",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Carabao Cup",
+   "titulo": "Manchester City vs Everton",
+   "detalle": "2nd Leg - Tied on aggregate · Etihad Stadium",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
    "estado": "",
    "fuente": "ESPN"
   },
@@ -4700,21 +4800,6 @@
    "fuente": "ESPN"
   },
   {
-   "id": "espn-eng.1-401879150",
-   "fecha": "2027-02-06",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Fulham vs Manchester City",
-   "detalle": "Craven Cottage",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
    "id": "espn-eng.1-401879147",
    "fecha": "2027-02-06",
    "hora": "10:00",
@@ -4725,6 +4810,21 @@
    "prioridad": 3,
    "motivos": [
     "Daniel Muñoz (muy cercano a la casa)"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.1-401879150",
+   "fecha": "2027-02-07",
+   "hora": "09:00",
+   "tipo": "partido",
+   "competencia": "Premier League",
+   "titulo": "Fulham vs Manchester City",
+   "detalle": "Craven Cottage",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -4850,6 +4950,51 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-arg.1-401949776",
+   "fecha": "2027-02-07",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Boca Juniors vs San Lorenzo",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949797",
+   "fecha": "2027-02-07",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Unión (Santa Fe) vs Barracas Central",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.1-401878708",
+   "fecha": "2027-02-09",
+   "hora": "14:30",
+   "tipo": "partido",
+   "competencia": "Premier League",
+   "titulo": "Crystal Palace vs Brentford",
+   "detalle": "Selhurst Park",
+   "prioridad": 2,
+   "motivos": [
+    "Jefferson Lerma"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-conmebol.libertadores-401945570",
    "fecha": "2027-02-09",
    "hora": "19:30",
@@ -4863,24 +5008,9 @@
    "fuente": "ESPN"
   },
   {
-   "id": "espn-eng.1-401878708",
-   "fecha": "2027-02-10",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Crystal Palace vs Brentford",
-   "detalle": "Selhurst Park",
-   "prioridad": 2,
-   "motivos": [
-    "Jefferson Lerma"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
    "id": "espn-eng.1-401879144",
    "fecha": "2027-02-10",
-   "hora": "15:00",
+   "hora": "14:30",
    "tipo": "partido",
    "competencia": "Premier League",
    "titulo": "Fulham vs Nottingham Forest",
@@ -4895,7 +5025,7 @@
   {
    "id": "espn-eng.1-401879140",
    "fecha": "2027-02-10",
-   "hora": "15:00",
+   "hora": "15:15",
    "tipo": "partido",
    "competencia": "Premier League",
    "titulo": "Tottenham Hotspur vs Manchester City",
@@ -5069,6 +5199,36 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-arg.1-401949807",
+   "fecha": "2027-02-14",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Barracas Central vs Boca Juniors",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949754",
+   "fecha": "2027-02-14",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Defensa y Justicia vs Unión (Santa Fe)",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-conmebol.libertadores-401945589",
    "fecha": "2027-02-16",
    "hora": "19:30",
@@ -5224,7 +5384,7 @@
   {
    "id": "espn-eng.1-401879135",
    "fecha": "2027-02-20",
-   "hora": "10:00",
+   "hora": "12:30",
    "tipo": "partido",
    "competencia": "Premier League",
    "titulo": "Manchester City vs Newcastle United",
@@ -5232,21 +5392,6 @@
    "prioridad": 1,
    "motivos": [
     "Camisetas Puma en inventario"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-eng.1-401879134",
-   "fecha": "2027-02-20",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Nottingham Forest vs Manchester United",
-   "detalle": "The City Ground",
-   "prioridad": 3,
-   "motivos": [
-    "Daniel Muñoz (muy cercano a la casa)"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -5262,6 +5407,21 @@
    "prioridad": 2,
    "motivos": [
     "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.1-401879134",
+   "fecha": "2027-02-21",
+   "hora": "11:30",
+   "tipo": "partido",
+   "competencia": "Premier League",
+   "titulo": "Nottingham Forest vs Manchester United",
+   "detalle": "The City Ground",
+   "prioridad": 3,
+   "motivos": [
+    "Daniel Muñoz (muy cercano a la casa)"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -5367,6 +5527,36 @@
    "prioridad": 2,
    "motivos": [
     "Davinson Sánchez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401950029",
+   "fecha": "2027-02-21",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Sarmiento (Junín) vs Boca Juniors",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949791",
+   "fecha": "2027-02-21",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Unión (Santa Fe) vs Central Córdoba (Santiago del Estero)",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -5694,6 +5884,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-eng.1-401878698",
+   "fecha": "2027-02-27",
+   "hora": "07:30",
+   "tipo": "partido",
+   "competencia": "Premier League",
+   "titulo": "Hull City vs Manchester City",
+   "detalle": "The MKM Stadium",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.1-401878701",
    "fecha": "2027-02-27",
    "hora": "10:00",
@@ -5719,21 +5924,6 @@
    "prioridad": 3,
    "motivos": [
     "Daniel Muñoz (muy cercano a la casa)"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-eng.1-401878698",
-   "fecha": "2027-02-27",
-   "hora": "10:00",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Hull City vs Manchester City",
-   "detalle": "The MKM Stadium",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -5870,6 +6060,36 @@
    "prioridad": 2,
    "motivos": [
     "Davinson Sánchez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949855",
+   "fecha": "2027-02-28",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Boca Juniors vs Atlético Tucumán",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949823",
+   "fecha": "2027-02-28",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Newell's Old Boys vs Unión (Santa Fe)",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -7262,6 +7482,21 @@
    "prioridad": 2,
    "motivos": [
     "Davinson Sánchez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-esp.1-401882600",
+   "fecha": "2027-04-21",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "LaLiga",
+   "titulo": "Real Madrid vs Elche",
+   "detalle": "Santiago Bernabéu",
+   "prioridad": 2,
+   "motivos": [
+    "Camiseta James 14/15"
    ],
    "estado": "",
    "fuente": "ESPN"
