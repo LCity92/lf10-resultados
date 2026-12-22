@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-21T15:21:25.910Z",
+ "actualizado": "2026-12-22T00:36:31.802Z",
  "errores": [],
- "total": 522,
+ "total": 519,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,51 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-ger.1-401884736",
-   "fecha": "2026-11-20",
-   "hora": "14:30",
-   "tipo": "partido",
-   "competencia": "Bundesliga",
-   "titulo": "Bayern Munich vs FC Cologne",
-   "detalle": "Allianz Arena",
-   "prioridad": 3,
-   "motivos": [
-    "Luis Díaz (Lucho) / camisetas Adidas"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401934708",
-   "fecha": "2026-11-20",
-   "hora": "16:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Independiente Medellín vs Independiente Santa Fe",
-   "detalle": "Atanasio Girardot",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401934690",
-   "fecha": "2026-11-20",
-   "hora": "18:35",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Atlético Bucaramanga vs América de Cali",
-   "detalle": "Estadio Alfonso López",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-col.1-401934707",
@@ -2931,7 +2886,7 @@
    "motivos": [
     "Richard Ríos"
    ],
-   "estado": "",
+   "estado": "Final: 2-5",
    "fuente": "ESPN"
   },
   {
@@ -2946,7 +2901,7 @@
    "motivos": [
     "Camisetas New Balance en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 3-4",
    "fuente": "ESPN"
   },
   {
