@@ -1,16 +1,112 @@
 {
- "actualizado": "2026-12-22T00:36:31.802Z",
- "errores": [
-  "Noticias Selección Colombia Sub-17: HTTP 429 <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b",
-  "Noticias Selección femenina juvenil: HTTP 429 <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> body { font-family: verdana, arial, sans-serif; b"
- ],
- "total": 249,
+ "actualizado": "2026-12-22T10:13:58.368Z",
+ "errores": [],
+ "total": 261,
  "noticias": [
+  {
+   "titulo": "Galatasaray busca a Lautaro Rivero, central de River Plate",
+   "medio": "Tu Futbolero",
+   "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTjl6N0dHeFdIN293eDdEbW5kNHZjQk5UdEIxYjNWTVJWQXhpWERZTkFnbU5MdEpIMHBpR3lPcjR1N2kwamVqVU1KZG1hSEdDLU4yaHZ5ZTBhdEI1SFJ0aldCZHludnpqNTBYc0JVNjB1Nlc3TXo3TWRmLWxiSm1tOHR1Y3djSUtHbFVfeGMwZUVfLU5idEFrZlpSMjJIV0dUbUlZeQ?oc=5",
+   "fecha": "2026-12-22T08:14:49.000Z",
+   "etiquetas": [
+    "Davinson Sánchez"
+   ],
+   "fichaje": false,
+   "prioridad": false
+  },
+  {
+   "titulo": "🎰 “No definen la identidad de nuestra institución”: Tepatitlán FC dio su postura ante las sanciones emitidas por la FMF relacionadas con manipulación de partidos y apuestas \n\nhttps://mile.io/4ku5jqM",
+   "medio": "Facebook",
+   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOenBzOWREaUJ5dkRoMmk4OHJ3UWpncU11b1VZLWM4X1RQR3NzeHFicHJLbzhhUGNyTW93R0J3dndURVJrNWhIdUgxLWdVV0dreW4wYmdLTGlFZ1FVZWUwZWhOR0YwSGxvS3RmV0J0Y0c4dHZzdEo3NXNtT2p0UlVLdUowOGExdmFjRmFYeURvSnhjZHlTVkd4UmJzU3JQbXlnblp3TWlXZ2FEQzhqdXJQeDdHVzBJLWRxUDI2MUVGaWZSV0hzYkZMSDFaU21EemZRc0FGSjN6c0RMUWQwNWRqdklHdGtIZjRrRUE?oc=5",
+   "fecha": "2026-12-22T05:08:41.000Z",
+   "etiquetas": [
+    "Mayra Ramírez"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
+   "titulo": "¿Radamel Falcao podría regresar a Millonarios para disputar la Liga BetPlay 2027-I?",
+   "medio": "Futbolred",
+   "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTHMyczhCdnQtb3pxTHJFRHBmMGJWZ1BwVmt3cXY1cmNpbjNqLVJrMHMyTkhTZzFta01MVGRvbkp4TWZIcldpQmpSaW9GWUpwQ1dVLVduaDRmZDgzN2RaV3FtLU91NXB1SHhxRHRnZVpiV1NPMDhVWmtvamtmMmQ1aVVrMUYyNVJNd2JaLWNaVVJkVFFwUDhUUW5MZU1tNWlXNXhIMUw2VHRzLVVuczQ4RGlZVURNRktvR3lPaTVSYnZpY3dfUjN3X3hfZkQyRzhXYWk5NmxjNEVqQ21WSWfSAeMBQVVfeXFMTVNyNXdIWjZxZ3M0azhFdzZnckhzZUFpdWpkTTkwZUpnWGlaODZaYTZxMUdweVpnaE9MeWFDNGdvMTlDbGRaSXpRcEZYVW40QmFYSnZNVXlBRFVtVmdGWGFOLTNZVC1Dd3paT2p4TzlndTZVbGpIekhvbWxCVTRGNTZCM1V3WHo4R01HVE5nazZScnh4c0tQZ0M1UXA4RDdMWWViTThsVXpEUDA4Y3BLRm4tTXJQOWhweWNZQm1va0tHQmZpR1NjbWRhZ2FxeTZURVNGWUktRFd3OW9vcVdpWFlFZTA?oc=5",
+   "fecha": "2026-12-22T04:14:42.000Z",
+   "etiquetas": [
+    "Radamel Falcao"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
+   "titulo": "Richard Ríos sonríe en Arabia Saudita; volvió de la lesión con Al Ittihad, y de una titular",
+   "medio": "Noticias Caracol",
+   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaHVidmlUX3JVbE1FQXlRXzZyN2xRdGpLRmk2U0NwVHR2NUp1ZFpoOVNGbXFzUnBTMVdFOW90ajZld3Q2NkxTSEpacjA3VEdjbldKdWszalQ3a0Z4ekZFZDJJTDM0QXpnTXk2c2dTZ0JvcWt5OVBHbVJBREdJWU1xbnk1NUYyWGhQVW9NTjZRdTBPM2QxcEJGVUFvR1hKT00xNTBQdnNGYzBMQVFNc2JfcXduTndYRGd2cm1TQV9KWUlIX3p0NWlKZnlZZnoycHRQZlhOVlVhVHRHZF85U2t3NktScnFzZmNGRGUzcmxwdmxkSXhvYkhn0gGEAkFVX3lxTE1Vam5kNC1zQV9laVpPNkQ1aVBFZF9oRzVNTmFHRmVLWmd0UGpEMEVZMVhpc3A2NkNvM1VHNHp4d29BR25rSFNYM2pxTFRNWG8zX3BiX1NiS1ptMVdBTUFnM2w3SWhsclkyMnRQRzllMmMzcGc0R1hhTkRVZnhsXzFEMkZTdXFBbGNzTFFUUnFqRzFTVXZtVkRXcmhndEg4TTI2LThIaEItMmxhdjJqYXc2b3JSYkJiUHB5UGgycmdfZDNPa3p5bmg3ZzgwSEQ1bmZHMDB0TFl3c1ZRS004WjJiM29uSURZWThpVEM0blRNcldfTWxwNlMxcjNVQUJBREJUcUhi?oc=5",
+   "fecha": "2026-12-22T02:42:45.000Z",
+   "etiquetas": [
+    "Richard Ríos"
+   ],
+   "fichaje": false,
+   "prioridad": false
+  },
+  {
+   "titulo": "Julián Quiñones, artífice del primer gol mundialista, deseaba jugar por Colombia",
+   "medio": "Uruguay Al Día",
+   "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbHNyb2pVQWljMVJwWDlKYl8zeUVYZDdkNnpGeE04N19LWm80MVRNMllFaWZCU2pqWWdqUlUtNlZUaDVBdzkybGlxYXlXMFVPUTZYZFkteDlFZHdvdm1iTDVLTGIwYi1OZjNLbnpOSkFvckNJb0NQenhiTXlKTDZONHdLSzF0SDNyWmdFLWdVU25mZFZ4dmF5NE84SDUzV3JhUjFxNjNjZnEyU2s?oc=5",
+   "fecha": "2026-12-22T02:04:46.000Z",
+   "etiquetas": [
+    "Selección Colombia Sub-20"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
+   "titulo": "Exparticipante de La casa de los famosos reveló que se besó con James Rodríguez",
+   "medio": "Alerta",
+   "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMTVXRWVtZGpUT1pSTURoNlE4WjlVTzFSRjVvOHBKY0xxRmxQZ1FwVGlUbXRVZEIzanlObm5Bb2JRdXRFc21UVnp5ZV9iNEM1WHMtMGQ0ZDVmNzVSZHRwc3VaQnNNNVUzaldMTkVqZ3pOamRFSmF6MG42Vm95VmJrSDNVa0pxT2NrOEhQbnU4Z284QlhPaGhxZ1RKbnhlWnfSAZ8BQVVfeXFMT2wtM0hfQzM5RnQtaW16QkRLTTFqal81Z2VtU3hkUTJfZHRpOTFIWVlWbXk1WWpCR0REZVdMYWQzNlE2Vy1pTXNwSmk3OXpkRUZJbHlHLWZUY0FvY3NwNnhGakhOeVI2YU01SXFnN2JyVVFwQjJBN21xZ3E1Vy1Sdm1tZF9fenZDZ2NOLTdJX2lJTVp3N0dSZXBUOTNLUklZ?oc=5",
+   "fecha": "2026-12-22T01:52:24.000Z",
+   "etiquetas": [
+    "Richard Ríos"
+   ],
+   "fichaje": false,
+   "prioridad": false
+  },
+  {
+   "titulo": "Luis Díaz, en modo reflexivo durante sus vacaciones en Colombia: “Siempre quiero que me recuerden por la buena persona que soy”",
+   "medio": "Infobae",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVlIzZUpSdS1nR3RxeENBcE15cXVXanA1cElEMnBVenQ2R0d3akUwV0VaUUFrRlY3ek82NFJ4eldzRVlfMFdielo1UldDb1FtQ3ZHeFJjRHBEX2RBNVZDS0tDNWF5WmM3UVpCMWt0azMxZlhYZnQ1Yjh4VUlnckF0cTJIbDBIN3Excl9ibXIwc2hCSGJBYWEtOWZ3TzNYZldlaVlnUnpVbmtOeTctNzdOZnRRdGxVMjJVVUVYZXJXb1RjdWZDSDFhTWhuckRQVnJtcnplM1prdFgxY0tOTGo2Y2prVGV0VGJUclNTUWhjV2lpcnI1d2ZyTWVqRmRuX0c5bTR0TzdNMVfSAaMCQVVfeXFMT0szRC1LMmRfYVhPZ0hSeFZFM0hlSWRyTU5mQi1ZYjcyTjdZVldFTWgwR2VJamF3c2NKNXFWT3lrTVdFa3lkakJPN1gyQWh1elo0dkdDNURZU2lTemg5dlUwUTNXMl9uanQ0WE01dzJESkx3cWFlMnU4MGcxUFFlN0ZNSXJJeFY1M1BsSjJhM3BwSVMtX0dMNG9Ib2E1TFFxZ3NTOFF2V1hXNjF4NHJ3Y3o5eHB1bi1kU1ZFZWdVdGVhOUZqMnJjSGlYR3RRSUkxeVVnanZjUzhmdVU2MHM3anNmQXh5cDhzczYySzAyYXZvSU80dHROX1VXTlN0UUhieTRfUHBYOHNkd0hiM003Rm5xUVBBdmd3aHE1azJQZk1pc3c0?oc=5",
+   "fecha": "2026-12-22T01:28:00.000Z",
+   "etiquetas": [
+    "Luis Díaz"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
+   "titulo": "Jhon Durán, lesionado: el colombiano se perdió el partido de Benfica contra Rio Ave",
+   "medio": "El Espectador",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaEk5bWpVVWhudzUwOWJLb19KN1lOWDMzbnJuZThXbzlUOFEwLS1CLXRObk1PY3d4NWdFUkR5UFB0RGY4TmVTczhZMENlT1BuTWhwWS1zTjlFNWlGOThIMjRtaGJFSFRjR3NYN2gydUNCbE5TSmlxU2pzcFVjMXFSMVRKVDhabWtFc0NLSGd1bHQtTFpGNk9oM2dnMXlvR3lhWFRrbjRlNHNUSTNzUU5sa3E1b1RGOTVlUTQwR1JISXVpWmxpTUJnSXkyWGRYYzhX0gHkAUFVX3lxTFA0b1lqaHpEOWtFSGYyZzRsNklJV2VSR3pKUXgzNlhqS0pxaGxxY1owVE12c25wSHVPWWhCaHZDNzc0V1dUbjNFM2QySURuTlNCQ3RLSy0xbks0VmlmeGs1UWpKYV85WUJQOFNYSGFkVHdvVlZDX1FReVVhU2E2dTJxVHlxQjRyUWZwREhaUFlNclgzMVlkVVE2MkxQLTZoSU16SXlnYnRTMjRobTZ0R2pucGUwVENSWmNoNTB5eE1KcURrX2FmLWNtZXkzLWNIa2NpaFpxMmhFRGtGbUFvT0pvdWN0UA?oc=5",
+   "fecha": "2026-12-22T00:43:00.000Z",
+   "etiquetas": [
+    "Jhon Durán"
+   ],
+   "fichaje": false,
+   "prioridad": false
+  },
+  {
+   "titulo": "Dayro Moreno, campeón con Once Caldas, habló del momento en el que estuvo cerca de fichar por el Real Madrid: “Siempre quise ir”",
+   "medio": "Infobae",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQd1oxYWhwRjhoMnJPX2xEYnFULVRFU0diYTBxRnZHem1XdXZrTHRtRG40ajJMNi03Yl9rRG1YRUkxMDNlcVBzUHBDV1E2UjlPZWFRa0hJOFRjMTFXb0wzNS05RUZkcGZaNEZQeG1CczlaNUxpMS1XUnJxTDR1V2F4ZUNqQmJIbjFlVlJkSTFZRG82dktWWTg2ZWh5dHZFQ05qS1BiVTNIWmJtUmZERGFodlBsR1JOZDZEQVVhTVJNVnk5SW5FbEhTR2FFcWJSbFBoMVVuNDFtR3NnWHZnbzd5azBwOHo2NVBMYWFucmpfdXN0cVhMbWJYcmpiOGp1c0hxcVJjamRtVFTSAaMCQVVfeXFMTTVKcnZqMEpnNlNqRmZUSUtYMWhKT09rblRYV3dKRmRKSElPTDZoOUl0N3czNmwtdUlHcWRTZW5Tb0EyTzlYUU5WOU5qRVFzazlxSnpvcDFFanVCWDRiVTNmYTh0WmllLVZ5N1ZIcE83dkRDdEVxUlhTS1oxdTB5WWRwdHp0Y0IyOXp6RF8taDR0azQ2WEVNdk5ibTJ6RE1HQ3VxbHpfZnhpQmJHM0tOYXR0VlEzM0lmRm9xNmpJMmVUVjdMVS01TmhYTWpTSGFSLVBYalEzay1BLWlwN2FvZnJnc21wal9DSVFMbVdDb0dQVG56aW9CLURMakRmakxBUVFhYlN1RDl5bGJoZENIcFJpOUdfaEN0OEhlTFh6MkhzQklZ?oc=5",
+   "fecha": "2026-12-22T00:37:00.000Z",
+   "etiquetas": [
+    "Selección Colombia Sub-20"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
   {
    "titulo": "Jhon Durán se volvió a lesionar y es baja para el Benfica de Portugal: este sería su tiempo por fuera de las canchas",
    "medio": "Infobae",
    "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWDRkWHdLNmN5aUdwQ2dBN3VHMFo3SVVwajFEOWF2NFVoZVdTcUg1WU45T2dQUTgtZ2l1VWIxQzZibnFXdjRKeHlTMW5nYlpNeVJNaU1Qbko3cnlBRWJrWVplN1htTXJoWHlfTVVGa3pTUkw2WFI0a0xnTlRJWHJjRmVBZlRMUVNGcE9rSF9FWkZRUjJTOEpjZTNWTDBwbWV3QTZfYlVUSVd0Nkl2OFpwbkd6WWFNcDlTakRYMjdKTk9DUVdnRlR4MGVBMzJIVzVUM2swWEVaa3h6MjgzUHViSXVJOW00NmlUUlI3N0liR3gyZGh5UVdCdnlUclJ1UdIBmAJBVV95cUxONUp2S1pVS2lGS3dFaTJRbGVkVzU4NEt1XzFYVjVxX0VEX3MyZ0hKZDRyVUx6QWk2VFRmaHBvS0Znam1wci1LZzV4bzJFak9wQzlqVmhMV3hYSWo1VkVmWkd1OTJYTGVubUtnelJKNVJSRXd6Q2ZhLUE2d2puLTdmenY0b0M2TEt4TjR6R01DOVJvWlVOamw3V1RnQ09MMGc4T25nTmF5czVRUHdmakd0SEkySVFuWXZwcEc2bnRrVVlVQ01BeVM4ZEVyMVdJUE54TEliUE41OWNVcnBURHI1OFU0NHdkTkFKTXoxYVVTVllvZU5jdUFLTGw2enBNQkRKMU5XN1ZpUkNkNVRiTFNsQ3JSenBSYm1Q?oc=5",
-   "fecha": "2026-12-22T00:22:00.000Z",
+   "fecha": "2026-12-22T00:30:00.000Z",
    "etiquetas": [
     "Jhon Durán"
    ],
@@ -29,6 +125,17 @@
    "prioridad": true
   },
   {
+   "titulo": "Atlético Nacional y Millonarios van por el mismo jugador colombiano para 2027",
+   "medio": "Bolavip",
+   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUQ3dGs1MjJfS0RCc1FkWXoyYjAyR2ROMm8wMTdIRUlLVURsTENRMnZGaFVQV3ZvVzNaUFBxTjI3cEE5eldQckpUWUNfWXNwQ09GMmFISkFMSHViMkdzU2E3NktqU3kxQUlobk5RU05hTXg1elVtMnh3M3NHNnAwWl9mZEczU29FOW45U1ZvNkJTbDZQT1JrX1dQWElZLTV4dUVuaHZSQVBVeUZzeDh2SGF2TdIBuAFBVV95cUxOWHNlX1hicXFXbXZ4ODZCMEN1VjN3cEwxMENfMV9neTVZblR5WXpkN0xrdUYxWE4tYW1INTVsbEppcEd4ZjBROUYtcEc4Qk0tRzR0bVNuQmE0RmFBZ1FkekQ5RUN0VllicHdQdUppTlMyYk9tMVRWS1dPSDRPVUUtNU04Rjl1bk9TbXE3WnlVYXBHdUpLWHZFejVUUmhPemIzbkMxaHBFRjJnbUJKdFJZajIxZ3ljUHBB?oc=5",
+   "fecha": "2026-12-22T00:04:41.000Z",
+   "etiquetas": [
+    "Fichajes colombianos"
+   ],
+   "fichaje": true,
+   "prioridad": false
+  },
+  {
    "titulo": "Cierre de 2026 glorioso: los colombianos que fueron campeones",
    "medio": "Futbolred",
    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaE92aDFJbTZwbG5sWVJ3S25ZQTdTSUdQY0xfNGtRcWhwekVhMTNpeEYwRmpKLVFEMmhlVXQzRnJsZGM3TEo0SXFFOEpyVlJOT0hxQjd5aFV5bW1aNnEyMEh4aWs4d29Cay11LWV4SU9oYm9mY29mdjZUT1MzYnp6TWZ0WDRsWGxPMWd4emlfU3BUNURndlZzWGpGQ2YwM0kweXZJT05BR1BsMWNOSjZCUzZwOWFZT3otWUMtZldCUVJmMklQUXgw0gHMAUFVX3lxTE1aajBQOWhrejZpSUdkQ0NhZ0ZIMDBuZk8zQ0FGTmJqblcwdjg5cnJnZ0VvRWxUcFFfNzh1MGRKcjdQbUpFUFlId09ZVTJsa3AySW41ZVByN0lXZzJXWTBKY1N5WFhrNkt2dU1QWTctTXV3cU5uSjJSTzh2eFBQWFdjdkZZQUczMV9kWVVkOHVmWlItZ0tzU09TQ3VTSTZkb3E5MzAwR2xRMlpBVms1RGdrUnBlNkY4WTBTSklHaHBUdzhVUXJlOFRZaFVLQw?oc=5",
@@ -38,6 +145,28 @@
    ],
    "fichaje": false,
    "prioridad": false
+  },
+  {
+   "titulo": "Calendario de la Liga BetPlay 2027-I: el primer partido de la fecha 1",
+   "medio": "Colombia.com",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDNKQlJmd2ZGMnlaRk5lTzlZM0IxenozSUY1SWJSZDBCUDFzZDIybXpPOEFHb09VUkxGYUwyTTZtTDd3aXdYSTlVMlRCeDc1ck84VmJvU3FHM2lMbFBJd3JJNUI1eXE1TGNhc2dZRmkzU2YxcGplMjRkakF0c0hOMERpZnJLZ0xHRFBNRHBybW13cG5EdGNFN3BRNm81Z3I5VDJXZ210VFlDdzVUa3kzY3NLMXg?oc=5",
+   "fecha": "2026-12-21T23:46:24.000Z",
+   "etiquetas": [
+    "Liga BetPlay"
+   ],
+   "fichaje": false,
+   "prioridad": false
+  },
+  {
+   "titulo": "BetPlay apoya el fútbol colombiano desde el semillero hasta la selección",
+   "medio": "Revista PYM",
+   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTzh1ZFl4cWZ0QjhQMHpPb2RHNF9aUEd0bEJqTUtRS1Y1T0dBdjgwbFlQS3dpaTRhdlFTYjNndVhBRGd5LXN1Ymw0UFR0dzB5c1dtcnNqWWdPNmxIaFRVREtNeXI2RnJoR2VEVkdpaVEtdWpHTW5zNkpuX3RhUW82eXljWW1qeXY3WFRzNVY0MVZqNEduVGhMLXlLS3FrQ2hpNWJJN1FYUHZ5ak1INWFGVFMxWXIyX1BNQVU2cXhGbk4xSFZpbHRF0gHHAUFVX3lxTE53dDlKRFVtTW1zMGJlWUtvS1JEQWZQQnh5UHR4Y1NZR2c5RzVHTWhYSHdrZnFiZzRpbDd1dG5MU2pTdzVsYTc5NnF1NXU5cG5GWHpVTFA3WDNkRVVCVTF5cVdRcG91X3hjLWRxd1dtRGJodWhyWWttakEteDA4cUVpY3VXMzI3T2VpTmxFVkRaZ3B0WUxnYlNVNGJBRnNUTTdDMWo3YnY1Y2QzX3dBZGNGeGVnX2xZWFRzQ1ZDdVpiOU9Mdmc3Vlk?oc=5",
+   "fecha": "2026-12-21T23:37:30.000Z",
+   "etiquetas": [
+    "Selección Colombia"
+   ],
+   "fichaje": false,
+   "prioridad": true
   },
   {
    "titulo": "Roger Martínez volvió a marcar en Arabia Saudita: anotó ante el equipo de Richard Ríos",
@@ -51,6 +180,17 @@
    "prioridad": false
   },
   {
+   "titulo": "Fundación Promigas y la Fundación Luis Díaz “Sembrando Esperanza” hicieron una alianza",
+   "medio": "LaRepublica.co",
+   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVXdmTlFMZ3RJcTU5VnZDVFZYYUZ2OW5QUTZldnZ3U1NKVTFyQ2E4bThxcEVCMmVsOWdNeGpYQkxZRWR6S0pwYmxHdUl2STF5UTd6MGJ2SUlhUl9hOFUtYm9oRTVINjZWamt5S3R3YjhPa0J2MXJEcGxaNWR6ZFk0NnNHazNrWE5qY19zMmpkNGlIRWZIbnVHU1ZFWUtxdjFWMmw00gGjAUFVX3lxTE1tRnh4SzJLOFVfZDhXNF9xLXJQMHE4Tmt5aDQzNWRaNGJvZ0UxaUtNWlVsb1hCeG9lQTIyaTBEVTV3aldST3RTenFoM3NPc2dfdkJ0WHhSNEJkYWJUQW5tbjM0SVZNZGNTUUdyLTBsME41LTNUcUl4U2RXUmdmSzRyb2hDdjFxYTc5UGJfMmtxN1hIQXlNS01jeFJHZWlhWTFNczA?oc=5",
+   "fecha": "2026-12-21T23:12:02.000Z",
+   "etiquetas": [
+    "Luis Díaz"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
    "titulo": "Nueva ausencia de Jhon Durán con Benfica; en Portugal dieron a conocer los motivos",
    "medio": "Noticias Caracol",
    "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOa1VQUnRJWlJIN182YTNpZzlwUVhldEVKdGpmMmkzS2NmaEcxTkl2Y3VGd3l4UXhRbGhFVVlMbjBsbHItRDdsNFpKMzhaQkFaT09lck9kT0tQbEFiUmxtaC13S2tEMXVYVXR4VUs5aE9ybHBNT1lTbFE4cVp5UW96Z0NWcEFzaTBodzZreFlFVXlzTUdvYWhFX2NXVGc2SWlLMHl0a21laVlDRkZleXpoMDRvcjNDRnBlaGRHVWdnSWNaa3VaQjk1UU52Tnp2cmp4ODZ4MWJDakYyTU1iSmhDYUZya3BBVl9qdnluVdIB-gFBVV95cUxOTVdXZ3VXSDZHYXlMcERNQ2JFTDktYm9DQnU2SGt6LVphVkdMbE5CV0g1LUpFakRnbmVDVDVHM216NGhBeFJ1ZVpoVjdtNDFQR29UUnRjZWNVTlBHM3daSm9FVnkyd0NHRms5b194WTJBUGJaUXU1RS1PcXIyS0luV2xfcTZjLWZEV2o4NVppdHdyRXpFd0xUVG9EOWF5bnJGRnc2bzlZTkQxMjVObkR5NWM5QzNYTWRrVVNQd2dxQW11NFkyLTJEbnlUZ1VQX3pfTkltMldGWEdGenh6U2J5RnZTREN5UVViZGFMaXhCamh6b1UzWDV6Tzd3?oc=5",
@@ -62,12 +202,23 @@
    "prioridad": false
   },
   {
-   "titulo": "Partidos Hoy: Horarios y canales del Fútbol por TV en Colombia",
-   "medio": "Colombia.com",
-   "enlace": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yT3UyOWhSY2syMF9RNWFUdkVsM3Fha1dmd2dmTDctUEpaSWdEZG5XcG9NcG50TlFRTXVTMlBxTU5FdVotdnpjbzVhLUNCNFAtZEp6d292Q3U?oc=5",
-   "fecha": "2026-12-21T22:47:41.000Z",
+   "titulo": "Luis Díaz se reunió con niños wayuu en La Guajira: delantero de la Selección se unió a proyecto que busca impulsar sueños de 200 menores con el fútbol",
+   "medio": "El Tiempo",
+   "enlace": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOTm05SHo2aXVwXzBSM1VvUnRZTVI1NTkwMWdDQVd3Q0JkNk1nRjQ0WWtXSTQ1LV9vakpwMElYSWp5emE4eGZ6bktrUUlhLVZydVJ5ek9ZVFg4VXNxSzI3YlJkRDVqUkp0MkVvTnFrbWFDd296QjdRaWc1YmpiRF8xYTA0UGg4dks3al9vV0Qxa2VIT09pYnAxaGtrb1czalBMMjcxc0pMZVFjZkZ1YkkzTW52Ry1HZUxYMW93cHViczI0WVlFMERBNHNBYjQ3aklTUkhzZjFRYkpBTUtHQ1ZpTUxHR0JJVFVzdkpXbmctSjQ2NXQ4R0Q5ODB3VUFLY2l5WHNNTFRFR1J0ZC1Hdl9iaEdPZHBQMUZvNEFKeFRocS1kcHBrTUZKZnhBeHJiNl84NUxv0gG4AkFVX3lxTE5RV2ZMRVdMTWdGMEJMeHVHa3piV3MzcEdfckw0cGQxQy1NRDdrSlZxM0ZEWUR1TTRsRl9FaV8zYzZKNnhxSlpRR21RallFQ1U0eGFNd05YdF82TV9KN1ZNd0NXUXFhQk1FODY1V04xR0xEYTdMQk43RTJwSjZ0RVIwNDJIYzkxNm9vU2dLOU5rQ3V2dmhOaEItU1BaM2IyWF8tYTF4dE9UX2pNUVdtdTZ0a0RGRGtMck9JZlN1ODhlN2RMQ3N1X2FIcWxyWUlRdnlnNmNTZmM0SzRfQ3hpTHloaERRUENaNUNMcHFPQUhKZ2RMM0JHTDJjaUFIcERkUEpkSDZlU00xN0tvSnB0UjNkQUcydFBrNThRY21RLXVndXVCWnY0ZktGajltLUhrd2dFT3lzV2dXNA?oc=5",
+   "fecha": "2026-12-21T22:49:23.000Z",
    "etiquetas": [
-    "Richard Ríos"
+    "Luis Díaz"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
+   "titulo": "Liga BetPlay 2027-I: Santa Fe estrena su título contra Junior y vuelve la fecha de clásicos",
+   "medio": "Futbolred",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSnJmSE5DcXF0bFVsc1FLbmtPTGJEVW1PNWtEVjVrMzRNNlFLbmwzbEZDRzBNdldleFBsSE1hVVpzN3p4eHU0TXZfVFhreGRnRXNfOGh2QnEzTF90M3RkalBYOWM3SGRkQzFaZERyUVk3akNLcDZMYjZiN1ZqTlA4dUlsVFZyODlHUDhETzBOWEZKWnhKcGJPbTYwOVdPTjJyV25ORG56VC1oRi1wT3doOE1sck1PQdIBuwFBVV95cUxQaVZiTHhEcG9zajVHOUlPUnExR3ZrdzZHSWJaNzdhYktCa0F1SnlWX3VoSXRpQ0FoczZTT3NkRFo5b3F6QnFPaWM3ME5xYUlfYUR3eXFIWUxobFVjVWk4RmhVRFNlLWE0VE41Z1pEdkl5ZVJxODA5cUIzQ19QRWNXbzBGeEk4YmM4c3QyalRPb1FlWmFqZlE2U3kxRG05ZUdma0tGSWF2TEN3MzBtaTZVbkpnTGcyXzZ5Umc4?oc=5",
+   "fecha": "2026-12-21T22:44:10.000Z",
+   "etiquetas": [
+    "Liga BetPlay"
    ],
    "fichaje": false,
    "prioridad": false
@@ -84,10 +235,21 @@
    "prioridad": false
   },
   {
-   "titulo": "Calendario de la Liga BetPlay 2027-I: duelo de campeones en la primera fecha, Santa Fe vs. Junior",
-   "medio": "El Tiempo",
-   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcnBscXRwOHVKYTUzdGh3VTJwMGxvbUZNcEZHQ09ISFdYTmNUY0NxeklFTnlpRFVJTkZOTzVKa1gtVFgwblhiS3N0YjBoSzlBSDh6aVB2aVBPV21xVm1URWZ6QjJDSGxzTjROWXZQVld2amFCZ1Q5TG9MY0UxUGZJcmhnd2ItOXIwN3dEV3M5TmJRcnVPaTBzWWJ1YUZybi1iOWRTSkhGSno3NU53SFRsRVB5dV91VjJlV0xiN3pmUUEzYW16djJXejU5bFpicEhMZXFXck5nTVlDV2t2X2VzSlhOaEgzenR0dXfSAe8BQVVfeXFMUEdLLS1KWS1uTTVPOFJ1aXozYjdpeW94NGxXcEQ4LTExRnhNa19FNnh5YmY1eWtlQXpFRW5MUDdfNVgwTkFyalJtQlBCTTg4ZlJZYXJ4OEtDWEN4ZnJPc3Fra2RuRU9QbVB5M3RNam96dWhVeUFPMFI2dFpuNUVXSUdmeHNIRDQwWHB5alJlWUpOWDJ4SU9hbEhrbHZ6clhPRjZfR2FOUS05aDVleWttZlkySm8tSmluM0tIR3hGdzE3QXpvYXRIQVBSMWZXcXVUTHBxUXdBTVE3WUNlTFNpT09wNFd1YmFTWDNwbjhqLVE?oc=5",
-   "fecha": "2026-12-21T21:46:48.000Z",
+   "titulo": "I. Córdoba 0-1 River Plate: resultado, resumen y goles",
+   "medio": "Caracol Radio",
+   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTdLR3BWSkxYV25JaW5HWHpoLWg0Z1B2Tk40OHNOcEdNQTVZa3dBbGJZSFZaV0FBZHNSNHgtR0Q1RVE0WC13cXJ5M3ZxbUlCNmg3Zy05YVNEUTRMaFd3bWdza3FoOWU3YmVXanlPUVRzN3VjVkFSUGlyS096QXdIX3BUMkZuREJ4SEVFbWNrMXJyR2RCdTdZ?oc=5",
+   "fecha": "2026-12-21T22:19:00.000Z",
+   "etiquetas": [
+    "Jhon Córdoba"
+   ],
+   "fichaje": false,
+   "prioridad": false
+  },
+  {
+   "titulo": "Liga BetPlay 2027-I: Así se jugará la primera fecha",
+   "medio": "AS Colombia",
+   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTNYMWhJZFFiaDRkYmZKWG1ZUGlhUC02bkJFc3AtT2FtNjQ3ek9nLWVuS0Z1UzZZanVtcUZ2enZHYXRET196WE1IUzYtVWpBQXNDODdOVk1tMmFHaHlpMklzMU00UVhPTjk5ZndrdVQ3S3UyeFJHVDFrOGYxX3Q1alp3czNnT2ZSVHpNVTZXVzlRMGxQMDVz0gGrAUFVX3lxTE14VnlRc2lEdEVDb1pDUFVVSFJMLThKbGZBZGVtSTN3OTdNSzZXVXlIRC1LM2tHTHUtOEhYUFJKY0ZiSlEwZVVNeW93TnlXYl95YXZuR2dsTVV5M0ZvSURKR3lmc3RfOVRsb3B4RlVkekFzRHFpMjZzdkJMWV8zdkFTZ0NKdWwxeTZqOUJGVW5IeHduRzJCNzVvOFhhRWFkTGZSbjVNWWZHZDdVVQ?oc=5",
+   "fecha": "2026-12-21T21:47:22.000Z",
    "etiquetas": [
     "Liga BetPlay"
    ],
@@ -98,7 +260,18 @@
    "titulo": "Liga BetPlay 2027: Así se jugará la fecha 1, tras el sorteo",
    "medio": "ESPN Colombia",
    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWEt2V2cyeThfSlB4Q096VXV3RXlMWmozZHBPSHBOOXJHamFOWFFJeDNVamNwd2JSTjBpMTFzbG9hWnNoTHBaQXZEb2pxdXpPN2dEU29ZNUN2amxxdUE4NjR0MnZMOGZyUGZhNFRzYW94UWRBNW12VzYySV93YUFvVjZCd2FObXRDS2pkMjJzdUlFX1Z6WmlZYlczMmxnaWMtSjhrVXhfcnFIRG1ubWtoU3l1X1lObnROS1JHaG1n?oc=5",
-   "fecha": "2026-12-21T21:45:00.000Z",
+   "fecha": "2026-12-21T21:46:58.000Z",
+   "etiquetas": [
+    "Liga BetPlay"
+   ],
+   "fichaje": false,
+   "prioridad": false
+  },
+  {
+   "titulo": "Calendario de la Liga BetPlay 2027-I: duelo de campeones en la primera fecha, Santa Fe vs. Junior",
+   "medio": "El Tiempo",
+   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcnBscXRwOHVKYTUzdGh3VTJwMGxvbUZNcEZHQ09ISFdYTmNUY0NxeklFTnlpRFVJTkZOTzVKa1gtVFgwblhiS3N0YjBoSzlBSDh6aVB2aVBPV21xVm1URWZ6QjJDSGxzTjROWXZQVld2amFCZ1Q5TG9MY0UxUGZJcmhnd2ItOXIwN3dEV3M5TmJRcnVPaTBzWWJ1YUZybi1iOWRTSkhGSno3NU53SFRsRVB5dV91VjJlV0xiN3pmUUEzYW16djJXejU5bFpicEhMZXFXck5nTVlDV2t2X2VzSlhOaEgzenR0dXfSAe8BQVVfeXFMUEdLLS1KWS1uTTVPOFJ1aXozYjdpeW94NGxXcEQ4LTExRnhNa19FNnh5YmY1eWtlQXpFRW5MUDdfNVgwTkFyalJtQlBCTTg4ZlJZYXJ4OEtDWEN4ZnJPc3Fra2RuRU9QbVB5M3RNam96dWhVeUFPMFI2dFpuNUVXSUdmeHNIRDQwWHB5alJlWUpOWDJ4SU9hbEhrbHZ6clhPRjZfR2FOUS05aDVleWttZlkySm8tSmluM0tIR3hGdzE3QXpvYXRIQVBSMWZXcXVUTHBxUXdBTVE3WUNlTFNpT09wNFd1YmFTWDNwbjhqLVE?oc=5",
+   "fecha": "2026-12-21T21:46:48.000Z",
    "etiquetas": [
     "Liga BetPlay"
    ],
@@ -217,6 +390,17 @@
    "prioridad": true
   },
   {
+   "titulo": "Harold Santiago Mosquera vuelve al fútbol colombiano y será el primer fichaje de Santa Fe para 2027",
+   "medio": "El Futbolero Colombia",
+   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSXlTb09hUzJXbVVWenNwRGpvYUZjUFdjcG52cnl0UnloaU9mbXZiR3ZUQWlTdGNMckF2ckJWR1JVem81ZjhPVDd0eW5aUVBTRGNkMFcza1c1aTZJMDNwYkY3WWo1N2Z2SDI2VjZLVURQWW1oYTBMMU5aNlFJaDBXaGRVeldQTEtFU3VEM1pmTHJ5RXEyVnlWVUdPcGVDaXo4blhfQWlTTnhRNzl3cEZTSXMzZHhQamlwQjFNaG4yRXlnSkpHQ0ZuREFWVVROZnhtOEo2TlQ1VHJnNEFxdEZJejNGemJWN04w?oc=5",
+   "fecha": "2026-12-21T20:15:27.000Z",
+   "etiquetas": [
+    "Fichajes colombianos"
+   ],
+   "fichaje": true,
+   "prioridad": false
+  },
+  {
    "titulo": "Luis Díaz; \"no me estaba sintiendo bien en Bayern Múnich, llevaba mucho sin lesionarme; fue difícil\"",
    "medio": "Noticias Caracol",
    "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYnpGRHVYNFVMREJmemdZR1E3cDcxdXh3VXZGbGZKbDdwNXJieUJjZmpnaG0xQ2NSRGE4a1YwbW5ZbkRHci1zbFVHYWJfbjFjT2VxakRtVWlBZ2Q0Y3ZBYURFbWFtT1Q1bVkzNXhvOVQ1ZnhEell2Q3BwNHQwSUZxZFN2b2tjMG1KZ21kaWIwZ01oa3pGRE5zWHVMc2tuUDFrRnpkTDZ3TVhVNy00Y1dxYkxFTW53MlNyR0hRRGFkb3NTdjd1aTJ0X0ZZakhyZzQzYVBUNDVnbVRMcE5KZ2kxWEdwZE1lOFlwR28wZGRXUVEzRXltU1FoeHVWNUJHUGvSAYwCQVVfeXFMTXpxNF9NeFEtZzlVVUhjSjBYNlhjVTA0ZFR1VExYck9XUGNFOXZYQUhzWHoyem93UU83ZGhNcnJ0UWtWOGVvUkVuanRMOEdEbkwydWV0TEN1SmgyMHE5YTVNWnhxTmVSR1I2SjJLdFU5RUlxamFpVTFpOVpSMXFnOVQ0cTk4OXdiUl9aRlZnYXdKTk1SZkluRTdYaHRLLTEzemJpbmg4TnhPTTJNd3VEbk5NZHNDMHlHelZMdFdpMVhmblJ0WXRqVEpPLXp3MkhQaDBQQWhWRlNuVEpmamxQNjZUc2R4b09qdDVSVXlONnpGY29uSlh5b3JIdW5RZW9yU1dUUGJFc0tQMDZCZQ?oc=5",
@@ -226,17 +410,6 @@
    ],
    "fichaje": false,
    "prioridad": true
-  },
-  {
-   "titulo": "Sorteo del calendario de la Liga BetPlay 2027: a qué hora y dónde verlo",
-   "medio": "Canal Trece",
-   "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aZjYxN25wbUc1S0xXT2RMbEtrbUk5VmxUVUZHcHdoNEpERlNMNnlva1dHWTFhX3lpMV9fMFNTTXY5TW1rZHZES2xKcHNEdVE3UncxYlRPd0kxNUx4N2FGVEhKQWFtNm9PQW0w?oc=5",
-   "fecha": "2026-12-21T19:52:58.000Z",
-   "etiquetas": [
-    "Liga BetPlay"
-   ],
-   "fichaje": false,
-   "prioridad": false
   },
   {
    "titulo": "Santa Fe y América buscan atacante de categoría: el colombiano definirá su futuro para 2027",
@@ -272,17 +445,6 @@
    "prioridad": false
   },
   {
-   "titulo": "Vídeo: Carrasco no perdona y un nuevo fallo deja en evidencia la impotencia del portero del Al-Ittihad",
-   "medio": "Yahoo",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSDdiTElob3hCT3VqMTUtVVNPZWZaX050bDZYRW9Hd3owMzdvbXU5UF9kS2dJVXBYZlZ3TTNfRGU1WDFsYWhDdWtNcS0zRURyZ2F0SVAzY3VIRGRLX3FONnJLNFlqc2hqVTc1Z3ljTnV4b1hfbG05STJpdWMwaUhMdTdrUktvWWFQUlBraGpkWDJUUThpWG9UWkQyOA?oc=5",
-   "fecha": "2026-12-21T18:50:00.000Z",
-   "etiquetas": [
-    "Richard Ríos"
-   ],
-   "fichaje": false,
-   "prioridad": false
-  },
-  {
    "titulo": "El legado de Luis Díaz va más allá del fútbol",
    "medio": "ELHERALDO.CO",
    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONW5JNGoySXY2azNUa2gyckVmLWFrc3FuWFRDYTBCRnBxeV9ITWRDOWlNdjNvb29ldGpPajBxbUZOT3VWMXdyNC1PX3k4Mk9LTTUtcVUtRVFnLUF3Z1RuZ3FfOVUyYUJadk5OUDJWeGx1T2pzLWFoLVV1Ql9kSHFUc0hwdXBRamE5UEprNXpxeXE2SkxWcHfSAbABQVVfeXFMTU4yTmtVX0QteHlvc0ttMHVjeURPclhFTkVHekFJX3QtZENaeUkyUDBLZW1MQTRhcHFmR2liQ2RrenQtMzV0NC1uaVA0VVNLQWxvQUtwUm9oV2g2UkpyTGR6S1RCbjBkaHZybDB0Qm9sUGRwUVZ4V20xMHg0djRKQjB4clMzRkNYbHZ0cDNnZ1pnRUNhSDh6b3RPSGxZaTNqNGpLQk1jZkxTVEhKTXp1UnE?oc=5",
@@ -299,7 +461,8 @@
    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbWFpU09wQUlybm5CSWFTbU04dm14TVBwRUtsclRhUFNKaEh1Z3RXdUJyQ3JSc0trclVCYUhUQ0wwYUxCY05YN3QtUnp0NF9rdGdfdVRaZWloanI1QlJXQkZvSzBIQWt3ckg5SEN6aHJqdFFMZTBSU0NwWFNSNUJnd3BwZWU4Z2dWbFlicWpXcDhtOW1GY181eWN0d9IBmwFBVV95cUxNYV9EV3MtUEI2MUdwU21hbEoyamtpRmlQLThsNTVEV25sT2g5QXlRakx0dzIyX1dVUE93SFVsUHlLOWRFbHlBYXpoTk1IaElzVk5oOUJxaTN3ajVOZDdZZndJMTZFNW9Mck9WU0dUVmpKSkNCRlpqTFB1X1FJNERLZTl4NUJqQk1ISUt0WnBCMUFHc0Zzd2U2Z1VQZw?oc=5",
    "fecha": "2026-12-21T17:51:33.000Z",
    "etiquetas": [
-    "Selección Colombia femenina"
+    "Selección Colombia femenina",
+    "Selección femenina juvenil"
    ],
    "fichaje": false,
    "prioridad": true
@@ -311,17 +474,6 @@
    "fecha": "2026-12-21T17:31:21.000Z",
    "etiquetas": [
     "Jhon Durán"
-   ],
-   "fichaje": false,
-   "prioridad": false
-  },
-  {
-   "titulo": "Cienciano: ¿Cómo comprar y cuánto cuesta la nueva camiseta del 2027?",
-   "medio": "Futbolperuano.com",
-   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVTU1bHBYMllLRUZKSlJOMjBOM3huZU5zMW9ET0Q3bkdVWDBReTVObzJiTFVucEUxZ2c4bHA4UUtRQnc0RFNtNUtRNFRxb1pMNEpPLWpSb0VjU282WEQtQVMxanRZcGpGMDY1X2NSRDZ5ZE1CTHJLWWp2emZDUlpabDFIclZtd0xYYngxZ2FRNlpkWDJqY0RMamJfTDBZOFhiLV9TdHRfT1FfcU5zcGZteERTZWZzZF81d2c?oc=5",
-   "fecha": "2026-12-21T16:59:20.000Z",
-   "etiquetas": [
-    "Camisetas nuevas"
    ],
    "fichaje": false,
    "prioridad": false
@@ -371,17 +523,6 @@
    "prioridad": false
   },
   {
-   "titulo": "¿Le llega competencia a Luis Díaz? Bayern Múnich acelera por firmar a Rio Ngumoha para el ataque y ya tendría un acuerdo con el jugador",
-   "medio": "El Tiempo",
-   "enlace": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNdmhILXdNYnczZlVGcUdZU2g4QjQ0N0FLWG5Rc1FzZ1BoaERrQlFlZUZoVjEtUTJ3dUw3UzA2dUdsRXdXbGhGR01VQ3dHdEw2VVpCV1RSS2t1aXY1S0c2WDNtcTFyTlNmU1F4SUQtc1A1Q2E2eERJazYxSXFhZll0XzF1UmtVWV9nT1pCTF9DeFBrVl9nanpVaE9JVjIwZE1tRFp3b0ZFcXZ5ay0tWkRBZGVGelBpSkFLSkJQbkhkNDRIbV9HWWlLUEZxTUxvMnNmZVlTaHNoUmRhaDNLSkRnZkFtRDNhOUNlTGtyX1Bsc1hOWWJacnV2LWVUWTRQZy1TelF4VmNwb0VONUNZeHl1U3NsQUUtQl96bnU4RXdNcnl1UdIBpwJBVV95cUxPY0Rad1BtR1pjSVVpajZnQ0M3RnhjNVdLWkgyNl9WTmZzOHdyZWhURjQ5Rjlhc0t2QVBITGNvVEtfUjdvaldKMlUzeGJSU1pQX3diZjlLZG9IbW50d1lvOXZnSkV3Mnl6N2E3MDNpYUNVd0dxbk91NU5CZWcyRzRNX01JVENXNlIyV0xZRHhBUDFESTh4QVhVMXhjWlNsb0czQ1F4bm5jQlRlNk9PMklfVU9iVEE2ZVVjV1RQM2ZtQ0toZHJEdGdObjhKWWJFckhLcWFFQmhaMlZvWGl4YUYwaXowY2tBS2g4QTV5UzNFVGw2cU5Lc2RFX2piVnNiZzA1ajd2Z0FOTzBVNWhZVF8tckdhM1VVdTdnV1Q3amlWeWNIOW01Ml9r?oc=5",
-   "fecha": "2026-12-21T15:33:25.000Z",
-   "etiquetas": [
-    "Luis Díaz"
-   ],
-   "fichaje": false,
-   "prioridad": true
-  },
-  {
    "titulo": "Arquero colombiano, gran promesa, se quedó sin equipo y preocupa su futuro; ¿volverá a Colombia?",
    "medio": "Pulzo",
    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYTZ3b3NCejBGZHRxdGNET2pza05sOUE2RHlHeWRkOGZHYU5ZcEdkbTY0ZzItbDBPSjZvREFKdURZRVFOVzlxRkVLellzMGt6RjJzQkxnZy05T0Zld0hoSXA1d3dTMjlfc3YyOFZTMlZnQkgydnNQcFpiTGdUNFp2X0J6V1dURWdMb0RrNkVrQS1IbTREUHF1eWxXa0hTQ0NH0gGmAUFVX3lxTE9UMFpaVVp0M0ZJRXNtRUowVHJBYlA2YTNCV0NfMVBlUkVuVkJQUEhOek92cVM0NlhqN1A2YVVNcWNQclFmNHV4RThPWDQtMnh3WXk2V0otbWJkNW1oWGxIdVNVZUhQY0xLaDBwMGFjQVFfS0hlNkRlMXJiUnBJeGJwN2gxeHItX0lGc2hYQ21iUUFOTUowRlBMNDBIWVlBZDI3ZndnLVE?oc=5",
@@ -398,7 +539,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMFZyeXFkYWF1V2kydTFjeFk3NnNsbUpoZ0xwUUhZM0s5VkJuSFo2ckxZZHBaOHctX19Pd1RpalEtWHNwNnZTNThzeVBCOUdwOHpqM1NqckNoU0NLS1pnaEltTFJiUXFRQkNoeFM3U3huYUt4aFkxU3dGNVJSNTV6MjZZOEs4Uzh3TjBWU2t0NV9JVEZsRjlXUWh3RTFJS0daVVlsWHVZaDNGRlRSN2VIZlBjVmVycVAwTFVkN1d6Q1FsMTZseEtXYUMzYTg?oc=5",
    "fecha": "2026-12-21T14:51:40.000Z",
    "etiquetas": [
-    "Richard Ríos",
     "Davinson Sánchez",
     "Juan Fernando Quintero"
    ],
@@ -417,15 +557,26 @@
    "prioridad": false
   },
   {
-   "titulo": "El fichaje por el que luchan Millonarios e Independiente Medellín: rechazan uno de entrada",
-   "medio": "Revista Semana",
-   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdW8wUTl5MHhZWGlmZFZjUFc1djdLb2ZudnM0SVEwbFhHeGR0V3I5RXUzZUIwSjJfbElpUW4xZ0g4eDF5R2ZJaTJUb1JQU1B1dmJ1RkpPUXpkd1VkR2F2bEhoZ3VPSThGMktUaW1TOXZtd0ZHZV9DOTBHcFpXRjVnV3VvU1NKWW5kLTJ0MjJ5aDN4RlczRjhNTUJsMi1VRFBrNTBrYlV2SXRPc3FuQkNyUzE2ZGhsaEpSb3dOQzVyTW9waUJ4a1lONnpqUzRYZElVbUpGRdIB2gFBVV95cUxNNlVIWERzMEdvSHFsM2hWb3UyMm5mWnJOTkpQdjluUXJwNnVOM0RhUlFxSzU3eFVRR1Zud3ROVEJnVW5ZZE1pcGhBVDdEMlc1bE9fNFZzSW1NcjI1WUVpeHl1a21laUVnQ2p4UWFHWUowRU5OaU9BenBva01FT1J0VDhJSTZTa1Z5V2h2Q3hQZUNva2o4WkM3UHdkeVdHcHd5M2tWRVdVYXRJT21VLVdmQU90MG05R2ZzR1FVWEVMMmUtNnFPdFc2cFdYMTNCR1FyT0xjZTUzc2ZWUQ?oc=5",
-   "fecha": "2026-12-21T14:24:59.000Z",
+   "titulo": "Luisa Agudelo, top 10 de las mejores arqueras del mundo en 2026",
+   "medio": "AS Colombia",
+   "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYVRzM0RGTjRkekw5Znc5T2NyTmFxbk1lMzh1eWk3aUpRT2dpOWlaRmQzTVlScU5yTmkwbnVwSGJ1WEV6YnBuOE96VEtRUk9RZkRmNDV4aHhMWW1GWUZwNUVReUlBZ013RV8ydzQwTlFuNVNNbHhRNTBkMUZpTUw4dW0xcUYtRmxqOGNoTE53cTlmUks4SUJWS0xHaGx5QmFXTnNpNXRMWVc0b2txeDRZX0JzSExRaWdrRUU3LWQ3dlVHM2NMNlVfaNIB3AFBVV95cUxONzQ2RFN3X3plcWFBUzFHYWxHSHVMVU1GUWZRN2dIaFpWQV9IOGNack1Xcl84R1F2dmZhUTh6SG9ob2dyb3FrQzJPMVMwUVZ4N0pweUtTNTNmazBqSnJsWHFuVm9EM0V4NmZTTEx6NlhFOGpEbjBMNkZCa05RaWJtbmFyZ0o1ZGhzR1ZneEg1VUdLLUdhUm5HZkZ4Y0ViWWJweFllV2pnLW00eWlXUk44RWN2Ym5uelhWWFhvekV5MC0xUW8xSUNuVS03cC1BcEYtNVBUZWJmOWVNQTlW?oc=5",
+   "fecha": "2026-12-21T14:26:30.000Z",
    "etiquetas": [
-    "Fichajes colombianos"
+    "Selección femenina juvenil"
    ],
-   "fichaje": true,
-   "prioridad": false
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
+   "titulo": "Cristiano Ronaldo Jr., convocado con Portugal Sub-17",
+   "medio": "Futbolete",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUkNJMFpPWjlGWmIwLVB4d3AyRnhFWlN3RVVFMEtIdkVycm1mZFl5UFlLd2N5TzBmMjhDcld5eU9vakh2T01SSmlGbmRINVlDWVh2dVhKaEdWOTQyR3ZJWTI0bF9zT3Y5X2ItTHJCdEt1YTdQVVpjbHVNWFQ5U3JRNVZfRXA3NUI2SXdNdU55VmppQQ?oc=5",
+   "fecha": "2026-12-21T13:00:39.000Z",
+   "etiquetas": [
+    "Selección Colombia Sub-17"
+   ],
+   "fichaje": false,
+   "prioridad": true
   },
   {
    "titulo": "Mercado de Fichajes Liga BetPlay 2027-I: renovaciones, salidas y rumores del fútbol colombiano, en vivo",
@@ -627,6 +778,17 @@
    "prioridad": true
   },
   {
+   "titulo": "Así fue el gol de la Selección Colombia ante Ghana en el Mundial 2026",
+   "medio": "Infobae",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNlc1OHBMeDJWRXlwOFJyR2luOVBCaHRiYUZmZTQ0V3FsVk0tdGNjNWotcWdRNm1zYUhJYmlodG9zQ3Y1SGUzTHN2aWdfMUNhM181WW52MjlfM1JFZ29Lb2t3c1FXbnpxOU9wbjFqY0hOTnhKT0UyanQ4NlNDWnhnTndIWGhsd0F0ZzhReEgxUUVjT1gxQnBRS0NmTGljSm41eV9QbWtDanFTYTBXQmVzem9qaTJRdm9qUUE?oc=5",
+   "fecha": "2026-12-20T20:27:35.000Z",
+   "etiquetas": [
+    "Jhon Arias"
+   ],
+   "fichaje": false,
+   "prioridad": false
+  },
+  {
    "titulo": "Daniel Muñoz y la salvada épica de la que todos hablan en la Premier League",
    "medio": "Colombia.com",
    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOekk0Wm4wSV9kUHZYZXdMN05zYlluaUNDZE12cjZLY2R3aVJNNnhQX1JXSjYtNUQ1SzJlREdSY2hDaG1uNTFWT2JlTXZHeTJPbVlXcUYzaTZzZjVvWUplRzB4VDNKU1ozZUtaWXZ6d0ZkNXJkLWNkQ1lzVThkcGtUNFBCN0ZoTHZQSm9fbXNUQUJoS2o4UlA5SjlZWjhrRGJhaVFnUllUS21rMzJ6bnNVbUpMV210MExGdUd3OFRRYWh2NWJvUGQ1WDl6bTlFWlNFaXc?oc=5",
@@ -728,9 +890,9 @@
   },
   {
    "titulo": "Todos hablan de Daniel Muñoz: fue héroe con una salvada épica en Nottingham vs. Everton",
-   "medio": "ESPN Colombia",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVlhiYUhzS2t5MW8wRTZFUm0tQ0g3M3QwcDZvU1lScDFMeDNHVWI0NGVCeHgxY0FUZEtjd2g2N1RaTWh1OWpvcEZYQmR4bzhKZXlubVBrd2dtZThrTmRkZzFGZFpibzk2RUNNX19RRmlRSGxiLXpyN00yRmZvVUtELVJ3bFNhRGhkVGVVVHBhZGhOTEZNSGVObjdJc0lVYkN0T0hoWHZ5WFpPZFFJd1AzY0s5WV9RdXdhaVRtcHdkYVByNGpTU1IzNWE1QzU?oc=5",
-   "fecha": "2026-12-20T16:35:18.000Z",
+   "medio": "ESPN Deportes",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN0Vteks2eTgwMzloeEhOM2RCQlEta0lYVEd2cGViUGRGRjdTaFFjMktkdDhUazRfMFBMMlpTeHBVN3BidXRENTk1alFNdUdlNm90LVJsMmdaZlBBWHlRc2hMS3l2akUzUmxnTTJobHp5Q1BXTjRqYVpjeGNYdnptVEJsN1RhRnRrVGtDYnNDT3IyQWpxNFRMenFDSmM4c0lVT1RELVF0Znk0UkFCOTZySTVfTER3STdjSk5EQWxGaFVvSC12dndFZE1DMkRjTDNyYlJKRA?oc=5",
+   "fecha": "2026-12-20T16:20:00.000Z",
    "etiquetas": [
     "Daniel Muñoz"
    ],
@@ -743,6 +905,7 @@
    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa1hSdVNfXzJCMVZ6aGgzSlJ5anZrVmIzVWtNUXJUTmdwMTB6U2JzVk10R09Wb3N5Ql9yczRNLVdKakNuTUc3RF91NG16TlVESGFvQ2c4Z1RZQXVDVk9oNGNHeEdBTENtbmtvMF9YSVdGTVJfdkNkcEdkTndHWTN0T2p1bnRWM2FhM1JHVlNuaDZ1RkZFOWxFcEdVbkl3RUdDVndvMmZWQ1ZNS0gzOEtCM0xZMVRlcjM2dkN3d1B3aFJVVVJKbEl6UW9CY2J2RlN2UEFsclgwMDRRQmlCWE51WGdFY01MSjFkQWVtWmdqeVXSAf4BQVVfeXFMUFBTVUFiUHB3SW15YTFpOTFaYVhQbzFuRTh1dHMtMkRkYTM4WS1SX0kzNmFYMHo2NFl3NE14bndKOWxGWmZfN2JvMmhlMTBHcnE2b1FTTmdXWWRVTkNCc2VKQ296bW01LTA3NVA0clhNYi1jVDBqRDVsbGFKM1VHS2xpMFZzbDBORl94RG5LRVNtY082MWhwbkpxa0diQS1GeW15V0VRLWFheU5kTDl0VFZ4S1IyOWpFbEVwTjBqeFFXRGZfWFFweXg5VzAyS3JVU1FKX0F0dHRPaWkxcGlUc0NrdmJCbkxQR0JxYzFVZzhoN3VaR1FnTmRvR1JiaEE?oc=5",
    "fecha": "2026-12-20T15:37:55.000Z",
    "etiquetas": [
+    "Richard Ríos",
     "Daniel Muñoz"
    ],
    "fichaje": false,
@@ -761,7 +924,7 @@
   },
   {
    "titulo": "El récord que alcanzó Dayro Moreno luego del título de Once Caldas en la Copa Colombia",
-   "medio": "dsports",
+   "medio": "DSports",
    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNUxlakZNWlNhMGxrZzZFSkhkMUFiUDdsRE5VbHpZejY5Q0p0LUtZMmFJVkV3OTJXWlZsVldyQ090VXRuUVFZYl9HY2VreF9seWFkQ0ZBeGZFUy1UX216NVRMaE9kMUtCTnJlbF9ta1Q2azRTYTB5MEtMaFctY1ZlZXN2Ul9sajJCR3NUanJFbnZ3ZFk0SVZOekpRN0ozVXlUVXBNM3JNOWRKRXpJSGE2aGJ4cDRvbnVxaF9mU2k3ZDQ0Wk9Yc1JMMDhaRmdiSTlEdUpvbUthZ0NaZ9IB3wFBVV95cUxNMWVmM2NNdm1WQkVUTGU0eDRoZnJ6T1FjMGozMGRSQUgyZmV0ak01Szc0bXVlZXc3SEhhVjJKWUFvdHgwa1dRcHdZRHAyYTByQ1ROV254dmtwSVhyLXBpVTBJcmV2SXlLcXBMYnV1OFh6Z1A4Rm5DOFZrYk1tbTNXaGRBRUkzUTlLNnQtTGkxUTJfV0FOSEk5WjVQeHV0STQwN2pBZnN5VDVFXzBoLUI1WHh1RldzcmNGOGJWSVB4NHU2cnZOY1NVY1l2YW1FN0p4UlRNemlnYl8ySG1xY1Jn?oc=5",
    "fecha": "2026-12-20T14:58:24.000Z",
    "etiquetas": [
@@ -776,7 +939,7 @@
    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRzdRVkxSTHlRalpZVnVCNFMxa1Fwc01KSmpEUXB1YlZIOXhTVEdxQmVhMjBVNTVnT01oSGtUYnhwcnhuLWJybVR1dnhXSlJCRDl4bHIzX2tyS2FwMUZjQWdBenZBY2NQWEdlYUI0bWxuYmJnZHBOam5PdHdUcl9XQUozNnlFeU5NU011WmxiY2R5SlBLM0o5VjI4M1JpRi0xcmxnRm9FcVNxckE?oc=5",
    "fecha": "2026-12-20T14:46:14.000Z",
    "etiquetas": [
-    "Selección Colombia femenina"
+    "Selección femenina juvenil"
    ],
    "fichaje": false,
    "prioridad": true
@@ -787,7 +950,7 @@
    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUFoxOFVXVTA3MTE5ZEFLU0VGYWJfalV0bWEyUjRQVTlfTHhvRDdsU2FIV182Xy1ZTjNpZ055N0ZtN1A1VDRrQUxQQWxFM3VxSHZCdnM0d1BTRG1FMUJyUlRYSFU0b2dDeEo5NFBMcmZvY1kwY0pGM0xkUlpyVkJQZl8wTUQtREd1dko3cXRuMWh0MVUtQjF2MDM0MnNGb2JJWEVpc05B?oc=5",
    "fecha": "2026-12-20T14:38:16.000Z",
    "etiquetas": [
-    "Selección Colombia femenina"
+    "Selección femenina juvenil"
    ],
    "fichaje": false,
    "prioridad": true
@@ -798,7 +961,7 @@
    "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOXQwMEdzNi00WVJsMFZMcTRNcV92WnpGc0R6MnFicDVlZi0za2ZULXNKbVFlRFF0U1k4OEp0M0hKM2dRbml3QjdlYnpNVmFDYS1XbTlTeHhsYnhxWDFMaERxT0Nhbk9WdlhtRzJzWTNwWndvM01ZSW14WEFJTW1wNXBxY1Q2a1BDZlNDdU1SWEljSzNqN1ZiUjJEMGcyYTdtQ0NXNGtObkdqdzdJZjRtZ21paXhjQ0kwWTJTeEdVWTI?oc=5",
    "fecha": "2026-12-20T14:35:17.000Z",
    "etiquetas": [
-    "Selección Colombia femenina"
+    "Selección femenina juvenil"
    ],
    "fichaje": false,
    "prioridad": true
@@ -809,7 +972,7 @@
    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUF1VGQ5UWhRbW9hSTItbWJEQ2g5Z05SMEF5VldnTlVKQkhjbkp2SUN6MDl5X094R2ZYeUktRzlMMTM1eHZVUlB3UXB0N0taWV9qVDNFQndOcC0yWTJIaUVnQUFkazVMZTJMaWxiLUtYZGNzSU0zVVB6Znl1MjBnTWJBbjZZZkJMQmxTUVhpcUJudzNZSmZjbG5leG5obllic3NXOXR6NWlHN2JENzRCZzBHbDg?oc=5",
    "fecha": "2026-12-20T13:57:19.000Z",
    "etiquetas": [
-    "Selección Colombia femenina"
+    "Selección femenina juvenil"
    ],
    "fichaje": false,
    "prioridad": true
@@ -832,6 +995,17 @@
    "fecha": "2026-12-20T04:13:37.000Z",
    "etiquetas": [
     "Selección Colombia"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
+   "titulo": "Tabla de goleadores en Copa Mundial de la FIFA 2026™",
+   "medio": "Noticias Caracol",
+   "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZk9XSmdIMWxlbU5fVWlCUGlwMm00U2RfMkVwMG1ESEtuRVhiWXNsa2tIeEt5NTJXS2huRDR4eWpQTE1aWVRJZ3NGSkdJUjQ3Y0VpSTlpenpOZmgxOUt3d3gtV2RkYkhZN2ItQVVPRk5WdGdXNTZZTHRNaTBpelVTVA?oc=5",
+   "fecha": "2026-12-20T04:07:11.000Z",
+   "etiquetas": [
+    "Selección Colombia femenina"
    ],
    "fichaje": false,
    "prioridad": true
@@ -981,17 +1155,6 @@
    "prioridad": false
   },
   {
-   "titulo": "Confirmados fecha, sede y horario del Partido de las Estrellas de la Liga; James y Rodallega, los capitanes",
-   "medio": "El Tiempo",
-   "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU3RSU0dyaWxJUFhPMC1tQWFQb21qYUpSUDd3SElWYzFESmNzZGFmY000dFBKX1RCbFpIOEwzcUZib2ZrT2Nmb3RmUjE2U2RybjR1NG9ucXVUUE9UaG1xM3BuR0h6STlxUmFFeFhxN2l2TkxxcTBvU24xQnBONGUxN0tlX2F0bk5OeG5tRm0tU3NlRE9tcWQ1Q0o5V2VkRTZuWmtseEp4OFY0M3p3NjE1cjhxRDdZM1RVVXA1V0stY1BCRmdLOE5rbmprV3BIbHhOZ0ZUeXNEMUZyTklLVHFyUWRhUW9FQnJIbXI1TExnTU4yX1BsaHZn0gH8AUFVX3lxTE55TXpBRGZoUlAtRkFzcG5GRjJmVV9kaGdWVzdNekh3N0ZzeUNYV0RtX3d5SDhCYXhQYW8wcGwwTWFZeW1yOWpEalRoMTdMWjdiSUc3bFhDMmxpb1Y1T2JDb0w3OFEzNWJpQXpOa0k4Z3gxT2t0amlqTlZNYzBPbk9UcDRTeGhFQlFROEU5dmJ6STUtemIwOVpwOHVhZmpmYW15a0JsTW8zcTI2YnNVeGdpakwwYmN5b2pacGkwNG9jUUNnQjd6VVpxV2Z3czhiZHZSZUQ1REdkRWIxdVIzdUlNamxtVnBHcFZVYWhsN1l6ZWN3ejN2dDJrQk1IeA?oc=5",
-   "fecha": "2026-12-19T21:47:59.000Z",
-   "etiquetas": [
-    "James Rodríguez"
-   ],
-   "fichaje": false,
-   "prioridad": true
-  },
-  {
    "titulo": "Jhon Lucumí se dio lujo de asistencia en cierre de año con Juventus",
    "medio": "Futbolred",
    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUTJyTUVjdUJHVGZoS3BnNUthYi1SaktPMEtSYWRYSmhKbm5nMzZodzh5cmFHUjFGcjBzeE9uT3ZYWGZtLUNUczcxSXFzQ1lkVUk1YnpLeEh2N3lESm02QVM1TzBlcW13WTQyYzZDRGQ2amxsVDI4cFUwV1RrX2FsN1FGSEtRcFVoLWpsazRTUlpJZl90NHBDOWczZE9hQ0E1OFJZeFA3UVdZcHphOGYxcnpjYUIyWnpTWnIyM1Qyc3FwSk8xTWNMUTVnRmtQbWVBLTQ5Q3kxYmpmOEkxOEFsUmNrWjB5X0nSAewBQVVfeXFMUEdMTS1zRDF5OGJNOWxrNzgzd1F1MUUtWDM2a3hwcTloOG5fSDZkS1F0MTM1aXo4OE0zUXZINzZ0cjJWZXVqZnh2T2d6YVYzX2pGcU5tYVNhYURxV3EwQXhZeTdTeUItR1E5VEc5eXU3UExlcGZ6ZDVjVXlMWjY4aGw4b1FDSWZkRVBTRm1GQUcyS3BnR2N1YXFSdGx4Q3RGOHo1bDRwWlRPanZTcDZVbFd3a1JQNGpsakpxNFZfM2NiY0pXdVRTMnJEaG1qajl5b3pBTVduUHQtdlExYW9tQzZkYndXTjdhcHJlNlI?oc=5",
@@ -1069,6 +1232,17 @@
    "prioridad": false
   },
   {
+   "titulo": "ATENCIÓN: Junior de Barranquilla tiene en el radar a un volante paraguayo",
+   "medio": "El Deportivo",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLXAxZnlUUnFjbjJVSXoxei1ETGZEQU9XdWE0WUJ1MHZ1OTZZaGJYRnVFUE1lb0UtWWpGRTVVSGMwOGUxV1B4dnd1czNrbVpOaE5CR2J3UUY0bXotak9Ob2djSEh6Yi1zcExSTlN0cldnLUNhVGtWRm5hbTExQWR6YkJRbTZYUkFfTHBIOWdmVnc4bFczSE5FQTl5RmdrbkEydlhPbkFOS05EVGZPMWlTS3RJblQxSmR1?oc=5",
+   "fecha": "2026-12-19T18:52:30.000Z",
+   "etiquetas": [
+    "Mercado de pases FPC"
+   ],
+   "fichaje": true,
+   "prioridad": false
+  },
+  {
    "titulo": "Teófilo Gutiérrez se despide en el Metro: hora e invitados",
    "medio": "PrimerTiempo.CO",
    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWxoWF9SVkhNTmRSb25EZUtuTmdLemNXdTB5cnNIX3d2XzRDNnhoVThhU3FxMXJ5TzdoQW9GM2ktVU1UdkdYOUlaRV9UZV9RRm5GbkNzdl85M1R5WDQ2VTJQLVBKTVVtbElUeXNYaHRmYm9XalhHTFMxTHdMTGs3dVBveXJ1RHhMb2U5Z2dWMEd0N0k?oc=5",
@@ -1111,6 +1285,17 @@
    ],
    "fichaje": false,
    "prioridad": true
+  },
+  {
+   "titulo": "DIM busca reforzar su mediocampo: estos son los seis jugadores que tendría en carpeta",
+   "medio": "El Deportivo",
+   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUjN5b1FHU1haWmtSVno2Q3JqdXoyUzRwUG5BWExZNk5nV3lEMVRrY3ZFVjEtMzlfb0laYVVWa2toU25YNkhwVEt5U1hhbXdZVE9LZTFaZWZmVFk2X3I0UmQtOW5zM2hJUWdReUtjdXNTQy1oX0pqa2VFcXVyWmlNQUk4U3loUTJkbHRLWmdtNnpRTUF2d3h3QkxIclZQSkFudFduakdDRnFuempMSDNCdFlZa0IxVkE?oc=5",
+   "fecha": "2026-12-19T16:48:50.000Z",
+   "etiquetas": [
+    "Mercado de pases FPC"
+   ],
+   "fichaje": true,
+   "prioridad": false
   },
   {
    "titulo": "Partido de las Estrellas: fecha, hora y estadio para el duelo estelar de James vs. Rodallega",
@@ -1174,17 +1359,6 @@
    "fecha": "2026-12-19T13:00:00.000Z",
    "etiquetas": [
     "James Rodríguez"
-   ],
-   "fichaje": false,
-   "prioridad": true
-  },
-  {
-   "titulo": "Selección Colombia femenina jugará amistosos ante Australia",
-   "medio": "Diario Occidente",
-   "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYjEzSVJBeVBxd0IxNDE5Vk5tVFo0aTU0djlBWUhhMlFzUVdPMnpzRzd3bC1RclduVVQ0ZUNKQkF4alR0SXZBSm5TYVVyMm9PdXZjdFg2UTdXWVUxSHFjOTFnWWRtS0pQVTNVaFJIV1c1U21pV0dGZ1hsUW4xUzB1Zmh2MHPSAY8BQVVfeXFMUHBZeVFFYWN6S0V6Z0U5anlEbjY5N0pKdzdGbmx5Wlh0Z3RiVHBhZlh5RzVxZ2M1S2lmR3JLdk5DdUJIRHVNUFdRRXJQMTJILXo0VGIxVW1vU3VEdFpWUUF6NnEwaHFBM3pSWmprTVpMSThoZGVqQmYweHFsb3N4ckU3bW5ZanhaVERhbEFPTkE?oc=5",
-   "fecha": "2026-12-19T13:00:00.000Z",
-   "etiquetas": [
-    "Selección Colombia femenina"
    ],
    "fichaje": false,
    "prioridad": true
@@ -1311,43 +1485,10 @@
    "prioridad": true
   },
   {
-   "titulo": "Liga BetPlay 2027 ya tiene fecha de inicio: calendario de la Superliga también quedó definido",
-   "medio": "Futbolred",
-   "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOalMtSDdVTUtxYk42UUg2M1hGc21LQlRISmJHRUl2bmdid3ZfT3ZPLTAxRDVxeEs4OWVMZG1wVWdJSkRnTV8ycHZ2aEJOdGl2UEE2RWxYZE9sWDZrMlBCRWxkejZqN2xENzdsVXl4U0tyNUdkbXZqTVRDY01HY1pDaXdyUlgxUU1lOW1BREpuc2UwR2Q0VzJkdi1hanRJNE9oVjBNX2lmNzdSc3l4RGJWRVBfWmNXNHd6cy1VYUhVY0U5Q0dncHB1TS1nM3VkTzFJbGF0U2RhSEhpTkxpRC1EYzJGTTFSa1nSAewBQVVfeXFMTm5xZDB0am1HMFdBa0NMX21qY080VUF4NTVScFU0Yk9tTnp1T0xpdFJYMU1BbVczeUYwZDFkUVMySFVkekxGdWxCaEthTnFtSFRvSDdoc2tfblZQcTVqOW4yUXNieU9USEdqaThCd1F2VE1qdnJ6dVltSFBvZ1ZibWpxZ3M4WWFXZFJPbjFacVZ1Mi03ZXI3cWtDQ0w3bTNjZENkT0xseGI2VExpR2JYZWNOal82ZFJGTkxTUHUzSm9ieVhGeW1XLTFnUnNkZHdzVVJRejBiYjFwWEFVYmNyZi1PZkZ6ZlJGSURvZzI?oc=5",
-   "fecha": "2026-12-19T01:42:54.000Z",
-   "etiquetas": [
-    "Liga BetPlay"
-   ],
-   "fichaje": false,
-   "prioridad": false
-  },
-  {
    "titulo": "Luis Díaz volvió al gol y selló una marca inédita del Bayern",
    "medio": "PrimerTiempo.CO",
    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTlYWjMzRGVObGE5ZWhGWEstLU5mNy1rbkpnMGJzY0kxTlk4ekVCUXpoVXNaLVl6U0x5eUQ4WlhQZzA5LXp1VG10bXB4clo4enJ2SjJrbW9jQ1NqLWxVZUl5UDJoMk5salZuVzNzaGNFRUVqQ1JEeFpYQzBMOGV4SFZyTzhEZ0RtMlRxckNiMTlMbnVaNEZj?oc=5",
    "fecha": "2026-12-18T23:37:46.000Z",
-   "etiquetas": [
-    "Luis Díaz"
-   ],
-   "fichaje": false,
-   "prioridad": true
-  },
-  {
-   "titulo": "Después de dos meses, Luis Díaz rompió la mala racha con un golazo: Bayern Múnich se impuso 2-0",
-   "medio": "NTN24",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNEZLN0FLRzFRdFlBOEw1M3hrbnMtWEZySVRWVXRsTTRhUWYydGFUMHAxWHVpWHJQM2ZITlhjWEd5SjBLSGg1MUVUeG80Tk54QXJlVS1UNkdwTnhlMUQ2TFlIalV6S0IxZDdsVFdYVkhjVFVhb2NQeFdSX3hYenJ6TENTaXcwUWRPLW90eUYxUmVXQTFVLWFoRjNNNEh5MmpQbWp1MXlmeWxvbWpfZ0l1ZlJybHJFWXFCQWt2aTJ1dU5DSnFKam43dTM4R3ZJZ0dVQkVGUDBGc9IB1wFBVV95cUxQcmMwYXllZHdiWHJGXzBjUVgyMkZLYmU3c3hLODliWHRDYjlJNENubm04dHB3YUxfQ0dtYUVLaEY3bkNCMTdxS0x1UkJtSkRuaDZzUklnNnlaeVhZeFhCLUFsY3pfZUU4OFMxRWZNcVIyWGFDUW5tSFBTQVh4NHVRR0ZPc2hpZmpvck1RMWtVZ3E0Sm5vVDdDTWhYWElkdXpQTUhFRENnYU8ybjNnODdYTHJfM2xobmNyVXhrbXU1b0FuTnJTODVYX2NSWGRqd2tGNUxXV1M0cw?oc=5",
-   "fecha": "2026-12-18T23:03:42.000Z",
-   "etiquetas": [
-    "Luis Díaz"
-   ],
-   "fichaje": false,
-   "prioridad": true
-  },
-  {
-   "titulo": "Luis Díaz corta su sequía y adelanta a Bayern Múnich con un golazo",
-   "medio": "Win Sports",
-   "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLXlncVFVeWlEeFNna1VEa0FNN1hyX0ptdnVNMHNTMThuUWRILWIxcHpabHpZU1U4MEJCR2RYM1JlbGVLOFhqTmRJcVZuZkJQWHRFX2RrV2wtVHRhRVNPbnhqVGtzVFdWTUItQUZwQ1FZMDdSRTl2TERyakFwZUdMUTlvaUVqbHR1M1NkWXNqb0g2Q21Xc1BxelBVclhfejA4bnFueEt6YWxnbzZBMVVfeE5vYXpXdFFpblo4OGVVVjRWNDd6c3hB?oc=5",
-   "fecha": "2026-12-18T20:27:32.000Z",
    "etiquetas": [
     "Luis Díaz"
    ],
@@ -1383,6 +1524,17 @@
    "fecha": "2026-12-18T20:14:00.000Z",
    "etiquetas": [
     "Selección Colombia Sub-20"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
+   "titulo": "Ahora quieren ser campeonas La Tri Femenina Sub 20 consiguio el boleto para el Mundial de Polonia",
+   "medio": "futbolecuador.com",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQVzVYcEUtQ09HV2V0MkI2TURwUGZsSWZwRjZad0lvWDBybnZNM3g1eHFmTnZZemdQWVdBelRoVTVHYWpDZ1BpQmxLbC1BMGhZM3ZXVUI3LUVJNGZobEl2Rm9sTUtIaWFHSDd5UWhySTJZOHY5MG92Q3R3SFlKZ1cwZzJBYlRVbUhITjlnYnNEaHNrbE56aWozbDlScld4Y3lhMXA0Q1ZDNFg5ZEthYlhRaTlabV9OYWU1b1JZLTM3ZzFTWkN4UmJOOTRUMEp6YVBWd2h1XzM3RmMyd1JSdUEwTWttdTlEb2JidlZYQ3FuYVpEU192TURleDVDZ3VyYXJJM3htV1RNNHp0b0F0UFA2dENMcnRIZVNRUUt3RFpYaFdzMFRFaW1YRkNxY2p3RERYRGplRGRQX05zbTV4NVhJN3N1NlBITzdaWkJsSkpGV2pOMkJsR0xKTGZTT2NtWklmV1Fj?oc=5",
+   "fecha": "2026-12-18T20:10:48.000Z",
+   "etiquetas": [
+    "Selección femenina juvenil"
    ],
    "fichaje": false,
    "prioridad": true
@@ -1622,17 +1774,6 @@
    "prioridad": true
   },
   {
-   "titulo": "Jugadores más valiosos Liga BetPlay: James, Juanfer y Cuadrado caen mientras Rengifo y Parra lideran",
-   "medio": "ABC Economía",
-   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa0lsRDhDbXFuck45RUtfZS1Pb2QxLWlHOUlSckRhd2VnazNFdGZPdVJ5dVp3ZXhEQ2FJcWM4Nm1vRlNpQzNTak85b1JvNU9LeE96R1NOWXY2Z3FRSW5Xd18tdHk5aUI3TWRSYmNFbnZERGVUMktPU2h0aXU0Q3NaeXgyMXJodnhzZTAySlN4X0hnSC11eVB2UWhaY2czQQ?oc=5",
-   "fecha": "2026-12-18T13:23:52.000Z",
-   "etiquetas": [
-    "Mercado de pases FPC"
-   ],
-   "fichaje": true,
-   "prioridad": false
-  },
-  {
    "titulo": "El mensaje de JuanFer Quintero a Teo: “Así seas incomprendido y fastidioso, te respeto y admiro”",
    "medio": "Caracol Radio",
    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZlYzRHFDclRNR05MamYxU0hMbzN3Q1NxaE0yUUVfWFh1MUlRRFc3bnRPc210MjZMdEJEZkh1VGFqN3VJY1I1S3RQcHJ1NGRid0E3MDZUR2xfM2V1TUViVXB3VUpzRnFDcXBJaVNELU1WN1MxOGstQklqTWVLVHVPTExFX3FuenQ1a0JNb3A4YlVhVU9FMDUwMnB4d0U3aUhLa3VybFEyVmZMU2x6TW5DRGZENmQtY0ZFa21xQjA4QnZUQ1R0U1HSAdoBQVVfeXFMT2pwdVJtbmtjUzJBV2NVX0xZVzhxTTEzejVIaEFrTjdTQzRvVjI0SFhMNlhWenllNVVIczBoNzJSa2k3eU9xXzkwbURpdXJaWXU5ZndOVHZwOU5WOGxia2gxVnMxOHM0UlJPVWU1WHZyRnlnWVJFRVQxSHFheFBfS0FOUlJxNTlsVjF3bnpTcWRKR2VkR3ZvVDZDalExVi1oZ1ZZUTVfRlJJVmpPdjNiWkN2ZU4yWE5leUlCZ0NlLWpHMllITjVtR0pLVzR2Q1hjM1JrbWxiNjRNZXc?oc=5",
@@ -1666,6 +1807,17 @@
    "prioridad": false
   },
   {
+   "titulo": "Javier Reina seguiría en el Deportes Quindío; José Lloreda saldría del equipo",
+   "medio": "Crónica del Quindio",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkxYY2M5c3oycE5aOVgwLU0yMldoLXRxcTQxVWNzTVRqakdDRjRQMEpMb250TUY4cHZfcEx4WkhtYXJ4Z0RCOEN5dGlscjQ2LWg4UmprWFVPbFRsTk1wZEg3VUZUb3Nra09VMDZNTTFsTkpMRkxIckU5cTJwbjJ3S2FjRHBOMXZVUFRIY3cxSzVBSEVSUGR1TGtlRmxBZTdpUlNvckN6MzJhSHJVVVM4YThNMEZaUQ?oc=5",
+   "fecha": "2026-12-18T05:01:50.000Z",
+   "etiquetas": [
+    "Selección Colombia Sub-17"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
    "titulo": "Qué fue de... Falcao, 'El Tigre' del Atleti: Su nueva vida en Panamá con la cantante de baladas cristianas Lorelei Tarón",
    "medio": "El Cierre Digital",
    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWXV0WHZvUDBpUVJ1eFJCRHdDRFRNc1plSUJPSnJmUkZpODNieDFYeWRjRWxiMXB4N2RLeE5Sd1MyREZQSlhMTWhlcjJuUnFPSXR1bzFIZHN0WkthYmpmN3ZiamZjenBNSXo0R2ItX1BmVDRBQTNaV2NrYnpNMkZ6SG9YMmJGR1Rjb0thdGRsSUlXaUZsZ2QzVUpkVl9nVXJYaU9nLTNWMVc1RU9KbE5PWGdKaDQ4QTBDbU11QnFyZWpsbER0MWF3Q1V3?oc=5",
@@ -1675,17 +1827,6 @@
    ],
    "fichaje": false,
    "prioridad": true
-  },
-  {
-   "titulo": "Santa Fe salió campeón de Colombia y ahora le quitaría este fichaje a Atlético Nacional",
-   "medio": "Bolavip",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdmhTblVINGkzOGZTQkVOVUtGQjRLbWhhbGJSaXg1V0dVLU93VzhGcjJSQ3E5TFFyVkQ4eWZua1Y1eEstbEo0amZVaWtCZlpVYXhyWHRYdWU0RWtmSEFaaUZsR1lsV1dVWmZTMmFrQTVSUVJGUkc4MXpfWTMzTzN1N2NnMWNQZElDWU5laE9MYTg4cGNobXozdHFIZ3NXbzJadGFFc3kzaW5LcVNYMnJRb0NjQWFZcE1YVXNCWWlTdmbSAcYBQVVfeXFMUGE4Q25mbGxQak41NGIwN2JwLVhEMjExc0JRV3ZVdE43QkdsTzV4ZHlXQWFVVXVfaFRTejktbUFxNzVMdktVS25EVzY1bXFYRVIxWXpEWkRfb1NMZlVESzBwMW1jNU5kZGV4WGJza196cXg5cWpYbkFoWHlnQ3R3d2pPcG1tSkJUaG1XeUhUc1l5ZHZ1d0JJeWJ0ZkVLRHJRWDE3TTF3ckQ0Y2hHQi01ck1JRVFhSVEzeEIzZ3FtX0Z0ZDc0YnZ3?oc=5",
-   "fecha": "2026-12-18T01:00:00.000Z",
-   "etiquetas": [
-    "Fichajes colombianos"
-   ],
-   "fichaje": true,
-   "prioridad": false
   },
   {
    "titulo": "JEP imputa a seis exintegrantes de las FARC por hechos contra comunidades étnicas.",
@@ -1799,6 +1940,17 @@
    "prioridad": true
   },
   {
+   "titulo": "Diego Martínez es el nuevo director técnico de Ecuador sub 20",
+   "medio": "Ecuavisa",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSDJPVkcxa0RNa3BaQWRYRXJmMGRUamJKZkZrbllsMG0zd2w4UU5IQXB1aW1qQl9YTWpOcnF1d1ZEQi02enNjbEJjLVpoUkxnS3lNRkJUZHl0WWlWbjAxSzFxZzRMOFNiWXlRS2dRLUd2TVowTlVRekJIQUVqckRkbUJSdlFiSndHbUh6RkhENWxCejJCNmpIbGNkM3lxZ3dxQmQtaWNoVllCT1FTNVZyeGUwUUNIX3dURS1pOVl4cVhEWFdB0gHKAUFVX3lxTE94aDM5eU53Ulh3WlBCZDBFNE40UXhvX3M5eml3cF9MOGhOY2JVLUJXTnVHT3VRRXFEQzFpQ1N1ek1Mdm9jQy1GTTVmdTRSSVlNOGdFNVhEcDl1UllvYlhuOHFVdjJqMjJLRGN5YWVOY3IxSUhBTjVaZW5LMWhXb1FOSlV0blpFRnlDNFpRNTU2WWVjZzNPa3N0dmJXUVdDZkRFZ0VSMTRyM2J2T0pKMW82ajY2amtnbTgta2IzRU8tYmFGWUhPNVZadnc?oc=5",
+   "fecha": "2026-12-17T18:41:25.000Z",
+   "etiquetas": [
+    "Selección Colombia Sub-17"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
    "titulo": "Federación Ecuatoriana de Fútbol oficializa el regreso de Diego Martínez al banquillo de la Sub-20",
    "medio": "El Diario Ecuador",
    "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVHFUTklFcjl5TDBwbVI3NXVQVUhQQzM3SjY1Y1VmWm5nRTg5WFphZEpJMTNSbjBkNXJGc2ZHMmxnMHE1cG5Mc1AtSUlqclJMb2hoYzJMVVZFN01VVGMwNGR4VTVkRktBN1o0UkxPV0FRc0FvRVY3aDJQYlNOZ3BiZzdHSmZFT3pHeVI2aWhUWDlDc2pDM2tIUkp2TmN0UWZFUTd2eUZJMmRjay03cVQ4TjFUa3VYODFuM25aMi14cnRmemNoZzhVMmxiVUZEdk9GRmRzaWRpUWs?oc=5",
@@ -1810,23 +1962,34 @@
    "prioridad": true
   },
   {
+   "titulo": "¿Cuál será el rival de Atlético Nacional en la fase 2 de Copa Libertadores?; es peruano",
+   "medio": "Noticias Caracol",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcUVub3pTdXFCRXBSSHItd2tQSEI2SDBwcWZmTjlmb2d6RXk1LWp5bHBlbHM5SkM3V1hRNzAxVHpjWnpSdVJZREZCeHBFU0oxM2lyZE9lNHp1TTc4WU82Vkg1YUJ2VjNraURMR2ZoeU9PNWxOQ2xWWUxEalVKZHFpY2tobGJITlVTeTUzR1Jibm5FT2s2X3RQVzZ1YWFzZXNLMEJidTNzenJhWkw4cFkyeTdBNFFCaGp6X1REVzRpMWJqUDA1d29rTkRkRTDSAdoBQVVfeXFMTnM4MUJIcnR5Rmx3Z21rU3NJMVpNM3NYcWFvdm1neTVsYzdfVnozdGVkQW9zdEoyZlBWeDhscU0tdl84VzBDRndDRENPRVNoc2huWS1iMEwySUVneHZmRnduQnBYa1lScVFSMm1TVjdRVkt6LS11RHk4eXpGWDl4WTJIRWdVNWF2M3VDX3BmMEROQjZibjVjNFM5NkU4LVBGV0RmcE9uOU94bUtRLUdKSWRaMXo4bC1iMzB2NlpzcDRvNVdQOFUyN0tJZDFDd1hOX3FUOG5jdXR5Wmc?oc=5",
+   "fecha": "2026-12-17T17:47:11.000Z",
+   "etiquetas": [
+    "James Rodríguez"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
+   "titulo": "Junior, Nacional, Santa Fe y América ya están clasificados a la Copa Libertadores 2027",
+   "medio": "Claro Sports",
+   "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSVdGYzVSTmxwRXo4NTZlQkc0MUxhTTB1TC1RN1E4ZEgxV3I4MkxWckpUaUdlc1JwOGUwM0R2bGFUZFlkQm9oYjExTTVQb0VOSVB1RGZkZjZ5ZnZNclZYek5idnRGTThkaFBlT21fM2drdVhxOGhONkkyNGdwTU9uRlhrZmVGQXo5dzhxYUkwQlZXbmRpWWc?oc=5",
+   "fecha": "2026-12-17T17:30:01.000Z",
+   "etiquetas": [
+    "Jhon Arias"
+   ],
+   "fichaje": false,
+   "prioridad": false
+  },
+  {
    "titulo": "Selección Colombia jugará en Cali tras 27 años de ausencia",
    "medio": "Diario Occidente",
    "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaHdSZy1JUTRfemtqZHhuc0FPRVE4UFRYTl9fUzZLR09FanktSnBsaFBjN25UMFNMZ2NXbkFKT2FLaXg5cXZDZ0FPNk1FUG9HazU4dDlGLWJ0blo2dVJ3U3F4LUFKQmY2MmlLUndOZFJNZmloVmNjMHVpOTR3ZEgtbzg1VlRFUm1yVmFOUWZR0gGYAUFVX3lxTE5sWENGRTJkM2RuZV9kOEExQ0tjSUNfZm5UMDZ5b3VsV2dycGkzU3ByY1lKNG9XTm04dnRWLXV2X20wcUpIeXpiWWpaUXZsS1NhQTR5ZDNzOE0xT3BFUnd2VVRvTkJOUUF6ME9RY01sbWo5SmxDUWs4YTZCN0tVTFROeV90eGZJWjBaZmMwUjl4OVdXOHE3akk5?oc=5",
    "fecha": "2026-12-17T17:28:00.000Z",
    "etiquetas": [
     "Selección Colombia"
-   ],
-   "fichaje": false,
-   "prioridad": true
-  },
-  {
-   "titulo": "Ana María Guzmán lamenta nueva lesión con Colombia",
-   "medio": "Diario Occidente",
-   "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvck1PNVFaTTFnZVlQY3VpdkVRZEhqWlJhSkl4QVNmMnd1Y1lyQzFjYWRTTVB5T29aTnRjU0dMVlliVnRaSGxBNHhZWXlfMzA3ZV9vNWs4RnJBMGJCcTFJY0NoQUYzUEJwYnlXOWMzdkzSAXtBVV95cUxNUmFNS1lLemZPNU5aZVlkaWxFdEI4cXQwSnl2a2tIWl9NdWtVdHZDSkNTU3h5Ti1Pd0VELUxTd1dCdjFONkZ4VHFXZHRLUkVqLXNwNVo5MVhnUHFBS005dDh3UzlRTkdVVEV3RjlHQnhmazY0M18tLV9naEU?oc=5",
-   "fecha": "2026-12-17T17:28:00.000Z",
-   "etiquetas": [
-    "Selección Colombia femenina"
    ],
    "fichaje": false,
    "prioridad": true
@@ -1854,28 +2017,6 @@
    "prioridad": false
   },
   {
-   "titulo": "Jawad El Yamiq se separa del Eyüpspor tras cinco meses",
-   "medio": "Tu Futbolero",
-   "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmhBUUplZVcxclhqY2RwR1k5X1BPZDBXNUx5X0ZhOWdzcnRBQ3MyNVp2dlh2N0FlMVdZNlRxUlVtY3JQRm90UUNsdUVmVHAyWWhyQ1BCZVE5VGdfakg0czlOT2JQbjFpQzdQb3FQZFJHbWw5QTZPTEljVmVBcmFZUUVYQ1FURUtqSG5hODRsLW5wazhrQnpmUDFCb19uUmtf?oc=5",
-   "fecha": "2026-12-17T16:15:15.000Z",
-   "etiquetas": [
-    "Davinson Sánchez"
-   ],
-   "fichaje": false,
-   "prioridad": false
-  },
-  {
-   "titulo": "Santa Fe ya hace cuentas: El dinero que recibiría tras ganar el título de Liga BetPlay",
-   "medio": "Colombia.com",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeHdZWTFSc2JLdnZMdTRERGFTMmxrSGdIQjRqUTBKVHRHZV9fMnB6Tl9kYlBKMWdIZDZKRGNXWE5XdGNZeWY1aDdUU0xCX3R5VXRHcldBbVRjZDhLcWltdFVjd0VxckpzWjZIU1drdWhmdS14UkphVkdJWV9LMnllbGJnd2dBNmZDNFJlSGdlOTJSdTlmZV8zdUVJX0RwaHdmTDIybS1Jb3Q2UUxXS1FoWnlCb1dfUQ?oc=5",
-   "fecha": "2026-12-17T15:29:55.000Z",
-   "etiquetas": [
-    "Liga BetPlay"
-   ],
-   "fichaje": false,
-   "prioridad": false
-  },
-  {
    "titulo": "Más allá de las canchas: James Rodríguez protagoniza lanzamiento de marca de moda colombiana",
    "medio": "Portafolio.co",
    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWU55OGpuaEZpR1lOTFFVaUtyODNidDhmdExITG5vdmVmTWdwYVFablFnVlNnN2JXeWpzb25XNGNXekZxWEVOQzhMeTc0SEE3c2pFeU5jRHpjeE5sNERoc200bHRqeGxIZWtJOFlBdG85UnZMYTZmbktzRldKTUVUclZpRWwtdV9nRWEtaXJzcGduNXZaSXBpRTFvRWs0amJGbThCWHp1dUNKNWdPSXNWX25uTkhsVXRqdFRTU1pYRE9fYVplQlNmQ0kxYXVvMWJiSjFhY1pxcjVxd9IB3wFBVV95cUxPQnA4Q3I0RldkeXRwX2RWYXpLNGVKMHhXWGFjZDBKeUozOXRXWTZHMTBfZVhEN216WGswUVF4YW5yVHlMajNYMXVETG5FLUtKVnZtdUdmQlQtcmVUYkg3b0ZQMGNTeVcyd0R2eWpwNXA3MGU0eWxfVF9WLWFEeW9qQzNZbjdOTl9BTUNtR1dCaVBWWlJRMms2dE0xeXFTcW1mcUE2UTNIZlF3S1NPUnpPcjNqd3N2TERpNFFWemg4Mi1fbS02YmhXa2JSSk1VN3gwMnNOYjZRYldPbDY5UHpj?oc=5",
@@ -1898,6 +2039,17 @@
    "prioridad": false
   },
   {
+   "titulo": "Rauw Alejandro estrenó en YouTube su concierto en Nueva York: ¿quiénes lo acompañaron?",
+   "medio": "Caracol Radio",
+   "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeFNTdi1FNzJxQVVxVFpzR2NCd3g3MjQ1eFI0LWoxbzhERWdPX3RBaUNhVHNNSll3VTBndmVOcElCaVJNdDRRU1NabERiM09rSGdjVmU0M25BTnQ5Zm1IX0IzQ01pbFE2cW15aXNhazM4MTNxNy1MYWM1Q0VHUGZnbnBYSjZpeXlZVDJ0Q29CUWVId1hza25xNnBuMjZjdmlyRFdwVnY3SXRNbGo0V3Vqc3FiM0NRVExqdEHSAc4BQVVfeXFMTnVUYVliWXVZcklRM0RVVmlWRktiVmt6M0RDTllkWFRYSS1ObENBTDlBMkthek0xbGZIeXpIc2IzNElFRDlHRVNHMG1XNE9iWWNXel9laGpCMFU2XzRoeEo0ZkNTc19fYnRsdFJQYWJkMmhvVmpNb0hUY0pKQVZkSk5fQktEZDFwME5rWTA4cnFEN1hGaFY1MnVFS3lJR0Q3ekdENi1xUVp6WmJEU2ExakF6Y1RGVjJ3M2dCdklqR01SZzNId3RUT25yX2tXWmc?oc=5",
+   "fecha": "2026-12-17T14:08:31.000Z",
+   "etiquetas": [
+    "Selección femenina juvenil"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
    "titulo": "Crystal Palace 1-0 Sunderland: resultado y resumen | EFL Cup 2026/2027",
    "medio": "EL PAÍS",
    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWW5selZnMDh4UXdRV2hJY01TMjFPMUlXLXdUV2V5UDNKazI4YkdzUkpqTUt6b3MyblVDRDFVdnVfekxtb1BPeUNuT29nNlBDRFpKeTh2VXNrS2k3Yl9Ha2VnRjdFWW1IN1IwdXEwUTdCVk1tRDY3d2xPV2gyX3NkeUExTDMwNjlWdTlwWDJ4Ny1JclhXVzc2Rk1SbUFLbE9oNTlxQnRPSHcwano1dlg4dg?oc=5",
@@ -1907,6 +2059,17 @@
    ],
    "fichaje": false,
    "prioridad": false
+  },
+  {
+   "titulo": "Rayan - Todos los goles",
+   "medio": "Transfermarkt",
+   "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzdU15X1hvT0pGR3lmM2FLamtDN1M0bHVqSjRCWnpRZm9HOF9Fbmdqd0g5UE1MWWI1Ynk0bjgwX0kycUpMSUFJR0cxM3lndzVSRFZVblZMazVzcTd4SVVrSTZfR3J5aUxVOGxV?oc=5",
+   "fecha": "2026-12-17T08:00:00.000Z",
+   "etiquetas": [
+    "Selección Colombia Sub-17"
+   ],
+   "fichaje": false,
+   "prioridad": true
   },
   {
    "titulo": "¿Cuándo y dónde se jugará la final de la Copa Libertadores?",
@@ -1929,6 +2092,17 @@
    ],
    "fichaje": false,
    "prioridad": false
+  },
+  {
+   "titulo": "Marruecos (F) vs Colombia (F)",
+   "medio": "TUDN",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOamUzaFVYZkRWNkcwNDJJUGszNTRnekNnSDZmSWxueE55Q1lGNDUxRDFRNnZxd25fcXZDX185ZjBYWXJ6MjFLN09vZmJlZERzcEhsTzI4TGFjOTd4ZUptQW9aNy1wYzFuRUNUWE4zTENkV0R6SnVQSHpuaGVrU2VtSjlFSG0yRm9vN2FMY09NOFpsdlNLT01xR1hlS2J6RW1qSlFXTUU2d0gtdw?oc=5",
+   "fecha": "2026-12-17T04:29:58.000Z",
+   "etiquetas": [
+    "Selección femenina juvenil"
+   ],
+   "fichaje": false,
+   "prioridad": true
   },
   {
    "titulo": "Ni James Rodríguez ni Emerson Batalla: joya de Atlético Nacional es el jugador más costoso del FPC",
@@ -2145,7 +2319,8 @@
    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbFlOZ01BMUpIYl83bHl0aU0wdzZHRDVtOG95YUdxQ29aRnV0NmduZkd5NXVyRE54cHpYbGN2VGhDOEs1aGxSa1Q3NEpBOGFvMFlRdTBSb2pSQV9IS3lkSWdtNGI2WWNmSFYyenBnM1UySzlSemEzbG1TcnpIVUg5SjhfUFNiRDQ4bl9KaGtmdEo1bmhveTdSdHRZcG1kU3lGbTRHbHZPVnhkd3JicTl2YWRPdGE1cHNjeVZtVE95dm1ZNGNXNGfSAcsBQVVfeXFMTjgwbHcxY3BMcTVTNDhyQ2JxOGdYUE9kdllEa25FLVRTMTkyZnZwc3dPNXZnVGFCNERUbjJTbTBoLTNnTmVTcWVmaFdsNlZ2RzdhLWVoYXAwQW9PWTI0WHc2ZHREb3E3aHE5YzFSTmcwdUhyM1ZPNzFfM0lMUlUyZFR6bk8tcXFmczNjNTZUd3dFbHh3bHNOZnVwbmJZWXJNN2lfMjh6N3hIVnUtSWJCZ2swWGNoVkxyajFuZk5TQ2tHUUM1YWc5QkZqeDQ?oc=5",
    "fecha": "2026-12-16T18:30:46.000Z",
    "etiquetas": [
-    "Mayra Ramírez"
+    "Mayra Ramírez",
+    "Selección Colombia femenina"
    ],
    "fichaje": false,
    "prioridad": true
@@ -2234,17 +2409,6 @@
    "fecha": "2026-12-16T10:49:22.000Z",
    "etiquetas": [
     "Jhon Arias"
-   ],
-   "fichaje": false,
-   "prioridad": false
-  },
-  {
-   "titulo": "I. Córdoba 0-1 River Plate: resultado, resumen y goles",
-   "medio": "Caracol Radio",
-   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTdLR3BWSkxYV25JaW5HWHpoLWg0Z1B2Tk40OHNOcEdNQTVZa3dBbGJZSFZaV0FBZHNSNHgtR0Q1RVE0WC13cXJ5M3ZxbUlCNmg3Zy05YVNEUTRMaFd3bWdza3FoOWU3YmVXanlPUVRzN3VjVkFSUGlyS096QXdIX3BUMkZuREJ4SEVFbWNrMXJyR2RCdTdZ?oc=5",
-   "fecha": "2026-12-16T08:07:00.000Z",
-   "etiquetas": [
-    "Jhon Córdoba"
    ],
    "fichaje": false,
    "prioridad": false
@@ -2382,17 +2546,6 @@
    "prioridad": true
   },
   {
-   "titulo": "El jugador colombiano Jhon Durán se convirtió en papá y mostró las primeras fotos de su bebé en redes",
-   "medio": "Telemedellín",
-   "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wX0J0VGxVVlpFdEZza21pc2NaQ3pVWFp1YzFUNVVkSFVtLU1kZ3NfMXlGSzQtMGxVdk50WFpuOXdWdmpDb3VWdHVCS1JLT2twTlUyMTMzVGluVUpaREpsSVFGUWt2Zmh4dFdqRThiVE9BZw?oc=5",
-   "fecha": "2026-12-15T21:57:48.000Z",
-   "etiquetas": [
-    "Jhon Durán"
-   ],
-   "fichaje": false,
-   "prioridad": false
-  },
-  {
    "titulo": "Roma vs. Real Madrid, EN VIVO: hora y dónde ver el partido de Linda Caicedo en Champions League",
    "medio": "Noticias Caracol",
    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaFFuSGdOaW9ZNDVOWk1FSG1NMFEwbXZ1MlBSRVZwYlNoUGpkU2ZLZjZnUTBaa0c4YmdKV0Z3akx2VVNlc24yTzV6ZnNHQ3VBVGpKdG5mRE5zTTRvT2k4QmpuQll6aXhLT3VlV3BZLUFrZ2lnYTduMzM4N1N1SURaZzJBN2ZRemdrTzRQWXN0bkkyVE52Zl9wNGo5R3Z1M2cybWw2NXlIdktZN0xnUlA2MXF1TmhfeU15bFpXbFRPMGctX0NwNXZnTUJNNUVfTTZXUFM5NHRoc9IB5AFBVV95cUxQRF9VcjFrbjV6Nm5qVWxpWl84Ung0SnVacDlSOGlOTFJKLXBNZHBkQWxEZGtaR0R6YzFodlN0SkFRVnlta1FSWWVid2lqZkowVGF6QjlTTGdrWlZud3hKZklNUFEycGp2SXlabUh6Wm1WNmk3SXNGbkN4MVVpV0N5Q1JyalU3V0JXazFFMUV5R2ZuQ0dNX0JJNncycnh3ZHlIVHEweW96WExqNElhUF9ObXJ6N0g2Z1QzZnNmRmNXTlhLdkJ3UEtySGcwTm8wVnI2TkNCX0xOczlHMl9sdjdQZjhST04?oc=5",
@@ -2415,23 +2568,23 @@
    "prioridad": true
   },
   {
+   "titulo": "Rauw Alejandro estrena en YouTube el concierto Red Bull Chapters tras un histórico año junto a Red Bull",
+   "medio": "Notistarz",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZzhOcHZheWdJZk9EM01LRGJMZnlkQ0Y1ME9Qa3VRNFRRcmI3MTByRE5HSlI4Vm9DOGthLVB2TkhUczBRRk9RMUFUZ2NmaXV6TVFINkh4ZDJuUjhhX05TZEVLRUJxZzFDamRLZjdxUlpFOFlZUFFmaGtONld5RlBMd2JhUzVBZmh2ZDlWNDNudkFGYnN6eXZPNTB1a29uZk1wcDdPVWpjSUVxYmo5aGFON3BnSTByUXU1NFRKOHE4b0ZIdW5NMmYzdTRn?oc=5",
+   "fecha": "2026-12-15T21:22:12.000Z",
+   "etiquetas": [
+    "Selección femenina juvenil"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
    "titulo": "Este sería el defensor central que Millonarios busca en el exterior: tiene nacionalidad colombiana",
    "medio": "Infobae",
    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWjA4U3hCN0F0TnBlbXRoNVR4dFh4QThOQmNCa2l6RFdaYTBIbkRGeTRQSE13aENZbG90RnJVakNfeE1sNVoxT1FQYWdTNmN5cFdjT1FvU3QxSWhtNkpOam0wSG02YmNkNERTM0dFVkl6OUs3cXcwUVJxdzc0WXBSa3ZpUk5BekdMOTVzN3Rqb3BOb1NGSWtGck5GOWZzSzRvNzR1TF9CWFA2VS1HTlVILVlTdFliWG5tNWdrMXFkVTg1NWp4UHFRM0VERmJpVk9UaDU2WjI4NjRfYXJwcndfZDBIRGFBQdIBgAJBVV95cUxOT1VmaUJ4eXNYVXRJMFJobHpmalhvZm9INFd6VW9UQXlSSWdDc3BER0lVV0g2bHJmUk9qdWJhSHZicU9xdWRDU3hMVk1kZng3d3haM05BRzktWlFyMm5TNWl0NGFJU3o4dk9vNzJSYmZOalZKTkNIODVKbFVkVFlTazhwLVY3bzNFRGN1Nzg5US1hN2Nsc3lxR2dGcVU1b0hrbGxXTU9wdkJsN2NJcTJLREs5SkpGeUJQOERZS1VBVGotcnhMNzBsLVI2SjFoVTdJWC04eGFFNGNod09UN1ZTR3lHNm52Y0dLMG1SYVBNZzI1dlh3ZUdZWEJ1N05Xdklv?oc=5",
    "fecha": "2026-12-15T21:17:00.000Z",
    "etiquetas": [
     "Fichajes colombianos"
-   ],
-   "fichaje": true,
-   "prioridad": false
-  },
-  {
-   "titulo": "ÚLTIMA HORA: Junior quiere romper el mercado y busca importante delantero",
-   "medio": "El Deportivo",
-   "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNelR6ZzI1ZW9DYjdUOG5raEdFRjlkcG11TWZLTkFtM09pSjRkWnU2VXFBeTcwVTB0bDA4bk1KQWZCLU1MNnpSZXEzMzlHQTRSSkZHM2s0RkhmT0xsNFVIVVNBeVVRSy03X0ZNMi1nZW1vbEdqMWlGeExuYjFLZ2Z5MlFCU0JFYk93VFVUZ2pzbTI0NE9DWGV3Qi1fSEpjRlUtUHhHTjF2UEg5ZW9nVUw5Wl9wVQ?oc=5",
-   "fecha": "2026-12-15T21:13:56.000Z",
-   "etiquetas": [
-    "Mercado de pases FPC"
    ],
    "fichaje": true,
    "prioridad": false
@@ -2509,7 +2662,8 @@
    "fecha": "2026-12-15T17:37:57.000Z",
    "etiquetas": [
     "Jhon Arias",
-    "Davinson Sánchez"
+    "Davinson Sánchez",
+    "Luis Javier Suárez"
    ],
    "fichaje": false,
    "prioridad": false
@@ -2570,6 +2724,28 @@
    "prioridad": true
   },
   {
+   "titulo": "Histórica: América Femenil presenta su nuevo jersey exclusivo",
+   "medio": "TUDN",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMDI4dExQU29naDBadk1NcXRVY2NSbHFWc0xjVFNfMzhfb3FpSFVPNl94NUE3NmNXaVE3b1FVbm1uYjBqNnJhMldGTmlUTTAtMTkydDRYeTMzVVFZenZ6dzRpOVdzTFhtQkQyU3hRNzN0NEc3Qk1JZUFGazR1ajFQakdRV2JMZDlqX1Y2emZBR1dVLUl5aWtTRmxOU09VdjJvdVNPNl9TVm43R2ZBLVlMY2ZIdElhdXpBbzVKdWFrOA?oc=5",
+   "fecha": "2026-12-15T14:35:38.000Z",
+   "etiquetas": [
+    "Camisetas nuevas"
+   ],
+   "fichaje": false,
+   "prioridad": false
+  },
+  {
+   "titulo": "Él es el costeño detrás de los récords mundiales de Yeison López y las medallas olímpicas de las pesas en Colombia",
+   "medio": "Las2orillas",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdTMtYXJJRTBFVzAtX21WTldzV1pyN1o3M2lrbjgwUVM3MGJrSF9OM3g2cWxJbDEwYVFQSzdkaGl6bmlUbnUzQ3BWNTRCam5jOGdzUUlCelN5OU9iTTZmckxHa3RVbk5YWXZ2SDBDdGxIZFZJc0JqazJyRHhoWHJ4RDBHSnlhTE4yY3NYblZmdTZhSFB6akg5alJDcU53ZXZPNVQtOEZ6MHd2cmRKbkUzWTNHUllrYXRyQnh1VWVNaUQ2cnpLX2pJQWN2c2g3czZIeUtzNnNDSkJKQQ?oc=5",
+   "fecha": "2026-12-15T14:00:51.000Z",
+   "etiquetas": [
+    "Selección Colombia Sub-17"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
    "titulo": "Luis Suárez, ausente en partido de Copa de Portugal: “Necesita descansar”",
    "medio": "AS Colombia",
    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVGFNaEpPdy1fUTZVSEhDdE43S2UzOExSbEJseTd5TTJTbXdyd2c5SktlZGM3bHRrcGVnMmZjc09VSVVSeE1oUjZnZU42bzVOSXlDSmpiNGVieWszWGR5cVYtbmNSSFVfdGQ4OWhRZnhzMUF3QlFJc2taQ0U3WVJKc0o1d2NWX292Q1I1WEw5S0NOZ3M2SFNyVjNWZER1Mk1ENU44enUzYXlTd09IVWxONGwwS0g3TWdQWjVHZFRCaWx4VmRnM3VJMVJPUUJxM0sxSFHSAeYBQVVfeXFMTUcxRUhGY2Y4eENDU25QV0FLeDduSUJ4RWVpeDlSVnR6TkJMNHpPR3k0WjJURmFmcTY3V0hheEc0blU5ZEctdjFsUlZWclBWNUJMRlVUTXJhdmsyMmh0Q3gtQ3dzTFpVbEEwSmpDdUZPaURQT1FoLUpETnJwMkNyWWxKRkEyYlRMWHdTVGtfSGIwdXQ0a2M0STc4UUpXLXg3U2RlcEl3R0RJOEk1cnZhOV9MNVJVM2xLUEJyemZTcHhLWUd0ZFFhcmxxUmh4Y2dhN3ptdWhCWUdtelFNcUF5SDh2dnE0eXc?oc=5",
@@ -2604,6 +2780,17 @@
    "prioridad": true
   },
   {
+   "titulo": "Los cinco jugadores que Atlético Nacional podría vender al exterior",
+   "medio": "Bolavip",
+   "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLTNZM1lXdkRCYjZ3eGhTWXBBZ3R0THNrZXhkS09XVFRwc2RDazM1NHVtT2Jibmx2dk41MWl3WXJBc0g3cE96cGdSQVZNV1VlY24yNUY4RHNUT241ZVhxd3UxQlVQQVhWNUJON2RfQi1SQVNyUXVCU0pzNWEyOUFkV2ozM3Z4alBWTUZCSkJUZnRCc3R4NVRhUmcyZnhaREtaWXNrVi130gGrAUFVX3lxTFBZUE84ZExUaHJQeWVYLWdkUDBkMXQzU2hvaGc4UjBIUWFZWDNmWGNQcEpGV2hjaDNXcXNyZVNoWFp5S1JqRHNhUkJQNXNCNG9paUFMa0dnY09ZTmw0MS1uM1JES3NmU05WcHhENTNiaFdmTmVKQlpKNlVEdUVTTEkxYU1LcmFmVlZvejE1elBqbHp1bUtXeXpNQnlxRG1fYkl3ZE1ndjdacFRUQQ?oc=5",
+   "fecha": "2026-12-15T12:55:45.000Z",
+   "etiquetas": [
+    "Selección Colombia Sub-17"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
    "titulo": "Al Sudamericano Sub-20, con sede en Colombia, le ponen la vara alta; así lo ven para el 2027",
    "medio": "Noticias Caracol",
    "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQUNpalVYU1NBZkp2b3NIbHM4RnBkQ3lXNVNZRVlxRXRnUkMtQUMyQWJzay10MDk5SnUxaGsycWJwVzRLSmVEWjNaaGF6ZE94eTYtVjlyeHpRV1A5b2VNWDhKUTNTbzFHTm1qbWUyNTBDcWh4QUNxMm5jODhxSm9WdHRlOEZxWm5TSVVNSWVMYnB0U0ZRcURIVzUyMC0zN2lMYmJIaFdua083LVpiSkhQY1NadUM5SXcwMnY1MTktSWtqZ1VROTBCWk1TMzdUMzRtMmtVZFl2NnhwVUdlcVJxN0habERWLW1vZ2wtMtIB-gFBVV95cUxOZE52NjhRbmhwXzFqOElEcmZINEE5R0VPY0xaVlJLT2pxVDl6WFFxZ1VUZmFGNWRPMjE1blh6YUFLd2p5djNNcVpUMW1sZzVjaUwxMXBjYXl2b3NobExGRUgzRDR1NkFHZmk0S0s5Q2swaXM0ZFpZQmNaaFV1UVVYdGRHM2J1V0lBNUxidHJrYWl5Q2pkek11aWFzM0Vscy14WllXdVUyRk5MV0pvOUZjNXJndTBJXy1ZdkZHR2MzZnItS3NOVjJiT1h3WVQzbDVLRzZycjdITzZOMVZicVlXdjhfQ2NDQ0JuazhaWlVjQWpDZEVYa0hGZkR3?oc=5",
@@ -2622,6 +2809,28 @@
    "fecha": "2026-12-15T12:32:19.000Z",
    "etiquetas": [
     "Luis Díaz"
+   ],
+   "fichaje": false,
+   "prioridad": true
+  },
+  {
+   "titulo": "Filtrada la nueva camiseta del BVB 2027/28: Puma apuesta por el retro",
+   "medio": "Tu Futbolero",
+   "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYW95SnB6QU5zZmRkZFkzamJBZDVCaXdVOWVJNmYzdEplUDh1LS1kQzdJaXZHN0lPcTNFb09BNTlLVFo2MU5mZDhtckJSXzZnUDhyb1ItSnc5NVQwRG5ndG5mbDZuMUFsY2owRjJEdi1UQ0h3ZjhyeTVua3BiUXZjRnlYNzBWTDk4b2RvdmtWNnhtbXVWUU9CT0dmOW14MmhuQ2U4djRSbHc?oc=5",
+   "fecha": "2026-12-15T12:25:19.000Z",
+   "etiquetas": [
+    "Camisetas nuevas"
+   ],
+   "fichaje": false,
+   "prioridad": false
+  },
+  {
+   "titulo": "James Rodríguez en Nacional: su balance de 2026 sin títulos",
+   "medio": "PrimerTiempo.CO",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV29LMFNkTWdvODdjb0dJVWNHYWtFOEJPMlduNmNRdkJKd013MmpXWWg1R01rbGNMUHV2LW5RaTQ0R3ZEWFp0dXE0MkV0MWl4UkhpSkhCQi13UF9NRC00SW5pdDdMVkM1OXBGUWwwRWN5eGs3YW5JMVhoN2FlUVppcXBPZ25JWWpjeWQ3dlYzdEJyeFJX?oc=5",
+   "fecha": "2026-12-15T12:23:06.000Z",
+   "etiquetas": [
+    "James Rodríguez"
    ],
    "fichaje": false,
    "prioridad": true
@@ -2679,84 +2888,6 @@
     "Linda Caicedo",
     "Selección Colombia",
     "Selección Colombia femenina"
-   ],
-   "fichaje": false,
-   "prioridad": true
-  },
-  {
-   "titulo": "Video: James Rodríguez le salvó la vida a jugador rival",
-   "medio": "TUDN",
-   "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQkROYXF3dklhMm5SeEJVYjdQcjM5NXNVYlBRV3Y0dkFVSWxtNU0tQTZTRTR2M0l3OXVIY1FQV1c1emctOFhDRkdORmlXVTRsdmItOGlpVkpleUpqYUliR3J0VEZHanIzMVJQZjdHSzZhVjJyM056Mi1yTVBRaTRSbG5USkJEU3loQ0Y2NHloQ1REb3ZuVmF3Y3VR?oc=5",
-   "fecha": "2026-12-15T07:53:49.000Z",
-   "etiquetas": [
-    "James Rodríguez"
-   ],
-   "fichaje": false,
-   "prioridad": true
-  },
-  {
-   "titulo": "La Selección Colombia es clave en la FIFA para un romper un récord en el Mundial Femenino: números impresionan",
-   "medio": "Revista Semana",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObzl3RE5SM1pPOE5RT3pKakM2enVaM2hIWW03QlhJM2xyU2hDR3QzNjdZLTBrWm94cm95STE1RHlHUUJzUzF5OFZRNXBDZkFRMURiOC1PNHlDc19jVU9oZHhBMTEzaGRibldFU2xRbm4tbEI1NGx2SnNYYnBWa19fQk9OemJBd3VCTHpnZV9wTnduOGZTSjdZQWpBU0VZVEZ2VG1WVzFRTWs3ZDVIeTQ2MGlpRU9SQVlSeVZmTWF1eTZodWpTVHN0REdNODhXX0xuOXVaQm5RS01qVHEwajdPRGhScFh6MVczOGpGd1lmY9IB9AFBVV95cUxOOVpWZ2NXdmVUcV9nNnBYb3Z5VzNQOU5wNFBqcGlHTkt0UEE0VWNVTVlDWDBUUlZaa2ZmcGJRRWt3N01mbUZxbHB3YzZ0WElXWjNvdDI5NGZiQ1ZQM0tnaUV1bm9HcDZGWDNpQWpPMzI0VGs3Tkk2b295VE0zLXJZdzQtNjNhZmdlZGpTS3o3N2ZMRHRuMWtCQzd5V3hBaEdUYlgyRnljb3BiX0o2NkZhME0zOVF1S0xfRU4tbXViZ3YxNnY4dTFWSmtnZGdXSF8xc1ExRFhXaHQxUHdXLTJ2Q2h3QjV0WjhPY1ZDQWRobUxpRjli?oc=5",
-   "fecha": "2026-12-15T03:15:20.000Z",
-   "etiquetas": [
-    "Selección Colombia"
-   ],
-   "fichaje": false,
-   "prioridad": true
-  },
-  {
-   "titulo": "Estadísticas Selección de Fútbaol de Irak 2027: goleadores",
-   "medio": "VAVEL.com",
-   "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsSTlCSk5qNmJxMURrX0RwVXJNcXlfVFVVazgzQTFtb0pLRVVHUTVjY2o1VlA2MjZSamdPbWZPOVFoM2E2N2pJWkFxd1UteFZzYXJteEhYQ1pTT3BYeTlZUndNM0EzM2dDUnFYV0tic3lWY0RrWkhubTJjN0c?oc=5",
-   "fecha": "2026-12-15T03:00:42.000Z",
-   "etiquetas": [
-    "Jhon Arias"
-   ],
-   "fichaje": false,
-   "prioridad": false
-  },
-  {
-   "titulo": "Alianza Lima presenta su camiseta 2027 tras ganar el título ante Universitario",
-   "medio": "懂球帝",
-   "enlace": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tbEJZUTZkdzY4VVotZThHdzdTN0szaC1qbzVCM0pxclhVdHpMbUhkYzNKUEVydmh1aDBNR0R0bUE5UWRUVy1UMEVxdFpMTGc?oc=5",
-   "fecha": "2026-12-15T02:25:23.000Z",
-   "etiquetas": [
-    "Camisetas nuevas"
-   ],
-   "fichaje": false,
-   "prioridad": false
-  },
-  {
-   "titulo": "Locura por el Mundial femenino en Brasil: Fifa reporta más de un millón de boletas vendidas",
-   "medio": "El Tiempo",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc1ZqT1lJWUVmeDE1T1FkLWZKSUVSU2tzMnRDbnBsNTdNLUlNdVZReXI3TjFkR0oydERlMXZQTHhPYldfMWJzVko1aFNzS2lfV3hsMEJtdF82bnQwWUJuNGlCVGZIanFqcTNQUHlPSlpMNzU3THR5blJ2SXFZNUE5N3R3dS0yVGNXdzZES0JhOEsyVl9XVWxyUURFNkkzSk9va0tQcEpUUUNxV3pVaFZyUkRFUWUzNm8tUUJXQ1JWaEpUcUgtRDNaQXhDbkJScTRjVTFCcVptWDFPM0hoTldrdHRQc1hHSUg40gHuAUFVX3lxTE5uNTNkanVob25ONHVWY2FNT3ctUDY2ZDg1TUt1YTRUSUIwMk1jcGtWcElwaXZNRGN4ZFprbGRSQm5LZ1B2S0M2SnBIUzJSMHFlTExGNk9NclNrcTlXdE13NEVsZjdHaUdfa1VfNXBUN0NzU0I0NTdOdmkyRV90OEVRYWRGWFpUdGt2T0hzS2NSaXJfS2hCUnlaS3dpVktRS2FpZTNsa1EwRnBBUFZ0QlZvcmRoMy14MUEwQzZWNmh4a2gzUHhNYmhHbUFsLTZnOXpkRWRkU2VYVTIyaGRFQ1h1c2dxdFVKNzB4QmxnWFE?oc=5",
-   "fecha": "2026-12-15T02:00:35.000Z",
-   "etiquetas": [
-    "Selección Colombia femenina"
-   ],
-   "fichaje": false,
-   "prioridad": true
-  },
-  {
-   "titulo": "¡Vuelve a Antioquia tras 35 años! Medellín y Envigado serán sedes del Sudamericano Sub-20 de 2027: así quedó el fixture de Colombia | El Colombiano",
-   "medio": "El Colombiano",
-   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPXzZaTlQ3eU9SZjcyVlMyU1FQVlNtNnh3MEJwTHV2Y05uMmNyV1BaaFV4a2lacGp0UTlGenJ1WlJ5VVdELVUzYjcyaFJra3ZIQ2Y5YW1URXM3MHlGU1dsZjF3UDUwTE9Sb0dVTFZMY3laMjhCZlZ1M0JjdVQzblo4emhac0JjMDdfSW9yWmxNNTdXcHRBZUxOY2tWdmF3dzRybmM4NU9pelpMSDBCeHJ6T3QtU2xpa0szSDFWSHF6MWVPa2E4S2YzMzNMU0F3VXF0Q2pfVGlVXzhEUWRLc2RN0gHkAUFVX3lxTE42ODZWQUNQajdmcG05eEJ6NWk5VWI2NmxnU2RqX1RIUHNvdDNaQWNBVnpHVWo0Z3ZlREl6Q0pMR0RqUU9TaERmRUV4aFlERDNTTDJmTW9OYnlJenpSYVI0U1ZFeUNPMnphQ1VRYmxKU1BzZzR3Um9jdmcyOVUxbzZvRE9VaENYa2NFbWFUWVE5b3JIaWRKbmtSNzhNWkd0bk9qVlp4RnVSRUdWVy1IWERKa3J2cEkyZzdSNkotVFJvRzBiQVJPTEJLbWplTVVlUjh0bGwxd2s2NC1DLXhOYzJibmhiSQ?oc=5",
-   "fecha": "2026-12-15T01:07:40.000Z",
-   "etiquetas": [
-    "Selección Colombia Sub-20"
-   ],
-   "fichaje": false,
-   "prioridad": true
-  },
-  {
-   "titulo": "Selección Colombia: convocatoria del último microciclo previo al Sudamericano sub 20",
-   "medio": "Deportes RCN",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaHhSVk9mSWU3VGVwQml3Q0w2MjBPaDM1d0hzUmlicmg3SGFCQVNBZlloRUEyeW9qUlJabFRQWXJDWFF1c3dYREVTWUR5Vmljb3pBLW1EclpUMUQxb2tsalludXJQb1dpMVdZTms4aFBkUVM1Z3NRUWZFc3pCckJZclZNelBOU2tpOFB2cndVRWsyM3o0Rlo3RmZHRmxScWVGVEdVQXNXSUFFcndpbGdRMU1BSWY3amxxa2ZHNGQ3TVA4a19aWTMxa3l5MlNxNW9xZ0lReWMzcE9QY0NK0gHcAUFVX3lxTE1uME9QRTFaSFUtLTFmb2R1N1hoRU9aLWtzS3JHcW8ydmZuSXJvdG5Ud0NiWmxhLXE4ZHVCTXoyVGVlLTltMVFaZHM1d0Vva1Q1WE9US0tmTld1dmFrQXRoNUs5Zk0zVFdsaktCaXY1NGZ4NFhEMlhuMndlQjFSWUk3MG56eUxZaXdpQjE0LVNFalhaX2l6RDdadENtc2NxSDJ0bDFrYWFBM1ZNNjJoSmxROUw1SG0xNk5mR25vb05GS1VyLWtLZ0pYNEctTG5kR1FERHRjek4yZm1qNHo?oc=5",
-   "fecha": "2026-12-15T00:59:02.000Z",
-   "etiquetas": [
-    "Selección Colombia femenina",
-    "Selección Colombia Sub-20"
    ],
    "fichaje": false,
    "prioridad": true
