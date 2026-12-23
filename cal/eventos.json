@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-22T19:19:45.796Z",
+ "actualizado": "2026-12-23T01:24:14.691Z",
  "errores": [],
- "total": 534,
+ "total": 542,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,77 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-esp.1-401882798",
-   "fecha": "2026-11-21",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "LaLiga",
-   "titulo": "Real Madrid vs Celta Vigo",
-   "detalle": "Santiago Bernabéu",
-   "prioridad": 2,
-   "motivos": [
-    "Camiseta James 14/15"
-   ],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933732",
-   "fecha": "2026-11-21",
-   "hora": "16:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "FC Dallas vs Portland Timbers",
-   "detalle": "DAL leads series 1-0 · Toyota Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 3-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-conmebol.sudamericana-401913961",
-   "fecha": "2026-11-21",
-   "hora": "17:30",
-   "tipo": "partido",
-   "competencia": "Copa Sudamericana",
-   "titulo": "Atlético-MG vs Boca Juniors",
-   "detalle": "Metropolitano Roberto Meléndez",
-   "prioridad": 3,
-   "motivos": [
-    "Camisetas Adidas en inventario"
-   ],
-   "estado": "Final: 0-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933739",
-   "fecha": "2026-11-21",
-   "hora": "18:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Inter Miami CF vs Columbus Crew",
-   "detalle": "CLB leads series 1-0 · Nu Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-3",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401934689",
-   "fecha": "2026-11-21",
-   "hora": "20:15",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Once Caldas vs Atlético Nacional",
-   "detalle": "Palogrande",
-   "prioridad": 3,
-   "motivos": [
-    "James Rodríguez · Liga BetPlay"
-   ],
-   "estado": "Final: 0-0",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-ita.1-401875008",
@@ -2808,7 +2737,7 @@
    "motivos": [
     "Luis Javier Suárez"
    ],
-   "estado": "",
+   "estado": "Final: 3-1",
    "fuente": "ESPN"
   },
   {
@@ -6520,6 +6449,36 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-arg.1-401949829",
+   "fecha": "2027-03-07",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Boca Juniors vs Newell's Old Boys",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949780",
+   "fecha": "2027-03-07",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Unión (Santa Fe) vs Lanús",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "m-mujer",
    "fecha": "2027-03-08",
    "tipo": "comercial",
@@ -6718,6 +6677,36 @@
    "prioridad": 2,
    "motivos": [
     "Davinson Sánchez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949849",
+   "fecha": "2027-03-14",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Lanús vs Boca Juniors",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401950090",
+   "fecha": "2027-03-14",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Unión (Santa Fe) vs Instituto (Córdoba)",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -6933,6 +6922,36 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-arg.1-401949794",
+   "fecha": "2027-03-21",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Instituto (Córdoba) vs Boca Juniors",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949853",
+   "fecha": "2027-03-21",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "River Plate vs Unión (Santa Fe)",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "m-fifa-mar",
    "fecha": "2027-03-22",
    "fin": "2027-03-30",
@@ -7105,6 +7124,36 @@
    "prioridad": 2,
    "motivos": [
     "Davinson Sánchez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949803",
+   "fecha": "2027-04-04",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Boca Juniors vs River Plate",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949858",
+   "fecha": "2027-04-04",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Unión (Santa Fe) vs Racing Club",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -7306,6 +7355,36 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-arg.1-401949861",
+   "fecha": "2027-04-11",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Argentinos Juniors vs Unión (Santa Fe)",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401950042",
+   "fecha": "2027-04-11",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Boca Juniors vs Independiente",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.1-401879095",
    "fecha": "2027-04-17",
    "hora": "09:00",
@@ -7487,6 +7566,36 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-arg.1-401949873",
+   "fecha": "2027-04-18",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Platense vs Boca Juniors",
+   "detalle": "",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401950027",
+   "fecha": "2027-04-18",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Unión (Santa Fe) vs Tigre",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-esp.1-401882600",
    "fecha": "2027-04-21",
    "hora": "13:00",
@@ -7497,6 +7606,21 @@
    "prioridad": 2,
    "motivos": [
     "Camiseta James 14/15"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-usa.1-401932394",
+   "fecha": "2027-04-21",
+   "hora": "19:00",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "Sporting Kansas City vs FC Dallas",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
    ],
    "estado": "",
    "fuente": "ESPN"
