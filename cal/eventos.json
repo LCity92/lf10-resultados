@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-23T09:59:16.378Z",
+ "actualizado": "2026-12-23T18:59:51.992Z",
  "errores": [],
- "total": 542,
+ "total": 540,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,36 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-ita.1-401875008",
-   "fecha": "2026-11-22",
-   "hora": "06:30",
-   "tipo": "partido",
-   "competencia": "Serie A",
-   "titulo": "Juventus vs Venezia",
-   "detalle": "Allianz Stadium",
-   "prioridad": 2,
-   "motivos": [
-    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
-   ],
-   "estado": "Final: 4-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ita.1-401874989",
-   "fecha": "2026-11-22",
-   "hora": "12:00",
-   "tipo": "partido",
-   "competencia": "Serie A",
-   "titulo": "AC Milan vs Frosinone",
-   "detalle": "San Siro",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 5-1",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-usa.1-401933731",
@@ -4109,7 +4079,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Estudiantes de La Plata vs Boca Juniors",
-   "detalle": "Estadio Jorge Luis Hirschi",
+   "detalle": "",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
@@ -4124,7 +4094,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Unión (Santa Fe) vs Belgrano (Córdoba)",
-   "detalle": "15 de Abril",
+   "detalle": "",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -4621,7 +4591,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Boca Juniors vs Talleres (Córdoba)",
-   "detalle": "Alberto José Armando (La Bombonera)",
+   "detalle": "",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
@@ -4636,7 +4606,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "San Lorenzo vs Unión (Santa Fe)",
-   "detalle": "Estadio Pedro Bidegain",
+   "detalle": "",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -4885,7 +4855,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Boca Juniors vs San Lorenzo",
-   "detalle": "Alberto José Armando (La Bombonera)",
+   "detalle": "",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
@@ -4900,7 +4870,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Unión (Santa Fe) vs Barracas Central",
-   "detalle": "15 de Abril",
+   "detalle": "",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -5134,7 +5104,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Barracas Central vs Boca Juniors",
-   "detalle": "Estadio Claudio Chiqui Tapia",
+   "detalle": "",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
@@ -5149,7 +5119,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Defensa y Justicia vs Unión (Santa Fe)",
-   "detalle": "Norberto Tomaghello",
+   "detalle": "",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -5467,7 +5437,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Sarmiento (Junín) vs Boca Juniors",
-   "detalle": "Eva Perón",
+   "detalle": "",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
@@ -5482,7 +5452,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Unión (Santa Fe) vs Central Córdoba (Santiago del Estero)",
-   "detalle": "15 de Abril",
+   "detalle": "",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -5511,6 +5481,19 @@
    "competencia": "Copa Sudamericana",
    "titulo": "Ñublense vs Deportes Limache",
    "detalle": "1st Leg · Estadio Municipal Oyarzún Arenas",
+   "prioridad": 1,
+   "motivos": [],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-conmebol.libertadores-401945592",
+   "fecha": "2027-02-23",
+   "hora": "19:30",
+   "tipo": "partido",
+   "competencia": "Copa Libertadores",
+   "titulo": "Libertad vs TBD Away",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Tigo La Huerta",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5586,11 +5569,11 @@
   {
    "id": "espn-conmebol.libertadores-401945595",
    "fecha": "2027-02-24",
-   "hora": "15:00",
+   "hora": "17:00",
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Athletico-PR vs TBD Away",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Arena da Baixada",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -5599,24 +5582,11 @@
   {
    "id": "espn-conmebol.libertadores-401945596",
    "fecha": "2027-02-24",
-   "hora": "15:00",
+   "hora": "17:00",
    "tipo": "partido",
    "competencia": "Copa Libertadores",
    "titulo": "Deportivo Táchira vs TBD Away",
-   "detalle": "2nd Leg - Tied on aggregate",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-conmebol.libertadores-401945592",
-   "fecha": "2027-02-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Copa Libertadores",
-   "titulo": "Libertad vs TBD Away",
-   "detalle": "2nd Leg - Tied on aggregate",
+   "detalle": "2nd Leg - Tied on aggregate · Estadio Pueblo Nuevo",
    "prioridad": 1,
    "motivos": [],
    "estado": "",
@@ -6000,7 +5970,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Boca Juniors vs Atlético Tucumán",
-   "detalle": "Alberto José Armando (La Bombonera)",
+   "detalle": "",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
@@ -6015,7 +5985,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Newell's Old Boys vs Unión (Santa Fe)",
-   "detalle": "Marcelo Bielsa",
+   "detalle": "",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -6455,7 +6425,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Boca Juniors vs Newell's Old Boys",
-   "detalle": "Alberto José Armando (La Bombonera)",
+   "detalle": "",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
@@ -6470,7 +6440,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Unión (Santa Fe) vs Lanús",
-   "detalle": "15 de Abril",
+   "detalle": "",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -6688,7 +6658,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Lanús vs Boca Juniors",
-   "detalle": "Ciudad de Lanús",
+   "detalle": "",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
@@ -6703,7 +6673,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Unión (Santa Fe) vs Instituto (Córdoba)",
-   "detalle": "15 de Abril",
+   "detalle": "",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -6928,7 +6898,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Instituto (Córdoba) vs Boca Juniors",
-   "detalle": "Monumental Presidente Perón",
+   "detalle": "",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
@@ -6943,7 +6913,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "River Plate vs Unión (Santa Fe)",
-   "detalle": "Estadio Más Monumental",
+   "detalle": "",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -7135,7 +7105,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Boca Juniors vs River Plate",
-   "detalle": "Alberto José Armando (La Bombonera)",
+   "detalle": "",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
@@ -7150,7 +7120,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Unión (Santa Fe) vs Racing Club",
-   "detalle": "15 de Abril",
+   "detalle": "",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -7361,7 +7331,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Argentinos Juniors vs Unión (Santa Fe)",
-   "detalle": "Diego Armando Maradona",
+   "detalle": "",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
@@ -7376,7 +7346,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Boca Juniors vs Independiente",
-   "detalle": "Alberto José Armando (La Bombonera)",
+   "detalle": "",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
@@ -7572,7 +7542,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Platense vs Boca Juniors",
-   "detalle": "Ciudad de Vicente López",
+   "detalle": "",
    "prioridad": 1,
    "motivos": [
     "Camisetas Adidas en inventario"
@@ -7587,7 +7557,7 @@
    "tipo": "partido",
    "competencia": "Liga de Argentina",
    "titulo": "Unión (Santa Fe) vs Tigre",
-   "detalle": "15 de Abril",
+   "detalle": "",
    "prioridad": 2,
    "motivos": [
     "Liga BetPlay"
