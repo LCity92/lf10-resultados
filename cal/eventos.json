@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-23T18:59:51.992Z",
+ "actualizado": "2026-12-24T01:29:20.733Z",
  "errores": [],
- "total": 540,
+ "total": 538,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,32 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-usa.1-401933731",
-   "fecha": "2026-11-22",
-   "hora": "16:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Nashville SC vs FC Cincinnati",
-   "detalle": "CIN leads series 1-0 · GEODIS Park",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933730",
-   "fecha": "2026-11-22",
-   "hora": "18:30",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Chicago Fire FC vs Charlotte FC",
-   "detalle": "CLT leads series 1-0 · SeatGeek Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-usa.1-401933729",
