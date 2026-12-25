@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-24T18:44:24.941Z",
+ "actualizado": "2026-12-25T01:20:12.821Z",
  "errores": [],
- "total": 537,
+ "total": 536,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,19 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-usa.1-401933728",
-   "fecha": "2026-11-23",
-   "hora": "20:15",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "St. Louis CITY SC vs LAFC",
-   "detalle": "STL leads series 1-0 · Energizer Park",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 3-2",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-fifa.world.u17-401873557",
