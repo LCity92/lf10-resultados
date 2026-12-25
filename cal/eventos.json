@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-25T10:32:37.958Z",
+ "actualizado": "2026-12-25T18:43:17.985Z",
  "errores": [],
- "total": 536,
+ "total": 538,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,49 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-fifa.world.u17-401873557",
-   "fecha": "2026-11-24",
-   "hora": "10:30",
-   "tipo": "seleccion",
-   "competencia": "Mundial Sub-17",
-   "titulo": "Honduras U17 vs Colombia U17",
-   "detalle": "Aspire Zone Pitch 8",
-   "prioridad": 3,
-   "motivos": [
-    "Selección Colombia (todas las categorías, masculina y femenina)"
-   ],
-   "estado": "Final: 0-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915380",
-   "fecha": "2026-11-24",
-   "hora": "12:45",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Bodo/Glimt vs LASK Linz",
-   "detalle": "Aspmyra Stadion",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915300",
-   "fecha": "2026-11-24",
-   "hora": "12:45",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Galatasaray vs Aston Villa",
-   "detalle": "RAMS Park",
-   "prioridad": 2,
-   "motivos": [
-    "Davinson Sánchez"
-   ],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-uefa.champions-401915295",
@@ -7550,6 +7507,81 @@
    "titulo": "Día del Niño",
    "prioridad": 2,
    "fuente": "LF10"
+  },
+  {
+   "id": "espn-eng.1-401879094",
+   "fecha": "2027-04-24",
+   "hora": "09:00",
+   "tipo": "partido",
+   "competencia": "Premier League",
+   "titulo": "Chelsea vs Manchester City",
+   "detalle": "Stamford Bridge",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.1-401879091",
+   "fecha": "2027-04-24",
+   "hora": "09:00",
+   "tipo": "partido",
+   "competencia": "Premier League",
+   "titulo": "Manchester United vs Crystal Palace",
+   "detalle": "Old Trafford",
+   "prioridad": 2,
+   "motivos": [
+    "Jefferson Lerma"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-eng.1-401879089",
+   "fecha": "2027-04-24",
+   "hora": "09:00",
+   "tipo": "partido",
+   "competencia": "Premier League",
+   "titulo": "Nottingham Forest vs Sunderland",
+   "detalle": "The City Ground",
+   "prioridad": 3,
+   "motivos": [
+    "Daniel Muñoz (muy cercano a la casa)"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ger.1-401884547",
+   "fecha": "2027-04-24",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Bundesliga",
+   "titulo": "Borussia Dortmund vs RB Leipzig",
+   "detalle": "Signal Iduna Park",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ger.1-401884540",
+   "fecha": "2027-04-24",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Bundesliga",
+   "titulo": "Werder Bremen vs Bayern Munich",
+   "detalle": "Weserstadion",
+   "prioridad": 3,
+   "motivos": [
+    "Luis Díaz (Lucho) / camisetas Adidas"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
   },
   {
    "id": "m-madre",
