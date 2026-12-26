@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-26T17:40:31.259Z",
+ "actualizado": "2026-12-26T21:49:54.204Z",
  "errores": [],
- "total": 529,
+ "total": 528,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,127 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-uefa.champions-401915378",
-   "fecha": "2026-11-25",
-   "hora": "12:45",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Sabah FK vs Barcelona",
-   "detalle": "Baku Olympic Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 1-4",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915293",
-   "fecha": "2026-11-25",
-   "hora": "12:45",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Slavia Prague vs Villarreal",
-   "detalle": "Fortuna Arena",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915291",
-   "fecha": "2026-11-25",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Atlético Madrid vs Viking FK",
-   "detalle": "Riyadh Air Metropolitano",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915292",
-   "fecha": "2026-11-25",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Club Brugge vs Liverpool",
-   "detalle": "Jan Breydel Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-3",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915376",
-   "fecha": "2026-11-25",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Internazionale vs VfB Stuttgart",
-   "detalle": "San Siro",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915377",
-   "fecha": "2026-11-25",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Lille vs Bayern Munich",
-   "detalle": "Decathlon Arena - Stade Pierre-Mauroy",
-   "prioridad": 3,
-   "motivos": [
-    "Luis Díaz (Lucho) / camisetas Adidas"
-   ],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915374",
-   "fecha": "2026-11-25",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Paris Saint-Germain vs AS Roma",
-   "detalle": "Parc des Princes",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915375",
-   "fecha": "2026-11-25",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Shakhtar Donetsk vs Fenerbahce",
-   "detalle": "Stamford Bridge",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915373",
-   "fecha": "2026-11-25",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Sporting CP vs Manchester United",
-   "detalle": "Estádio José Alvalade",
-   "prioridad": 2,
-   "motivos": [
-    "Luis Javier Suárez"
-   ],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-col.1-401934687",
@@ -2494,7 +2373,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
@@ -7452,6 +7331,126 @@
    "prioridad": 2,
    "motivos": [
     "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ita.1-401875156",
+   "fecha": "2027-04-25",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Serie A",
+   "titulo": "Juventus vs Fiorentina",
+   "detalle": "Allianz Stadium",
+   "prioridad": 2,
+   "motivos": [
+    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-ita.1-401874859",
+   "fecha": "2027-04-25",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Serie A",
+   "titulo": "Lecce vs AC Milan",
+   "detalle": "Via Del Mare",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-por.1-401884848",
+   "fecha": "2027-04-25",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "Braga vs Benfica",
+   "detalle": "Estádio Municipal de Braga",
+   "prioridad": 2,
+   "motivos": [
+    "Richard Ríos"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-por.1-401884849",
+   "fecha": "2027-04-25",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "Estrela vs FC Porto",
+   "detalle": "Estádio José Gomes",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas New Balance en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-por.1-401884852",
+   "fecha": "2027-04-25",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "Sporting CP vs Gil Vicente",
+   "detalle": "Estádio José Alvalade",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-tur.1-401888113",
+   "fecha": "2027-04-25",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Superliga de Turquía",
+   "titulo": "Galatasaray vs Besiktas",
+   "detalle": "RAMS Park",
+   "prioridad": 2,
+   "motivos": [
+    "Davinson Sánchez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401950085",
+   "fecha": "2027-04-25",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Boca Juniors vs Vélez Sarsfield",
+   "detalle": "Alberto José Armando (La Bombonera)",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas Adidas en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-arg.1-401949898",
+   "fecha": "2027-04-25",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Argentina",
+   "titulo": "Gimnasia (Mendoza) vs Unión (Santa Fe)",
+   "detalle": "Estadio Víctor Antonio Legrotaglie",
+   "prioridad": 2,
+   "motivos": [
+    "Liga BetPlay"
    ],
    "estado": "",
    "fuente": "ESPN"
