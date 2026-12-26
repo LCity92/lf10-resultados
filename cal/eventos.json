@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-25T18:43:17.985Z",
+ "actualizado": "2026-12-26T01:11:18.598Z",
  "errores": [],
- "total": 538,
+ "total": 531,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,120 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-uefa.champions-401915295",
-   "fecha": "2026-11-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Arsenal vs Borussia Dortmund",
-   "detalle": "Emirates Stadium",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915296",
-   "fecha": "2026-11-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Como vs AEK Athens",
-   "detalle": "Giuseppe Sinigaglia",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915294",
-   "fecha": "2026-11-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Feyenoord Rotterdam vs FC Porto",
-   "detalle": "De Kuip",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas New Balance en inventario"
-   ],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915379",
-   "fecha": "2026-11-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Manchester City vs Napoli",
-   "detalle": "Etihad Stadium",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915299",
-   "fecha": "2026-11-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "RB Leipzig vs Lens",
-   "detalle": "Red Bull Arena",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 3-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915298",
-   "fecha": "2026-11-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Real Madrid vs PSV Eindhoven",
-   "detalle": "Santiago Bernabéu",
-   "prioridad": 2,
-   "motivos": [
-    "Camiseta James 14/15"
-   ],
-   "estado": "Final: 5-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.champions-401915297",
-   "fecha": "2026-11-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Champions League",
-   "titulo": "Slovan Bratislava vs Real Betis",
-   "detalle": "Národny Futbalovy Stadión",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401934688",
-   "fecha": "2026-11-24",
-   "hora": "18:20",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Millonarios vs Atlético Bucaramanga",
-   "detalle": "Estadio Nemesio Camacho El Campín",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 4-1",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-col.1-401934706",
@@ -7579,6 +7465,21 @@
    "prioridad": 3,
    "motivos": [
     "Luis Díaz (Lucho) / camisetas Adidas"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-usa.1-401932379",
+   "fecha": "2027-04-24",
+   "hora": "20:00",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "Colorado Rapids vs Sporting Kansas City",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
    ],
    "estado": "",
    "fuente": "ESPN"
