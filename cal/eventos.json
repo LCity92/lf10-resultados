@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-26T01:11:18.598Z",
+ "actualizado": "2026-12-26T09:58:47.247Z",
  "errores": [],
- "total": 531,
+ "total": 529,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,34 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-col.1-401934706",
-   "fecha": "2026-11-24",
-   "hora": "20:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "América de Cali vs Deportivo Cali",
-   "detalle": "Pascual Guerrero",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933738",
-   "fecha": "2026-11-24",
-   "hora": "22:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "San Jose Earthquakes vs Houston Dynamo FC",
-   "detalle": "SJ leads series 1-0 · PayPal Park",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-uefa.champions-401915378",
