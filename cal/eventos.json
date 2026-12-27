@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-27T13:16:37.987Z",
+ "actualizado": "2026-12-27T19:47:31.298Z",
  "errores": [],
- "total": 523,
+ "total": 521,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,36 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-uefa.europa-401915521",
-   "fecha": "2026-11-26",
-   "hora": "12:45",
-   "tipo": "partido",
-   "competencia": "Europa League",
-   "titulo": "Olympiacos vs AC Milan",
-   "detalle": "Georgios Karaiskakis Stadium",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 2-4",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.europa-401915518",
-   "fecha": "2026-11-26",
-   "hora": "12:45",
-   "tipo": "partido",
-   "competencia": "Europa League",
-   "titulo": "Viktoria Plzen vs Benfica",
-   "detalle": "Doosan Arena",
-   "prioridad": 2,
-   "motivos": [
-    "Richard Ríos"
-   ],
-   "estado": "Final: 4-0",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-uefa.europa-401915504",
@@ -2316,7 +2286,7 @@
    "motivos": [
     "Daniel Muñoz (muy cercano a la casa)"
    ],
-   "estado": "",
+   "estado": "Final: 2-0",
    "fuente": "ESPN"
   },
   {
@@ -2331,7 +2301,7 @@
    "motivos": [
     "Jefferson Lerma"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
