@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-26T21:49:54.204Z",
+ "actualizado": "2026-12-27T05:45:20.052Z",
  "errores": [],
- "total": 528,
+ "total": 523,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,78 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-col.1-401934687",
-   "fecha": "2026-11-25",
-   "hora": "18:20",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Independiente Santa Fe vs Once Caldas",
-   "detalle": "Estadio Nemesio Camacho El Campín",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 3-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-arg.1-401933757",
-   "fecha": "2026-11-25",
-   "hora": "19:00",
-   "tipo": "partido",
-   "competencia": "Liga de Argentina",
-   "titulo": "Boca Juniors vs Independiente Rivadavia",
-   "detalle": "Alberto José Armando (La Bombonera)",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Adidas en inventario"
-   ],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-mex.1-401931986",
-   "fecha": "2026-11-25",
-   "hora": "20:00",
-   "tipo": "partido",
-   "competencia": "Liga MX",
-   "titulo": "Toluca vs Atlas",
-   "detalle": "1st Leg · Estadio Nemesio Díez Riega",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401934705",
-   "fecha": "2026-11-25",
-   "hora": "20:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Atlético Nacional vs Independiente Medellín",
-   "detalle": "Atanasio Girardot",
-   "prioridad": 3,
-   "motivos": [
-    "James Rodríguez · Liga BetPlay",
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 3-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-mex.1-401931998",
-   "fecha": "2026-11-25",
-   "hora": "22:10",
-   "tipo": "partido",
-   "competencia": "Liga MX",
-   "titulo": "Monterrey vs América",
-   "detalle": "1st Leg · Estadio BBVA",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-0",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-uefa.europa-401915521",
@@ -2373,7 +2301,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "En juego",
+   "estado": "Final: 1-2",
    "fuente": "ESPN"
   },
   {
