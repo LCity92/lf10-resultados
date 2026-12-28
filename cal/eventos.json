@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-28T01:05:49.882Z",
+ "actualizado": "2026-12-28T11:29:44.282Z",
  "errores": [],
- "total": 518,
+ "total": 517,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,19 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-mex.1-401931995",
-   "fecha": "2026-11-26",
-   "hora": "22:10",
-   "tipo": "partido",
-   "competencia": "Liga MX",
-   "titulo": "León vs Cruz Azul",
-   "detalle": "1st Leg · Estadio León",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-4",
-   "fuente": "ESPN"
   },
   {
    "id": "m-bf-2026",
@@ -2657,6 +2644,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-por.1-401885345",
+   "fecha": "2027-01-10",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "Arouca vs Benfica",
+   "detalle": "Estádio Municipal de Arouca",
+   "prioridad": 2,
+   "motivos": [
+    "Richard Ríos"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-ita.1-401875035",
    "fecha": "2027-01-10",
    "hora": "14:45",
@@ -2672,24 +2674,9 @@
    "fuente": "ESPN"
   },
   {
-   "id": "espn-por.1-401885345",
-   "fecha": "2027-01-10",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Liga de Portugal",
-   "titulo": "Arouca vs Benfica",
-   "detalle": "Estádio Municipal de Arouca",
-   "prioridad": 2,
-   "motivos": [
-    "Richard Ríos"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
    "id": "espn-por.1-401885344",
    "fecha": "2027-01-10",
-   "hora": "15:00",
+   "hora": "15:30",
    "tipo": "partido",
    "competencia": "Liga de Portugal",
    "titulo": "Braga vs FC Porto",
