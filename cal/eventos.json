@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-27T19:47:31.298Z",
+ "actualizado": "2026-12-28T01:05:49.882Z",
  "errores": [],
- "total": 521,
+ "total": 518,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -13,49 +13,6 @@
    "detalle": "Los partidos de Colombia se cargan solos desde ESPN",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-uefa.europa-401915504",
-   "fecha": "2026-11-26",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Europa League",
-   "titulo": "Crystal Palace vs Real Sociedad",
-   "detalle": "Selhurst Park",
-   "prioridad": 2,
-   "motivos": [
-    "Jefferson Lerma"
-   ],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-uefa.europa-401915502",
-   "fecha": "2026-11-26",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Europa League",
-   "titulo": "Juventus vs Omonia Nicosia",
-   "detalle": "Allianz Stadium",
-   "prioridad": 2,
-   "motivos": [
-    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
-   ],
-   "estado": "Final: 4-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-mex.1-401931982",
-   "fecha": "2026-11-26",
-   "hora": "20:00",
-   "tipo": "partido",
-   "competencia": "Liga MX",
-   "titulo": "Pachuca vs Guadalajara",
-   "detalle": "1st Leg · Estadio Hidalgo",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-mex.1-401931995",
@@ -2301,7 +2258,7 @@
    "motivos": [
     "Jefferson Lerma"
    ],
-   "estado": "En juego",
+   "estado": "Final: 1-1",
    "fuente": "ESPN"
   },
   {
