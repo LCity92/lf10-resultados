@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-28T11:29:44.282Z",
+ "actualizado": "2026-12-28T22:28:42.841Z",
  "errores": [],
- "total": 517,
+ "total": 515,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -23,36 +23,6 @@
    "detalle": "Descuentos hasta el lunes 30 de noviembre",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-fifa.world.u17-401873575",
-   "fecha": "2026-11-27",
-   "hora": "08:00",
-   "tipo": "seleccion",
-   "competencia": "Mundial Sub-17",
-   "titulo": "Colombia U17 vs Serbia U17",
-   "detalle": "Aspire Zone Pitch 9",
-   "prioridad": 3,
-   "motivos": [
-    "Selección Colombia (todas las categorías, masculina y femenina)"
-   ],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-eng.1-401879225",
-   "fecha": "2026-11-27",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Nottingham Forest vs Chelsea",
-   "detalle": "The City Ground",
-   "prioridad": 3,
-   "motivos": [
-    "Daniel Muñoz (muy cercano a la casa)"
-   ],
-   "estado": "Final: 3-2",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-col.1-401936055",
@@ -2260,7 +2230,7 @@
    "motivos": [
     "Camisetas New Balance en inventario"
    ],
-   "estado": "",
+   "estado": "En juego",
    "fuente": "ESPN"
   },
   {
