@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-29T17:16:24.201Z",
+ "actualizado": "2026-12-29T23:38:32.883Z",
  "errores": [],
- "total": 509,
+ "total": 503,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -25,97 +25,15 @@
    "fuente": "LF10"
   },
   {
-   "id": "espn-usa.1-401933737",
-   "fecha": "2026-11-28",
-   "hora": "12:30",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Charlotte FC vs Chicago Fire FC",
-   "detalle": "CLT win series 2-0 · Bank of America Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 2-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933724",
-   "fecha": "2026-11-28",
-   "hora": "14:30",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Houston Dynamo FC vs San Jose Earthquakes",
-   "detalle": "Series tied 1-1 · Shell Energy Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 3-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-conmebol.libertadores-401912519",
+   "id": "m-lib-final-2026",
    "fecha": "2026-11-28",
    "hora": "15:00",
    "tipo": "partido",
    "competencia": "Copa Libertadores",
-   "titulo": "Palmeiras vs Estudiantes de La Plata",
-   "detalle": "Estadio Centenario",
+   "titulo": "Final Copa Libertadores: Palmeiras vs Estudiantes",
+   "detalle": "Montevideo",
    "prioridad": 3,
-   "motivos": [],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-esp.1-401882789",
-   "fecha": "2026-11-28",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "LaLiga",
-   "titulo": "Real Madrid vs Alavés",
-   "detalle": "Santiago Bernabéu",
-   "prioridad": 2,
-   "motivos": [
-    "Camiseta James 14/15"
-   ],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933723",
-   "fecha": "2026-11-28",
-   "hora": "16:30",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Philadelphia Union vs New England Revolution",
-   "detalle": "Series tied 1-1 · Subaru Park",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-arg.1-401936353",
-   "fecha": "2026-11-28",
-   "hora": "18:00",
-   "tipo": "partido",
-   "competencia": "Liga de Argentina",
-   "titulo": "Vélez Sarsfield vs Independiente",
-   "detalle": "Independiente win 3-1 on penalties · José Amalfitani",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933722",
-   "fecha": "2026-11-28",
-   "hora": "18:30",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "FC Cincinnati vs Nashville SC",
-   "detalle": "CIN win series 2-0 · TQL Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
+   "fuente": "LF10"
   },
   {
    "id": "espn-col.1-401936045",
@@ -2159,7 +2077,7 @@
    "motivos": [
     "Camisetas Puma en inventario"
    ],
-   "estado": "",
+   "estado": "Final: 0-0",
    "fuente": "ESPN"
   },
   {
@@ -2175,7 +2093,7 @@
     "Richard Ríos",
     "Luis Javier Suárez"
    ],
-   "estado": "",
+   "estado": "Final: 3-1",
    "fuente": "ESPN"
   },
   {
