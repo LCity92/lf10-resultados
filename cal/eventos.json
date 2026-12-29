@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-29T07:07:15.564Z",
+ "actualizado": "2026-12-29T17:16:24.201Z",
  "errores": [],
- "total": 511,
+ "total": 509,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -23,36 +23,6 @@
    "detalle": "Descuentos hasta el lunes 30 de noviembre",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-fifa.friendly.w-401914355",
-   "fecha": "2026-11-28",
-   "hora": "03:35",
-   "tipo": "seleccion",
-   "competencia": "Amistosos femeninos",
-   "titulo": "Australia vs Colombia",
-   "detalle": "GIO Stadium",
-   "prioridad": 3,
-   "motivos": [
-    "Selección Colombia (todas las categorías, masculina y femenina)"
-   ],
-   "estado": "Final: 3-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ger.1-401884722",
-   "fecha": "2026-11-28",
-   "hora": "09:30",
-   "tipo": "partido",
-   "competencia": "Bundesliga",
-   "titulo": "Hamburg SV vs Bayern Munich",
-   "detalle": "Volksparkstadion",
-   "prioridad": 3,
-   "motivos": [
-    "Luis Díaz (Lucho) / camisetas Adidas"
-   ],
-   "estado": "Final: 0-0",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-usa.1-401933737",
@@ -2765,6 +2735,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-esp.1-401882730",
+   "fecha": "2027-01-16",
+   "hora": "15:00",
+   "tipo": "partido",
+   "competencia": "LaLiga",
+   "titulo": "Málaga vs Real Madrid",
+   "detalle": "La Rosaleda",
+   "prioridad": 2,
+   "motivos": [
+    "Camiseta James 14/15"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-por.1-401885339",
    "fecha": "2027-01-16",
    "hora": "15:30",
@@ -2820,21 +2805,6 @@
    "prioridad": 2,
    "motivos": [
     "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-esp.1-401882730",
-   "fecha": "2027-01-17",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "LaLiga",
-   "titulo": "Málaga vs Real Madrid",
-   "detalle": "La Rosaleda",
-   "prioridad": 2,
-   "motivos": [
-    "Camiseta James 14/15"
    ],
    "estado": "",
    "fuente": "ESPN"
