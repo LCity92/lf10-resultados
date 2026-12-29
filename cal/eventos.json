@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-28T22:28:42.841Z",
+ "actualizado": "2026-12-29T07:07:15.564Z",
  "errores": [],
- "total": 515,
+ "total": 511,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -23,62 +23,6 @@
    "detalle": "Descuentos hasta el lunes 30 de noviembre",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-col.1-401936055",
-   "fecha": "2026-11-27",
-   "hora": "18:35",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Deportivo Cali vs Atlético Bucaramanga",
-   "detalle": "Deportivo Cali",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933727",
-   "fecha": "2026-11-27",
-   "hora": "20:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Columbus Crew vs Inter Miami CF",
-   "detalle": "CLB win series 2-0 · ScottsMiracle-Gro Field",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401936054",
-   "fecha": "2026-11-27",
-   "hora": "20:40",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Millonarios vs América de Cali",
-   "detalle": "Estadio Nemesio Camacho El Campín",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 0-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933725",
-   "fecha": "2026-11-27",
-   "hora": "22:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Real Salt Lake vs Vancouver Whitecaps",
-   "detalle": "VAN win series 2-0 · America First Field",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-fifa.friendly.w-401914355",
@@ -2230,7 +2174,7 @@
    "motivos": [
     "Camisetas New Balance en inventario"
    ],
-   "estado": "En juego",
+   "estado": "Final: 3-1",
    "fuente": "ESPN"
   },
   {
