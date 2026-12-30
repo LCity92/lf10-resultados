@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-30T06:26:56.613Z",
+ "actualizado": "2026-12-30T19:30:49.088Z",
  "errores": [],
- "total": 497,
+ "total": 494,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -34,51 +34,6 @@
    "detalle": "Montevideo",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-eng.1-401879230",
-   "fecha": "2026-11-29",
-   "hora": "09:05",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Crystal Palace vs Hull City",
-   "detalle": "Selhurst Park",
-   "prioridad": 2,
-   "motivos": [
-    "Jefferson Lerma"
-   ],
-   "estado": "Final: 2-3",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-eng.1-401878753",
-   "fecha": "2026-11-29",
-   "hora": "11:30",
-   "tipo": "partido",
-   "competencia": "Premier League",
-   "titulo": "Arsenal vs Manchester City",
-   "detalle": "Emirates Stadium",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ger.1-401884727",
-   "fecha": "2026-11-29",
-   "hora": "13:30",
-   "tipo": "partido",
-   "competencia": "Bundesliga",
-   "titulo": "Borussia Dortmund vs Bayer Leverkusen",
-   "detalle": "Signal Iduna Park",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 1-2",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-ita.1-401874994",
