@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-30T19:30:49.088Z",
+ "actualizado": "2026-12-30T23:38:21.765Z",
  "errores": [],
- "total": 494,
+ "total": 490,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -36,78 +36,14 @@
    "fuente": "LF10"
   },
   {
-   "id": "espn-ita.1-401874994",
+   "id": "m-cuad-f4",
    "fecha": "2026-11-29",
-   "hora": "14:45",
-   "tipo": "partido",
-   "competencia": "Serie A",
-   "titulo": "Como vs Juventus",
-   "detalle": "Giuseppe Sinigaglia",
-   "prioridad": 2,
-   "motivos": [
-    "Jhon Lucumí y Juan David Cabal · camisetas Adidas en inventario"
-   ],
-   "estado": "Final: 3-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-arg.1-401936373",
-   "fecha": "2026-11-29",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Liga de Argentina",
-   "titulo": "Rosario Central vs Barracas Central",
-   "detalle": "Rosario Central win 3-2 on penalties · Gigante de Arroyito",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-por.1-401885387",
-   "fecha": "2026-11-29",
-   "hora": "15:30",
-   "tipo": "partido",
-   "competencia": "Liga de Portugal",
-   "titulo": "FC Porto vs Sporting CP",
-   "detalle": "Estádio do Dragão",
-   "prioridad": 2,
-   "motivos": [
-    "Camisetas New Balance en inventario",
-    "Luis Javier Suárez"
-   ],
-   "estado": "Final: 2-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-col.1-401936044",
-   "fecha": "2026-11-29",
-   "hora": "18:30",
    "tipo": "partido",
    "competencia": "Liga BetPlay",
-   "titulo": "Independiente Medellín vs Once Caldas",
-   "detalle": "Atanasio Girardot",
+   "titulo": "Cuadrangulares Liga BetPlay: fecha 4",
    "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-arg.1-401936657",
-   "fecha": "2026-11-29",
-   "hora": "18:30",
-   "tipo": "partido",
-   "competencia": "Liga de Argentina",
-   "titulo": "Boca Juniors vs Gimnasia La Plata",
-   "detalle": "Alberto José Armando (La Bombonera)",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Adidas en inventario"
-   ],
-   "estado": "Final: 1-0",
-   "fuente": "ESPN"
+   "tentativa": true,
+   "fuente": "https://www.noticiasrcn.com/deportes/liga-betplay-2026-fechas-cuadrangulares-final-1078554"
   },
   {
    "id": "espn-mex.1-401931983",
@@ -1981,7 +1917,7 @@
    "motivos": [
     "Jefferson Lerma"
    ],
-   "estado": "",
+   "estado": "Final: 0-2",
    "fuente": "ESPN"
   },
   {
@@ -1996,7 +1932,7 @@
    "motivos": [
     "Daniel Muñoz (muy cercano a la casa)"
    ],
-   "estado": "",
+   "estado": "Final: 2-2",
    "fuente": "ESPN"
   },
   {
