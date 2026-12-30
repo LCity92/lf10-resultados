@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-29T23:38:32.883Z",
+ "actualizado": "2026-12-30T06:26:56.613Z",
  "errores": [],
- "total": 503,
+ "total": 497,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -34,88 +34,6 @@
    "detalle": "Montevideo",
    "prioridad": 3,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-col.1-401936045",
-   "fecha": "2026-11-28",
-   "hora": "19:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "Independiente Santa Fe vs Atlético Nacional",
-   "detalle": "Estadio Nemesio Camacho El Campín",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay",
-    "James Rodríguez · Liga BetPlay",
-    "James en Bogotá"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-mex.1-401931997",
-   "fecha": "2026-11-28",
-   "hora": "20:00",
-   "tipo": "partido",
-   "competencia": "Liga MX",
-   "titulo": "Atlas vs Toluca",
-   "detalle": "2nd Leg - Toluca win 4-2 on aggregate · Estadio Jalisco",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-arg.1-401936413",
-   "fecha": "2026-11-28",
-   "hora": "20:00",
-   "tipo": "partido",
-   "competencia": "Liga de Argentina",
-   "titulo": "Instituto (Córdoba) vs River Plate",
-   "detalle": "Monumental Presidente Perón",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933726",
-   "fecha": "2026-11-28",
-   "hora": "20:30",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "LAFC vs St. Louis CITY SC",
-   "detalle": "Series tied 1-1 · BMO Stadium",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 4-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-mex.1-401931996",
-   "fecha": "2026-11-28",
-   "hora": "22:10",
-   "tipo": "partido",
-   "competencia": "Liga MX",
-   "titulo": "América vs Monterrey",
-   "detalle": "2nd Leg - Monterrey win 2-0 on aggregate · Estadio Banorte",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 0-2",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-usa.1-401933721",
-   "fecha": "2026-11-28",
-   "hora": "23:00",
-   "tipo": "partido",
-   "competencia": "MLS",
-   "titulo": "Portland Timbers vs FC Dallas",
-   "detalle": "DAL win series 2-0 · Providence Park",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-eng.1-401879230",
