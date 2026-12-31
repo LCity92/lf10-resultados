@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T06:21:25.935Z",
+ "actualizado": "2026-12-31T17:12:22.612Z",
  "errores": [],
  "total": 488,
  "eventos": [
@@ -3022,6 +3022,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-por.1-401885323",
+   "fecha": "2027-01-23",
+   "hora": "15:30",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "FC Porto vs Rio Ave",
+   "detalle": "Estádio do Dragão",
+   "prioridad": 1,
+   "motivos": [
+    "Camisetas New Balance en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-eng.1-401879163",
    "fecha": "2027-01-24",
    "hora": "09:00",
@@ -3067,6 +3082,21 @@
    "fuente": "ESPN"
   },
   {
+   "id": "espn-por.1-401885322",
+   "fecha": "2027-01-24",
+   "hora": "13:00",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "Vitória de Guimaraes vs Sporting CP",
+   "detalle": "Estádio D. Afonso Henriques",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
    "id": "espn-ita.1-401875012",
    "fecha": "2027-01-24",
    "hora": "14:45",
@@ -3092,51 +3122,6 @@
    "prioridad": 2,
    "motivos": [
     "Camiseta James 14/15"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-por.1-401885326",
-   "fecha": "2027-01-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Liga de Portugal",
-   "titulo": "Benfica vs Casa Pia",
-   "detalle": "Estádio da Luz",
-   "prioridad": 2,
-   "motivos": [
-    "Richard Ríos"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-por.1-401885323",
-   "fecha": "2027-01-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Liga de Portugal",
-   "titulo": "FC Porto vs Rio Ave",
-   "detalle": "Estádio do Dragão",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas New Balance en inventario"
-   ],
-   "estado": "",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-por.1-401885322",
-   "fecha": "2027-01-24",
-   "hora": "15:00",
-   "tipo": "partido",
-   "competencia": "Liga de Portugal",
-   "titulo": "Vitória de Guimaraes vs Sporting CP",
-   "detalle": "Estádio D. Afonso Henriques",
-   "prioridad": 2,
-   "motivos": [
-    "Luis Javier Suárez"
    ],
    "estado": "",
    "fuente": "ESPN"
@@ -3179,6 +3164,21 @@
    "prioridad": 2,
    "tentativa": true,
    "fuente": "LF10"
+  },
+  {
+   "id": "espn-por.1-401885326",
+   "fecha": "2027-01-25",
+   "hora": "15:15",
+   "tipo": "partido",
+   "competencia": "Liga de Portugal",
+   "titulo": "Benfica vs Casa Pia",
+   "detalle": "Estádio da Luz",
+   "prioridad": 2,
+   "motivos": [
+    "Richard Ríos"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
   },
   {
    "id": "espn-uefa.champions-401915346",
