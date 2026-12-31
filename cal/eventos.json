@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-31T17:12:22.612Z",
+ "actualizado": "2026-12-31T23:37:41.327Z",
  "errores": [],
- "total": 488,
+ "total": 485,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -44,51 +44,6 @@
    "prioridad": 3,
    "tentativa": true,
    "fuente": "https://www.noticiasrcn.com/deportes/liga-betplay-2026-fechas-cuadrangulares-final-1078554"
-  },
-  {
-   "id": "espn-tur.1-401888237",
-   "fecha": "2026-11-30",
-   "hora": "13:00",
-   "tipo": "partido",
-   "competencia": "Superliga de Turquía",
-   "titulo": "Besiktas vs Galatasaray",
-   "detalle": "Vodafone Park",
-   "prioridad": 2,
-   "motivos": [
-    "Davinson Sánchez"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-ita.1-401875019",
-   "fecha": "2026-11-30",
-   "hora": "14:45",
-   "tipo": "partido",
-   "competencia": "Serie A",
-   "titulo": "Cagliari vs AC Milan",
-   "detalle": "Unipol Domus",
-   "prioridad": 1,
-   "motivos": [
-    "Camisetas Puma en inventario"
-   ],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-por.1-401885386",
-   "fecha": "2026-11-30",
-   "hora": "15:15",
-   "tipo": "partido",
-   "competencia": "Liga de Portugal",
-   "titulo": "Benfica vs FC Famalicao",
-   "detalle": "Estádio da Luz",
-   "prioridad": 2,
-   "motivos": [
-    "Richard Ríos"
-   ],
-   "estado": "Final: 4-0",
-   "fuente": "ESPN"
   },
   {
    "id": "m-lotto-50",
