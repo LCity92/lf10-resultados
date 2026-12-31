@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-30T23:38:21.765Z",
+ "actualizado": "2026-12-31T06:21:25.935Z",
  "errores": [],
- "total": 490,
+ "total": 488,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -44,32 +44,6 @@
    "prioridad": 3,
    "tentativa": true,
    "fuente": "https://www.noticiasrcn.com/deportes/liga-betplay-2026-fechas-cuadrangulares-final-1078554"
-  },
-  {
-   "id": "espn-mex.1-401931983",
-   "fecha": "2026-11-29",
-   "hora": "20:07",
-   "tipo": "partido",
-   "competencia": "Liga MX",
-   "titulo": "Guadalajara vs Pachuca",
-   "detalle": "2nd Leg - Guadalajara win 5-3 on aggregate · Estadio Akron",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 4-1",
-   "fuente": "ESPN"
-  },
-  {
-   "id": "espn-mex.1-401932000",
-   "fecha": "2026-11-29",
-   "hora": "22:00",
-   "tipo": "partido",
-   "competencia": "Liga MX",
-   "titulo": "Cruz Azul vs León",
-   "detalle": "2nd Leg - Cruz Azul win 6-2 on aggregate · Estadio Banorte",
-   "prioridad": 1,
-   "motivos": [],
-   "estado": "Final: 2-2",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-tur.1-401888237",
