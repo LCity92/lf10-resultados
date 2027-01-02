@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T23:37:48.654Z",
+ "actualizado": "2027-01-02T06:14:55.437Z",
  "errores": [],
  "total": 486,
  "eventos": [
@@ -61,21 +61,6 @@
    "titulo": "Inicio de expectativa del aniversario de LF10",
    "prioridad": 2,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-col.1-401936046",
-   "fecha": "2026-12-01",
-   "hora": "20:30",
-   "tipo": "partido",
-   "competencia": "Liga BetPlay",
-   "titulo": "América de Cali vs Millonarios",
-   "detalle": "Pascual Guerrero",
-   "prioridad": 3,
-   "motivos": [
-    "Liga BetPlay"
-   ],
-   "estado": "Final: 0-1",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-fifa.friendly.w-401929255",
@@ -6848,6 +6833,21 @@
    "prioridad": 1,
    "motivos": [
     "Camisetas Puma en inventario"
+   ],
+   "estado": "",
+   "fuente": "ESPN"
+  },
+  {
+   "id": "espn-usa.1-401932363",
+   "fecha": "2027-05-01",
+   "hora": "19:00",
+   "tipo": "partido",
+   "competencia": "MLS",
+   "titulo": "Sporting Kansas City vs Portland Timbers",
+   "detalle": "",
+   "prioridad": 2,
+   "motivos": [
+    "Luis Javier Suárez"
    ],
    "estado": "",
    "fuente": "ESPN"
