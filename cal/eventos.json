@@ -1,7 +1,7 @@
 {
- "actualizado": "2027-01-02T06:14:55.437Z",
+ "actualizado": "2027-01-02T13:49:54.131Z",
  "errores": [],
- "total": 486,
+ "total": 485,
  "eventos": [
   {
    "id": "m-sub17-mundial",
@@ -61,21 +61,6 @@
    "titulo": "Inicio de expectativa del aniversario de LF10",
    "prioridad": 2,
    "fuente": "LF10"
-  },
-  {
-   "id": "espn-fifa.friendly.w-401929255",
-   "fecha": "2026-12-02",
-   "hora": "03:35",
-   "tipo": "seleccion",
-   "competencia": "Amistosos femeninos",
-   "titulo": "Australia vs Colombia",
-   "detalle": "GMHBA Stadium",
-   "prioridad": 3,
-   "motivos": [
-    "Selección Colombia (todas las categorías, masculina y femenina)"
-   ],
-   "estado": "Final: 1-1",
-   "fuente": "ESPN"
   },
   {
    "id": "espn-esp.1-401882698",
